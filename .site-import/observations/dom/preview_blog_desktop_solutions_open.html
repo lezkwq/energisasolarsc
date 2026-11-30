@@ -1,0 +1,746 @@
+<body data-tsd-source="/src/routes/__root.tsx:125:7"><!--$--><style data-tsd-source="/src/routes/blog.tsx:14:7">@layer base { img, video { max-width: none; } html, body, html *, html::before, html::after, html *::before, html *::after, html *::marker, html *::placeholder, html *::file-selector-button { all: revert-layer; } }
+
+:root { --color-primary: #2d4739; --color-secondary: #5fac56; --color-accent: #fd7210; --color-yellow: #fbba15; --color-light: #f4f4f4; --color-white: #fff; --color-dark: #1a1a1a; --color-gray: #6b7280; --color-gray-light: #e5e7eb; }
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-cairo), sans-serif; background-color: var(--color-light); color: var(--color-dark); -webkit-font-smoothing: antialiased; }
+[contenteditable][data-placeholder]:empty::before { content: attr(data-placeholder); color: rgb(160, 174, 192); pointer-events: none; }
+@keyframes fadeUp { 
+  0% { opacity: 0; transform: translateY(24px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+
+
+
+.container { width: 100%; max-width: 1280px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+@media (min-width: 640px) {
+  .container { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
+@media (min-width: 1440px) {
+  .container { max-width: 1440px; padding-left: 3rem; padding-right: 3rem; }
+}
+
+@media (min-width: 640px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+
+@media (min-width: 640px) {
+  
+}
+
+@media (min-width: 640px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+
+@media (min-width: 480px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+.titulo-hero { color: var(--color-primary); font-size: 1.75rem; font-weight: 800; line-height: 1.1; }
+@media (min-width: 640px) {
+  .titulo-hero { font-size: 2rem; }
+}
+@media (min-width: 1024px) {
+  .titulo-hero { font-size: 2.5rem; }
+}
+@media (min-width: 1440px) {
+  .titulo-hero { font-size: 3rem; }
+}
+
+@media (min-width: 640px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+
+@media (min-width: 640px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+
+
+@media (min-width: 768px) {
+  
+  
+}
+
+@media (min-width: 640px) {
+  
+}
+.card { background-color: rgb(255, 255, 255); border-radius: 6px; padding: 1.25rem; box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 4px; }
+@media (min-width: 1024px) {
+  .card { padding: 1.5rem; }
+}
+img { max-width: 100%; height: auto; display: block; }
+
+.vk-scope input, .vk-scope select, .vk-scope textarea, .vk-scope button { font-family: inherit; }
+
+
+
+.vk-sidebar-head .vk-logo { align-items: center; padding: 0px 10px; display: flex; }
+.vk-sidebar .vk-logo svg { max-width: 100%; }
+
+
+.vk-logo-icon svg { width: 28px; height: 28px; }
+
+
+
+
+
+
+.vk-nav .grp { text-transform: uppercase; letter-spacing: 0.08em; color: var(--vk-sidebar-muted); cursor: pointer; background: 0px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; justify-content: space-between; align-items: center; gap: 6px; width: 100%; padding: 10px 10px 5px; font-family: inherit; font-size: 0.66rem; font-weight: 700; display: flex; }
+.vk-nav .grp:hover { color: rgb(255, 255, 255); }
+
+
+.vk-nav .grp-items { flex-direction: column; gap: 2px; display: flex; }
+.vk-nav .grp-items.is-collapsed { display: none; }
+.vk-nav a, .vk-sidebar-foot a { color: var(--vk-sidebar-muted); border-radius: 8px; align-items: center; gap: 10px; padding: 6px 10px; font-size: 0.86rem; font-weight: 400; text-decoration: none; display: flex; position: relative; }
+.vk-nav a .vk-tooltip-wrap, .vk-sidebar-foot a .vk-tooltip-wrap { align-items: center; gap: 10px; width: 100%; display: flex; }
+.vk-nav a svg, .vk-sidebar-foot a svg { flex: 0 0 auto; width: 17px; height: 17px; }
+.vk-nav a.active { background: var(--vk-sidebar-active); color: rgb(255, 255, 255); }
+.vk-nav a.active::before {
+  content: "";
+}
+
+.vk-nav a.active::before {
+  background: var(--vk-success);
+  border-radius: 0px 3px 3px 0px;
+  width: 3px;
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0px;
+}
+
+.vk-nav a .badge { background: var(--vk-primary); color: rgb(255, 255, 255); border-radius: 999px; margin-left: auto; padding: 1px 7px; font-size: 0.68rem; font-weight: 800; line-height: 1.4; }
+
+
+.vk-topbar-toggle svg { width: 17px; height: 17px; }
+
+.vk-sidebar.minimized .vk-sidebar-head { justify-content: center; padding-left: 8px; padding-right: 8px; }
+.vk-sidebar.minimized .vk-sidebar-head .vk-logo { padding: 0px; }
+.vk-sidebar.minimized .vk-sidebar-scroll { align-items: center; padding-left: 8px; padding-right: 8px; }
+.vk-sidebar.minimized .vk-nav .grp, .vk-sidebar.minimized .vk-nav a .label, .vk-sidebar.minimized .vk-logo-full { display: none; }
+.vk-sidebar.minimized .vk-logo-icon { display: flex; }
+.vk-sidebar.minimized .vk-nav .grp-items:not(:first-of-type) { border-top: 1px solid rgba(255, 255, 255, 0.14); margin-top: 12px; padding-top: 12px; }
+.vk-sidebar.minimized .vk-nav a { justify-content: center; padding: 10px; }
+.vk-sidebar.minimized .vk-nav a .vk-tooltip-wrap { justify-content: center; position: relative; }
+.vk-sidebar.minimized .vk-nav a .badge { border: 2px solid var(--vk-sidebar); box-sizing: content-box; justify-content: center; align-items: center; min-width: 16px; height: 16px; margin-left: 0px; padding: 0px 4px; font-size: 0.62rem; line-height: 16px; display: flex; position: absolute; top: 50%; left: 50%; transform: translate(calc(-50% + 9px), calc(-50% - 9px)); }
+
+.vk-sidebar-foot a.vk-logout:hover { color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.08); }
+
+
+
+
+.vk-user .who { text-align: left; line-height: 1.25; }
+.vk-user .who b { color: var(--vk-text); font-size: 0.82rem; display: block; }
+.vk-user .who span { color: var(--vk-muted); font-size: 0.7rem; }
+.vk-user .chev { width: 15px; height: 15px; color: var(--vk-muted); flex: 0 0 auto; transition: transform 0.15s; }
+.vk-user .chev.open { transform: rotate(180deg); }
+
+
+
+.vk-user-menu-item svg { flex: 0 0 auto; width: 14px; height: 14px; }
+
+
+
+
+.icon-btn svg { width: 17px; height: 17px; }
+
+
+
+.vk-breadcrumbs a { color: var(--vk-text); font-weight: 600; text-decoration: none; }
+.vk-breadcrumbs a:hover { color: var(--vk-primary); text-decoration: underline; }
+.vk-breadcrumbs svg { width: 13px; height: 13px; color: var(--vk-muted); flex: 0 0 auto; }
+.vk-breadcrumbs .current { color: var(--vk-muted); font-weight: 600; }
+
+.vk-page-head h3 { letter-spacing: -0.01em; margin: 0px; font-size: 1.2rem; font-weight: 800; }
+.vk-page-head p { color: var(--vk-muted); margin-top: 2px; font-size: 0.85rem; }
+
+
+.vk-stat .lbl { color: var(--vk-muted); font-size: 0.74rem; font-weight: 700; }
+.vk-stat .val { font-variant-numeric: tabular-nums; margin-top: 6px; font-size: 1.5rem; font-weight: 800; }
+.vk-stat .delta { margin-top: 4px; font-size: 0.74rem; font-weight: 700; }
+.vk-stat .delta.up { color: var(--vk-success); }
+.vk-stat .delta.down { color: var(--vk-danger); }
+
+
+.vk-card-head h4 { letter-spacing: -0.01em; margin: 0px; font-size: 0.95rem; font-weight: 800; }
+
+table.vk-table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+.vk-table thead th { text-align: left; text-transform: uppercase; letter-spacing: 0.05em; color: var(--vk-muted); border-bottom: 1px solid var(--vk-border); white-space: nowrap; padding: 10px 18px; font-size: 0.7rem; font-weight: 700; }
+.vk-table tbody td { border-bottom: 1px solid var(--vk-border); vertical-align: middle; padding: 12px 18px; }
+.vk-table tbody tr:last-child td { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+.vk-table tbody tr:hover { background: var(--vk-bg); }
+.vk-table .cell-main { font-weight: 700; }
+.vk-table .cell-sub { color: var(--vk-muted); font-size: 0.76rem; }
+.vk-table td.num { font-variant-numeric: tabular-nums; text-align: right; }
+
+
+
+
+
+
+
+
+
+
+
+.vk-pager button { border: 1px solid var(--vk-border); background: var(--vk-surface); width: 28px; height: 28px; font-style: inherit; font-variant: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: var(--vk-text); border-radius: 7px; font-size: 0.78rem; font-weight: 700; }
+.vk-pager button.active { background: var(--vk-text); color: rgb(255, 255, 255); border-color: var(--vk-text); }
+
+
+
+
+
+
+
+
+
+
+@container vkframe (max-width: 760px) {
+  
+  
+  .vk-sidebar-head .vk-logo { padding: 0px; }
+  
+  .vk-nav a .label, .vk-nav .grp, .vk-sidebar-foot a .label, .vk-logo-full { display: none; }
+  
+  .vk-nav a { justify-content: center; padding: 10px; }
+  
+  
+  .vk-nav a { position: relative; }
+  .vk-nav a .badge { border: 2px solid var(--vk-sidebar); box-sizing: content-box; justify-content: center; align-items: center; min-width: 16px; height: 16px; margin-left: 0px; padding: 0px 4px; font-size: 0.62rem; line-height: 16px; display: flex; position: absolute; top: 50%; left: 50%; transform: translate(calc(-50% + 9px), calc(-50% - 9px)); }
+  .vk-sidebar:not(.minimized) .vk-nav a[data-tip]::after, .vk-sidebar:not(.minimized) .vk-sidebar-foot a[data-tip]::after { content: attr(data-tip); background: var(--vk-text); color: rgb(255, 255, 255); white-space: nowrap; box-shadow: var(--vk-shadow-float); opacity: 0; pointer-events: none; z-index: 40; border-radius: 7px; padding: 6px 10px; font-size: 0.76rem; font-weight: 700; transition: opacity 0.15s, transform 0.15s; position: absolute; top: 50%; left: calc(100% + 12px); transform: translateY(-50%) translate(-6px); }
+  .vk-sidebar:not(.minimized) .vk-nav a[data-tip]:hover::after, .vk-sidebar:not(.minimized) .vk-sidebar-foot a[data-tip]:hover::after { opacity: 1; transform: translateY(-50%) translate(0px); }
+}
+@container vkframe (max-width: 480px) {
+  
+  
+  .vk-sidebar.minimized .vk-sidebar-head { justify-content: flex-start; padding-left: 12px; padding-right: 12px; }
+  .vk-sidebar.minimized .vk-sidebar-head .vk-logo { padding: 0px 10px; }
+  .vk-sidebar.minimized .vk-sidebar-scroll { align-items: stretch; padding-left: 12px; padding-right: 12px; }
+  .vk-sidebar.minimized .vk-nav .grp, .vk-sidebar.minimized .vk-nav a .label { display: block; }
+  .vk-sidebar.minimized .vk-nav .grp, .vk-sidebar.minimized .vk-logo-full { display: flex; }
+  .vk-sidebar.minimized .vk-logo-icon { display: none; }
+  .vk-sidebar.minimized .vk-nav a { justify-content: flex-start; padding: 6px 10px; }
+  
+  
+  
+  
+  
+  .vk-nav a .label, .vk-sidebar-foot a .label { display: block; }
+  .vk-nav .grp, .vk-logo-full { display: flex; }
+  
+  .vk-nav a { justify-content: flex-start; }
+  .vk-nav a .badge { box-sizing: border-box; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; width: auto; min-width: 16px; height: auto; margin-left: auto; padding: 1px 7px; font-size: 0.68rem; line-height: 1.4; position: static; top: auto; right: auto; overflow: visible; transform: none; }
+  .vk-nav a[data-tip]::after, .vk-sidebar-foot a[data-tip]::after { display: none; }
+  
+  
+  .vk-page-head h3 { font-size: 1.05rem; }
+  table.vk-table thead { display: none; }
+  table.vk-table, table.vk-table tbody, table.vk-table tr, table.vk-table td { width: 100%; display: block; }
+  table.vk-table tr { border-bottom: 1px solid var(--vk-border); padding: 12px 18px; }
+  table.vk-table td { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; justify-content: space-between; gap: 10px; padding: 3px 0px; display: flex; }
+  table.vk-table td.num { text-align: right; }
+  table.vk-table td::before { content: attr(data-label); text-transform: uppercase; letter-spacing: 0.04em; color: var(--vk-muted); font-size: 0.7rem; font-weight: 700; }
+  table.vk-table td.cell-main-td::before { display: none; }
+  .contatos-lista-2col table.vk-table tbody { grid-template-columns: repeat(2, 1fr); gap: 10px; display: grid; }
+  .contatos-lista-2col table.vk-table tr { border: 1px solid var(--vk-border); border-radius: var(--vk-radius-sm); flex-direction: column; padding: 10px 12px; display: flex; }
+  .contatos-lista-2col table.vk-table tr:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; max-width: calc(50% - 5px); }
+  .contatos-lista-2col table.vk-table td[data-label="Ações"] { flex-wrap: wrap; justify-content: flex-end; }
+}
+
+
+.vk-btn svg { width: 15px; height: 15px; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.field label { color: var(--vk-text); font-size: 0.9rem; font-weight: 600; }
+.field .hint { color: var(--vk-muted); font-size: 0.74rem; }
+.field .err { color: var(--vk-danger); font-size: 0.74rem; font-weight: 700; }
+.field input[type="text"], .field input[type="email"], .field input[type="password"], .field input[type="url"], .field input[type="tel"], .field input[type="number"], .field input[type="search"], .field textarea, .field select { font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; border-radius: var(--vk-radius-sm); border: 1px solid var(--vk-border); background: var(--vk-surface); color: var(--vk-text); width: 100%; padding: 10px 12px; font-size: 0.88rem; }
+.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--vk-primary); box-shadow: 0 0 0 3px var(--vk-primary-muted); outline: none; }
+.field.has-error input { border-color: var(--vk-danger); }
+.field.has-error input:focus { box-shadow: rgba(220, 38, 38, 0.1) 0px 0px 0px 3px; }
+.field textarea { resize: vertical; min-height: 72px; }
+
+.field-icon-wrap svg { width: 16px; height: 16px; color: var(--vk-muted); pointer-events: none; position: absolute; top: 50%; left: 12px; transform: translateY(-50%); }
+.field.field-icon input[type="text"], .field.field-icon input[type="search"], .field.field-icon input[type="email"], .field.field-icon input[type="url"], .field.field-icon input[type="tel"] { padding-left: 36px; }
+
+.vk-check input, .vk-radio input { width: 17px; height: 17px; accent-color: var(--vk-text); }
+
+.vk-switch input { appearance: none; background: var(--vk-border); cursor: pointer; border-radius: 999px; width: 38px; height: 22px; transition: background 0.15s; position: relative; }
+.vk-switch input::after {
+  content: "";
+}
+
+.vk-switch input::after {
+  background: rgb(255,255,255);
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  transition: left 0.15s;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  box-shadow: rgba(0,0,0,0.3) 0px 1px 2px;
+}
+
+.vk-switch input:checked { background: var(--vk-primary); }
+.vk-switch input:checked::after { left: 19px; }
+
+
+.vk-select-trigger svg { width: 14px; height: 14px; color: var(--vk-muted); pointer-events: none; position: absolute; top: 50%; right: 11px; transform: translateY(-50%); }
+
+.vk-select.open .vk-select-list { display: block; }
+.vk-select-list button { text-align: left; width: 100%; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: var(--vk-text); background: 0px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 7px; padding: 8px 10px; font-size: 0.86rem; }
+.vk-select-list button:hover { background: var(--vk-bg); }
+.vk-select-list button.selected { color: var(--vk-primary); font-weight: 800; }
+.vk-select-list.no-hover button:hover { background: 0px 0px; }
+
+.toast-static svg { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 1px; }
+
+.toast-static.success svg { color: var(--vk-success,#5fac56); }
+
+.toast-static.warning svg { color: rgb(169, 122, 8); }
+
+.toast-static.danger svg { color: var(--vk-danger,#dc2626); }
+
+.toast-static.neutral svg { color: var(--vk-text,#2d4739); }
+.toast-static b { font-size: 0.85rem; display: block; }
+.toast-static span { color: var(--vk-muted,#5b6b63); font-size: 0.78rem; }
+#toast-stack { z-index: 200; flex-direction: column; gap: 10px; width: 300px; max-width: calc(-40px + 100vw); display: flex; position: fixed; bottom: 20px; right: 20px; }
+#toast-stack .toast-static { animation: 0.25s ease 0s 1 normal none running toastIn; }
+@keyframes toastIn { 
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: none; }
+}
+
+
+
+
+
+
+
+.imgpicker-idle svg { width: 26px; height: 26px; color: var(--vk-muted); }
+
+.imgpicker-cta b { color: var(--vk-primary); font-weight: 800; }
+
+
+
+
+.imgpicker-stage img { pointer-events: none; max-width: none; max-height: none; position: absolute; }
+
+.imgpicker-toolbar svg { width: 15px; height: 15px; color: var(--vk-muted); flex: 0 0 auto; }
+.imgpicker-toolbar input[type="range"] { accent-color: var(--vk-primary); flex: 1 1 0%; }
+
+
+
+
+
+.imgpicker-done-thumb canvas { width: 100%; height: 100%; display: block; }
+
+.imgpicker-done-meta b { font-size: 0.86rem; display: block; }
+.imgpicker-done-meta span { color: var(--vk-muted); font-size: 0.76rem; }
+
+
+
+.imgpicker[data-state="idle"] .imgpicker-edit, .imgpicker[data-state="idle"] .imgpicker-done, .imgpicker[data-state="edit"] .imgpicker-idle, .imgpicker[data-state="edit"] .imgpicker-done, .imgpicker[data-state="done"] .imgpicker-idle, .imgpicker[data-state="done"] .imgpicker-edit { display: none; }
+
+
+.login-modal .full-logo { justify-content: center; align-items: center; gap: 11px; display: flex; }
+.login-modal .full-logo svg { width: 30px; height: auto; }
+.login-modal .full-logo .wordmark { color: var(--vk-text); letter-spacing: -0.01em; font-size: 1.55rem; font-weight: 900; }
+.login-modal .head { text-align: center; }
+.login-modal .head h3 { letter-spacing: -0.01em; margin: 0px; font-size: 1.2rem; font-weight: 800; }
+.login-modal .head p { color: var(--vk-muted); margin-top: 4px; font-size: 0.86rem; }
+
+.login-form .row-between { justify-content: space-between; align-items: center; font-size: 0.8rem; display: flex; }
+.login-form .row-between a { color: var(--vk-primary); font-weight: 700; text-decoration: none; }
+@media (max-width: 480px) {
+  
+}
+
+
+
+
+.imgpicker-compact-thumb svg { width: 44px; height: 44px; }
+
+
+.imgpicker-compact-thumb canvas { object-fit: cover; width: 100%; height: 100%; display: block; }
+
+
+
+
+.imgpicker-compact[data-state="idle"] .imgpicker-compact-done, .imgpicker-compact[data-state="done"] .imgpicker-compact-idle, .imgpicker-compact[data-state="edit"] .imgpicker-compact-idle, .imgpicker-compact[data-state="edit"] .imgpicker-compact-done { display: none; }
+
+.imgpicker-compact[data-state="edit"] .imgpicker-modal-backdrop { display: flex; }
+
+
+
+
+
+
+.vk-loader-sm .vk-loader-ring { border-width: 2px; width: 16px; height: 16px; }
+.vk-loader-md .vk-loader-ring { border-width: 3px; width: 26px; height: 26px; }
+.vk-loader-lg .vk-loader-ring { border-width: 4px; width: 42px; height: 42px; }
+
+.vk-loader.inverted .vk-loader-ring { border-color: rgb(255, 255, 255) rgba(255, 255, 255, 0.25) rgba(255, 255, 255, 0.25); }
+.vk-loader.inverted .vk-loader-label { color: rgb(255, 255, 255); }
+
+
+@font-face { font-family: Cairo; font-style: normal; font-weight: 200; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 200; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 200; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 300; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 300; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 300; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 400; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 400; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 400; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 500; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 500; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 500; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 600; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 600; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 600; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 700; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 700; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 700; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 800; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 800; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 800; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 900; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 900; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 900; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Cairo Fallback"; src: local("Arial"); ascent-override: 137.65%; descent-override: 60.32%; line-gap-override: 0%; size-adjust: 94.66%; }
+
+.DsqLKa_variable { --font-cairo: "Cairo", "Cairo Fallback"; }
+
+
+.nav-desktop { display: none; }
+.nav-hamburguer { display: flex; }
+@media (min-width:768px) {
+  .nav-desktop {
+    display: flex;
+  }
+}
+
+@media (min-width:768px) {
+  .nav-hamburguer {
+    display: none;
+  }
+}
+
+.nav-link-hover:hover { color: var(--color-accent) !important; }
+
+
+
+.blog-destaques-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1rem;
+  height: min(72vh,620px);
+  margin-bottom: 2.5rem;
+}
+
+.destaque-principal { grid-area: 1 / 1 / 3; }
+.destaque-sec { grid-column: 2; }
+.destaque-sec-1 { grid-row: 1; }
+.destaque-sec-2 { grid-row: 2; }
+@media (max-width:900px) {
+  .blog-destaques-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 260px 260px 260px;
+    height: auto;
+  }
+}
+
+@media (max-width:900px) {
+  .destaque-principal, .destaque-sec {
+    grid-area: auto/1;
+  }
+}
+
+@media (max-width:900px) {
+  .destaque-card .dc-title {
+    font-size: 1.05rem !important;
+  }
+}
+
+@media (max-width:900px) {
+  .destaque-card .dc-resumo {
+    font-size: 0.8rem !important;
+  }
+}
+
+@media (max-width:900px) {
+  .destaque-card .dc-overlay {
+    padding: 1.1rem !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.destaque-card .dc-title { min-height: calc(2.73rem); max-height: 300px; transition: max-height 0.3s, min-height 0.3s, opacity 0.2s, margin-bottom 0.3s; }
+.destaque-card .dc-resumo { max-height: 0px; opacity: 0; overflow: hidden; margin: 0px; transition: max-height 0.3s, opacity 0.2s, margin-top 0.3s; }
+.destaque-card:hover .dc-title.swap { max-height: 0px; min-height: 0px; opacity: 0; overflow: hidden; margin-bottom: 0px; }
+.destaque-card:hover .dc-resumo { max-height: 200px; opacity: 1; margin-top: 0px; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.blog-post-card .card-title { min-height: calc(2.6rem); max-height: 300px; transition: max-height 0.3s, min-height 0.3s, height 0.3s, opacity 0.2s, margin-bottom 0.3s; }
+.blog-post-card .card-resumo { max-height: 0px; opacity: 0; overflow: hidden; margin: 0px; transition: max-height 0.3s, opacity 0.2s, margin-top 0.3s; }
+.blog-post-card:hover .card-title.swap { opacity: 0; overflow: hidden; margin-bottom: 0px; max-height: 0px !important; min-height: 0px !important; height: 0px !important; }
+.blog-post-card:hover .card-resumo { max-height: 200px; opacity: 1; margin-top: 0px; }
+
+
+.blog-newsletter-inner { flex-direction: column; align-items: flex-start; gap: 1rem; }
+.blog-newsletter-form { flex-direction: column; width: 100%; }
+.blog-newsletter-form input, .blog-newsletter-form button { width: 100%; }
+@media (min-width:640px) {
+  .blog-newsletter-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width:640px) {
+  .blog-newsletter-form {
+    flex-direction: row;
+    width: auto;
+    flex: 1 1 340px;
+  }
+}
+
+@media (min-width:640px) {
+  .blog-newsletter-form input {
+    width: auto;
+  }
+}
+
+@media (min-width:640px) {
+  .blog-newsletter-form input[name="nome"] {
+    flex: 1 1 140px;
+  }
+}
+
+@media (min-width:640px) {
+  .blog-newsletter-form input[name="email"] {
+    flex: 1 1 180px;
+  }
+}
+
+@media (min-width:640px) {
+  .blog-newsletter-form button {
+    width: auto;
+    flex: 0 0 auto;
+  }
+}
+
+
+
+.footer-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+@media (min-width: 640px) {
+  .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 2rem 1.5rem; }
+}
+@media (min-width: 1024px) {
+  .footer-grid { grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+}
+.footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.07); margin-top: 2.5rem; padding-top: 1.5rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+@media (min-width:640px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+@media (min-width:640px) {
+  .footer-bottom-lado {
+    flex: 1 1 0%;
+  }
+}
+
+@media (min-width:640px) {
+  .footer-bottom-lado.direita {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+.footer-col { display: flex; flex-direction: column; align-items: center; }
+.footer-solucoes { display: flex; flex-direction: column; align-items: center; }
+@media (min-width: 640px) {
+  .footer-solucoes { flex-direction: row; justify-content: center; align-items: flex-start; gap: 2rem; }
+}
+.footer-solucoes-col { display: flex; flex-direction: column; align-items: center; }
+.footer-social-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: rgb(255,255,255);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s,box-shadow 0.2s;
+}
+
+.footer-social-icon:hover { transform: translateY(-3px) scale(1.05); box-shadow: rgba(0, 0, 0, 0.25) 0px 6px 16px; }
+
+
+@keyframes wppFadeUp { 
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+
+.cookie-banner {
+  position: fixed;
+  left: 0px;
+  right: 0px;
+  z-index: 9999;
+  background: var(--color-primary);
+  color: rgb(255,255,255);
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  box-shadow: rgba(0,0,0,0.15) 0px -2px 12px;
+}
+
+.cookie-texto { font-size: 0.85rem; line-height: 1.6; flex: 1 1 0%; min-width: 200px; }
+.cookie-texto a {
+  color: var(--color-accent);
+}
+
+.cookie-btn {
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+  border-width: medium;
+  border-style: none;
+  border-color: currentcolor;
+  border-image: none;
+  background: var(--color-accent);
+  color: rgb(255,255,255);
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width:600px) {
+  .cookie-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width:600px) {
+  .cookie-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+
+@media (max-width: 767px) {
+  [data-site-import-responsive="13"] {
+    transform: none !important;
+  }
+}
+
+</style><div hidden="" data-tsd-source="/src/routes/blog.tsx:15:7"></div><header style="background-color:rgb(255, 255, 255);border-bottom:1px solid rgba(0, 0, 0, 0.07);box-shadow:none;position:sticky;top:0px;left:0px;right:0px;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out" data-tsd-source="/src/routes/blog.tsx:352:5"><div class="container" data-tsd-source="/src/routes/blog.tsx:353:7"><div style="display:flex;align-items:center;justify-content:space-between;height:64px" data-tsd-source="/src/routes/blog.tsx:354:9"><a style="display:flex;align-items:center;flex-shrink:0" aria-label="Viener Solar — página inicial" href="/" data-tsd-source="/src/routes/blog.tsx:355:11"><svg style="height:36px;width:auto;flex-shrink:0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171.09 119.94" data-tsd-source="/src/routes/blog.tsx:356:13"><path fill="#fd7210" d="M55.99,118.08h64.47c16.87-32.72,33.75-65.45,50.62-98.17h-64.47c-16.87,32.72-33.75,65.45-50.62,98.17" data-tsd-source="/src/routes/blog.tsx:357:15"></path><path fill="#fbba15" d="M115.09,101.21H50.62C33.75,68.48,16.87,35.76,0,3.03h64.47c16.87,32.73,33.75,65.45,50.62,98.18" data-tsd-source="/src/routes/blog.tsx:358:15"></path></svg></a><nav class="nav-desktop" style="align-items:center;gap:1.5rem" data-tsd-source="/src/routes/blog.tsx:361:11"><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/" data-tsd-source="/src/routes/blog.tsx:362:13">Home</a><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/equipamentos" data-tsd-source="/src/routes/blog.tsx:363:13">Equipamentos</a><button class="nav-link-hover" style="display:flex;align-items:center;gap:0.25rem;font-size:0.875rem;font-weight:600;color:var(--color-primary);background:none;border-width:medium;border-style:none;border-color:currentcolor;border-image:none;cursor:pointer;padding:0px;transition:color 0.2s" data-tsd-source="/src/routes/blog.tsx:364:13">Soluções<svg style="width:16px;height:16px;flex-shrink:0;transform:rotate(0deg);transition:transform 0.2s" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-site-import-responsive="13" data-tsd-source="/src/routes/blog.tsx:364:386"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-tsd-source="/src/routes/blog.tsx:364:594"></path></svg></button><a class="nav-link-hover" style="font-size:0.875rem;font-weight:700;color:var(--color-accent);text-decoration:none;transition:color 0.2s" href="#" data-tsd-source="/src/routes/blog.tsx:365:13">Blog</a><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/fale-conosco" data-tsd-source="/src/routes/blog.tsx:366:13">Fale Conosco</a><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/trabalhe-conosco" data-tsd-source="/src/routes/blog.tsx:367:13">Trabalhe Conosco</a><a style="padding:0.5rem 1rem;border-radius:0.375rem;font-size:0.875rem;font-weight:700;color:rgb(255, 255, 255);background-color:var(--color-primary);text-decoration:none;white-space:nowrap" href="https://plataforma.viener.com.br" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/blog.tsx:368:13">Plataforma</a></nav><button class="nav-hamburguer" style="padding:0.5rem;background:none;border-width:medium;border-style:none;border-color:currentcolor;border-image:none;cursor:pointer;align-items:center;justify-content:center" aria-label="Abrir menu" aria-expanded="false" data-tsd-source="/src/routes/blog.tsx:370:11"><svg style="width:24px;height:24px;color:var(--color-primary);transition:color 0.5s ease-in-out" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-tsd-source="/src/routes/blog.tsx:371:13"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" data-tsd-source="/src/routes/blog.tsx:372:15"></path></svg></button></div></div></header><div class="container" style="padding-top:1.5rem;padding-bottom:3rem" data-tsd-source="/src/routes/blog.tsx:17:7"><h1 class="titulo-hero [animation:0.5s_ease-out_0s_1_normal_both_running_fadeUp]" style="margin-bottom:1.5rem;transform:translateY(0px);opacity:1" data-tsd-source="/src/routes/blog.tsx:18:9">Blog</h1><h2 style="font-size:1.4rem;font-weight:700;color:var(--color-primary);margin-bottom:1rem" data-tsd-source="/src/routes/blog.tsx:19:9">Destaques</h2><div class="blog-destaques-grid min-h-[380px]" data-tsd-source="/src/routes/blog.tsx:20:9"><div class="destaque-principal" data-tsd-source="/src/routes/blog.tsx:21:11"><a class="destaque-card" style="position:relative;display:block;width:100%;height:100%;border-radius:10px;text-decoration:none;background-color:var(--color-primary);transition:box-shadow 0.2s, transform 0.2s" href="/blog/como-o-integrador-pode-usar-as-tendencias-de-marketing-solar" data-tsd-source="/src/routes/blog.tsx:22:13"><div style="position:absolute;inset:0px;border-radius:10px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:23:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Como o integrador pode usar as tendências de marketing solar" decoding="async" sizes="(min-width: 1024px) 55vw, 100vw" srcset="/site-assets/44ad2436d51c6aa0.webp 384w, /site-assets/cf899c51ad7a2594.webp 640w, /site-assets/d3dc1e2c86a066ec.webp 750w, /site-assets/ab0106b46b48efde.webp 828w, /site-assets/da9577c46d984dd1.webp 1080w, /site-assets/820f8871c68ee58c.webp 1200w, /site-assets/dfd17c568eea9fa7.webp 1920w, /site-assets/dfd17c568eea9fa7.webp 2048w, /site-assets/dfd17c568eea9fa7.webp 3840w" src="/site-assets/dfd17c568eea9fa7.webp" data-tsd-source="/src/routes/blog.tsx:24:17"><div style="position:absolute;inset:0px;background:linear-gradient(to top, rgba(20, 32, 26, 0.92) 0%, rgba(20, 32, 26, 0.55) 45%, rgba(20, 32, 26, 0.1) 100%)" data-tsd-source="/src/routes/blog.tsx:25:17"></div></div><div class="dc-overlay" style="position:absolute;left:0px;right:0px;bottom:0px;padding:1.75rem" data-tsd-source="/src/routes/blog.tsx:27:15"><span style="display:inline-block;padding:0.2rem 0.65rem;border-radius:6px;background-color:var(--color-secondary);color:rgb(255, 255, 255);font-size:0.7rem;font-weight:700;margin-bottom:0.6rem" data-tsd-source="/src/routes/blog.tsx:28:17">Apoio ao Integrador</span><h3 class="dc-title swap" style="color:rgb(255, 255, 255);font-size:1.6rem;font-weight:700;line-height:1.3;margin:0px" data-tsd-source="/src/routes/blog.tsx:29:17">Como o integrador pode usar as tendências de marketing solar</h3><p class="dc-resumo" style="color:rgba(255, 255, 255, 0.9);font-size:0.9rem;line-height:1.45" data-tsd-source="/src/routes/blog.tsx:30:17">O cliente pesquisa, compara e desconfia antes de pedir orçamento. A gente mostra as tendências de marketing que mais ajudam o integrador a ser encontrado, lembrado e escolhido na hora da decisão.</p><div style="display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:rgba(255, 255, 255, 0.85);margin-top:0.3rem" data-tsd-source="/src/routes/blog.tsx:31:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:32:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:33:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:34:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:37:19">•</span><span data-tsd-source="/src/routes/blog.tsx:38:19">14 de outubro de 2026</span></div></div></a></div><div class="destaque-sec destaque-sec-1" data-tsd-source="/src/routes/blog.tsx:43:11"><a class="destaque-card" style="position:relative;display:block;width:100%;height:100%;border-radius:10px;text-decoration:none;background-color:var(--color-primary);transition:box-shadow 0.2s, transform 0.2s" href="/blog/outubro-rosa-tarde-de-autoconhecimento-para-as-mulheres-da-viener" data-tsd-source="/src/routes/blog.tsx:44:13"><div style="position:absolute;inset:0px;border-radius:10px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:45:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Outubro Rosa: tarde de autoconhecimento para as mulheres da Viener" loading="lazy" decoding="async" sizes="(min-width: 1024px) 35vw, 100vw" srcset="/site-assets/3bbdacc339919c1c.webp 256w, /site-assets/980953c4d17fdccb.webp 384w, /site-assets/e02a4c56a4089ef4.webp 640w, /site-assets/1cdefab6877e1264.webp 750w, /site-assets/21547935db9ff0a8.webp 828w, /site-assets/472456812f143691.webp 1080w, /site-assets/c0346d17c19d7f78.webp 1200w, /site-assets/54d64c95fb6f6fec.webp 1920w, /site-assets/54d64c95fb6f6fec.webp 2048w, /site-assets/54d64c95fb6f6fec.webp 3840w" src="/site-assets/54d64c95fb6f6fec.webp" data-tsd-source="/src/routes/blog.tsx:46:17"><div style="position:absolute;inset:0px;background:linear-gradient(to top, rgba(20, 32, 26, 0.92) 0%, rgba(20, 32, 26, 0.55) 45%, rgba(20, 32, 26, 0.1) 100%)" data-tsd-source="/src/routes/blog.tsx:47:17"></div></div><div class="dc-overlay" style="position:absolute;left:0px;right:0px;bottom:0px;padding:1.1rem" data-tsd-source="/src/routes/blog.tsx:49:15"><span style="display:inline-block;padding:0.2rem 0.65rem;border-radius:6px;background-color:var(--color-secondary);color:rgb(255, 255, 255);font-size:0.7rem;font-weight:700;margin-bottom:0.6rem" data-tsd-source="/src/routes/blog.tsx:50:17">DNA</span><h3 class="dc-title swap" style="color:rgb(255, 255, 255);font-size:1.05rem;font-weight:700;line-height:1.3;margin:0px" data-tsd-source="/src/routes/blog.tsx:51:17">Outubro Rosa: tarde de autoconhecimento para as mulheres da Viener</h3><p class="dc-resumo" style="color:rgba(255, 255, 255, 0.9);font-size:0.8rem;line-height:1.45" data-tsd-source="/src/routes/blog.tsx:52:17">Outubro Rosa na Viener foi tarde de conversa sobre autoconhecimento com a estudante de psicologia Juliana Assoni, e todas as mulheres da empresa participaram. Veja por que cuidar de quem faz a Viener acontecer também muda o atendimento que chega até você.</p><div style="display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:rgba(255, 255, 255, 0.85);margin-top:0.3rem" data-tsd-source="/src/routes/blog.tsx:53:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:54:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:55:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:56:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:59:19">•</span><span data-tsd-source="/src/routes/blog.tsx:60:19">06 de outubro de 2026</span></div></div></a></div><div class="destaque-sec destaque-sec-2" data-tsd-source="/src/routes/blog.tsx:65:11"><a class="destaque-card" style="position:relative;display:block;width:100%;height:100%;border-radius:10px;text-decoration:none;background-color:var(--color-primary);transition:box-shadow 0.2s, transform 0.2s" href="/blog/viener-conecta-como-ele-continua-mesmo-apos-o-encerramento-do-evento" data-tsd-source="/src/routes/blog.tsx:66:13"><div style="position:absolute;inset:0px;border-radius:10px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:67:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Viener Conecta: Como ele continua, mesmo após o encerramento do evento" loading="lazy" decoding="async" sizes="(min-width: 1024px) 35vw, 100vw" srcset="/site-assets/ed879e792d03e278.webp 256w, /site-assets/06f3b125b75b140e.webp 384w, /site-assets/bbeca323410500f4.webp 640w, /site-assets/3402912d7c03af7e.webp 750w, /site-assets/66d6a382fe831aca.webp 828w, /site-assets/b7b322d81adb70bf.webp 1080w, /site-assets/f4e4267ccb4f326a.webp 1200w, /site-assets/2933a079cf0fffbb.webp 1920w, /site-assets/2933a079cf0fffbb.webp 2048w, /site-assets/2933a079cf0fffbb.webp 3840w" src="/site-assets/2933a079cf0fffbb.webp" data-tsd-source="/src/routes/blog.tsx:68:17"><div style="position:absolute;inset:0px;background:linear-gradient(to top, rgba(20, 32, 26, 0.92) 0%, rgba(20, 32, 26, 0.55) 45%, rgba(20, 32, 26, 0.1) 100%)" data-tsd-source="/src/routes/blog.tsx:69:17"></div></div><div class="dc-overlay" style="position:absolute;left:0px;right:0px;bottom:0px;padding:1.1rem" data-tsd-source="/src/routes/blog.tsx:71:15"><span style="display:inline-block;padding:0.2rem 0.65rem;border-radius:6px;background-color:var(--color-secondary);color:rgb(255, 255, 255);font-size:0.7rem;font-weight:700;margin-bottom:0.6rem" data-tsd-source="/src/routes/blog.tsx:72:17">Apoio ao Integrador</span><h3 class="dc-title swap" style="color:rgb(255, 255, 255);font-size:1.05rem;font-weight:700;line-height:1.3;margin:0px" data-tsd-source="/src/routes/blog.tsx:73:17">Viener Conecta: Como ele continua, mesmo após o encerramento do evento</h3><p class="dc-resumo" style="color:rgba(255, 255, 255, 0.9);font-size:0.8rem;line-height:1.45" data-tsd-source="/src/routes/blog.tsx:74:17">O Viener Conecta omeçou como um evento e funcionou tão bem que virou programa permanente. Toda semana um integrador diferente passa pela Viener para aprender a dimensionar sistemas híbridos com nosso suporte técnico. Quer participar do Conecta? Leia o artigo completo e venha até nós!</p><div style="display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:rgba(255, 255, 255, 0.85);margin-top:0.3rem" data-tsd-source="/src/routes/blog.tsx:75:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:76:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:77:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:78:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:81:19">•</span><span data-tsd-source="/src/routes/blog.tsx:82:19">22 de setembro de 2026</span></div></div></a></div></div><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem" data-tsd-source="/src/routes/blog.tsx:88:9"><h2 style="font-size:1.4rem;font-weight:700;color:var(--color-primary);margin:0px" data-tsd-source="/src/routes/blog.tsx:89:11">Todas as notícias</h2><div style="width:100%;max-width:220px;position:relative;z-index:50" data-tsd-source="/src/routes/blog.tsx:90:11"><button style="width:100%;padding:0.75rem 2.5rem 0.75rem 1rem;border-radius:10px;border:1.5px solid rgb(229, 231, 235);outline:none;font-size:0.95rem;background-color:rgb(255, 255, 255);color:var(--color-primary);font-weight:400;box-sizing:border-box;cursor:pointer;text-align:left;transition:border-color 0.2s;font-family:inherit" type="button" data-tsd-source="/src/routes/blog.tsx:91:13">Todas as categorias</button><svg style="position:absolute;right:0.875rem;top:50%;transform:translateY(-50%) rotate(0deg);pointer-events:none;transition:transform 0.2s" width="14" height="14" fill="none" stroke="var(--color-primary)" stroke-width="2.5" viewBox="0 0 24 24" data-tsd-source="/src/routes/blog.tsx:92:13"><polyline points="6 9 12 15 18 9" data-tsd-source="/src/routes/blog.tsx:93:15"></polyline></svg></div></div><div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));grid-auto-rows:min-content;align-items:start;gap:1.25rem;margin-bottom:2rem" data-tsd-source="/src/routes/blog.tsx:97:9"><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/como-o-integrador-pode-usar-as-tendencias-de-marketing-solar" data-tsd-source="/src/routes/blog.tsx:98:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:99:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:100:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Como o integrador pode usar as tendências de marketing solar" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/beb5d35c26f45dff.webp 256w, /site-assets/44ad2436d51c6aa0.webp 384w, /site-assets/cf899c51ad7a2594.webp 640w, /site-assets/d3dc1e2c86a066ec.webp 750w, /site-assets/ab0106b46b48efde.webp 828w, /site-assets/da9577c46d984dd1.webp 1080w, /site-assets/820f8871c68ee58c.webp 1200w, /site-assets/dfd17c568eea9fa7.webp 1920w, /site-assets/dfd17c568eea9fa7.webp 2048w, /site-assets/dfd17c568eea9fa7.webp 3840w" src="/site-assets/dfd17c568eea9fa7.webp" data-tsd-source="/src/routes/blog.tsx:101:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:103:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:104:17">Apoio ao Integrador</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:105:17">Como o integrador pode usar as tendências de marketing solar</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:106:17">O cliente pesquisa, compara e desconfia antes de pedir orçamento. A gente mostra as tendências de marketing que mais ajudam o integrador a ser encontrado, lembrado e escolhido na hora da decisão.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:107:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:108:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:109:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:110:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:113:19">•</span><span data-tsd-source="/src/routes/blog.tsx:114:19">14 de outubro de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/outubro-rosa-tarde-de-autoconhecimento-para-as-mulheres-da-viener" data-tsd-source="/src/routes/blog.tsx:119:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:120:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:121:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Outubro Rosa: tarde de autoconhecimento para as mulheres da Viener" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/3bbdacc339919c1c.webp 256w, /site-assets/980953c4d17fdccb.webp 384w, /site-assets/e02a4c56a4089ef4.webp 640w, /site-assets/1cdefab6877e1264.webp 750w, /site-assets/21547935db9ff0a8.webp 828w, /site-assets/472456812f143691.webp 1080w, /site-assets/c0346d17c19d7f78.webp 1200w, /site-assets/54d64c95fb6f6fec.webp 1920w, /site-assets/54d64c95fb6f6fec.webp 2048w, /site-assets/54d64c95fb6f6fec.webp 3840w" src="/site-assets/54d64c95fb6f6fec.webp" data-tsd-source="/src/routes/blog.tsx:122:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:124:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:125:17">DNA</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:126:17">Outubro Rosa: tarde de autoconhecimento para as mulheres da Viener</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:127:17">Outubro Rosa na Viener foi tarde de conversa sobre autoconhecimento com a estudante de psicologia Juliana Assoni, e todas as mulheres da empresa participaram. Veja por que cuidar de quem faz a Viener acontecer também muda o atendimento que chega até você.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:128:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:129:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:130:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:131:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:134:19">•</span><span data-tsd-source="/src/routes/blog.tsx:135:19">06 de outubro de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/viener-conecta-como-ele-continua-mesmo-apos-o-encerramento-do-evento" data-tsd-source="/src/routes/blog.tsx:140:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:141:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:142:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Viener Conecta: Como ele continua, mesmo após o encerramento do evento" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/ed879e792d03e278.webp 256w, /site-assets/06f3b125b75b140e.webp 384w, /site-assets/bbeca323410500f4.webp 640w, /site-assets/3402912d7c03af7e.webp 750w, /site-assets/66d6a382fe831aca.webp 828w, /site-assets/b7b322d81adb70bf.webp 1080w, /site-assets/f4e4267ccb4f326a.webp 1200w, /site-assets/2933a079cf0fffbb.webp 1920w, /site-assets/2933a079cf0fffbb.webp 2048w, /site-assets/2933a079cf0fffbb.webp 3840w" src="/site-assets/2933a079cf0fffbb.webp" data-tsd-source="/src/routes/blog.tsx:143:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:145:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:146:17">Apoio ao Integrador</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:147:17">Viener Conecta: Como ele continua, mesmo após o encerramento do evento</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:148:17">O Viener Conecta omeçou como um evento e funcionou tão bem que virou programa permanente. Toda semana um integrador diferente passa pela Viener para aprender a dimensionar sistemas híbridos com nosso suporte técnico. Quer participar do Conecta? Leia o artigo completo e venha até nós!</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:149:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:150:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:151:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:152:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:155:19">•</span><span data-tsd-source="/src/routes/blog.tsx:156:19">22 de setembro de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/antes-de-chegar-ao-limite-quando-cuidar-tambem-e-uma-forma-de-estar-presente" data-tsd-source="/src/routes/blog.tsx:161:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:162:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:163:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Antes de chegar ao limite: quando cuidar também é uma forma de estar presente" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/479d427ebd7c4a14.webp 256w, /site-assets/f02a679e61593635.webp 384w, /site-assets/2af008f9f5d76cc2.webp 640w, /site-assets/73419f27f2e56e5e.webp 750w, /site-assets/1962f7dc64f2588f.webp 828w, /site-assets/6790b87d9b938a05.webp 1080w, /site-assets/8fab0fd4c8bd73cb.webp 1200w, /site-assets/0d12c86648560ecc.webp 1920w, /site-assets/0d12c86648560ecc.webp 2048w, /site-assets/0d12c86648560ecc.webp 3840w" src="/site-assets/0d12c86648560ecc.webp" data-tsd-source="/src/routes/blog.tsx:164:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:166:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:167:17">DNA</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:168:17">Antes de chegar ao limite: quando cuidar também é uma forma de estar presente</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:169:17">E se a gente aprendesse a cuidar de si antes de chegar ao limite? Na Viener, a gente reuniu todo o time para conversar sobre saúde mental, autocuidado e o que significa realmente estar presente para o outro. Uma reflexão que vai além do Setembro Amarelo.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:170:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:171:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:172:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Francieli Provenzi Bianchet" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/ef1be2480b041490.webp 640w, /site-assets/e289af274f35b2b3.webp 750w, /site-assets/6daa569ade83b0e1.webp 828w, /site-assets/d91e594877bc3290.webp 1080w, /site-assets/b70d7e11f11f280f.webp 1200w, /site-assets/130b0a66840034da.webp 1920w, /site-assets/130b0a66840034da.webp 2048w, /site-assets/130b0a66840034da.webp 3840w" src="/site-assets/130b0a66840034da.webp" data-tsd-source="/src/routes/blog.tsx:173:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:176:19">•</span><span data-tsd-source="/src/routes/blog.tsx:177:19">11 de setembro de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/a-sua-uma-distribuidora-defende-o-mercado-e-as-pautas-do-setor-solar" data-tsd-source="/src/routes/blog.tsx:182:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:183:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:184:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="A sua distribuidora defende o mercado e as pautas do setor solar?" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/a60bd3c8a943d1be.webp 256w, /site-assets/5a3f5ca1aaad64f1.webp 384w, /site-assets/cc737741d402efd8.webp 640w, /site-assets/455bea03aff0a15f.webp 750w, /site-assets/b227d34e342d7844.webp 828w, /site-assets/d811a9e61efbe58b.webp 1080w, /site-assets/506c69e3508011c2.webp 1200w, /site-assets/ad26131eec6e8569.webp 1920w, /site-assets/ad26131eec6e8569.webp 2048w, /site-assets/ad26131eec6e8569.webp 3840w" src="/site-assets/ad26131eec6e8569.webp" data-tsd-source="/src/routes/blog.tsx:185:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:187:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:188:17">Apoio ao Integrador</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:189:17">A sua distribuidora defende o mercado e as pautas do setor solar?</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:190:17">Você trabalha com uma distribuidora que só vende equipamento? Fica sozinho quando as coisas mudam no mercado. A Viener acompanha as pautas do setor porque sabe que isso protege você. Quando regulação muda, quando prazo muda, quando crédito muda, a gente já está conversando sobre como resolver.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:191:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:192:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:193:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:194:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:197:19">•</span><span data-tsd-source="/src/routes/blog.tsx:198:19">28 de agosto de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/10-frases-que-voce-pode-usar-para-fechar-venda-de-energia-solar" data-tsd-source="/src/routes/blog.tsx:203:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:204:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:205:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="10 Frases que você pode usar para fechar venda de energia solar" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/c56cb8a8238276a0.webp 256w, /site-assets/7105b936229ea927.webp 384w, /site-assets/b8abb69f7f7bee83.webp 640w, /site-assets/5ff1e72cbb466f86.webp 750w, /site-assets/e77159aad7f405e1.webp 828w, /site-assets/458f9d9ba9812370.webp 1080w, /site-assets/1fa004a06a79490f.webp 1200w, /site-assets/c4228897c34294c6.webp 1920w, /site-assets/c4228897c34294c6.webp 2048w, /site-assets/c4228897c34294c6.webp 3840w" src="/site-assets/c4228897c34294c6.webp" data-tsd-source="/src/routes/blog.tsx:206:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:208:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:209:17">Apoio ao Integrador</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:210:17">10 Frases que você pode usar para fechar venda de energia solar</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:211:17">10 frases que você integrador deve usar para fechar venda de energia solar. Não são script, são ferramentas de consultoria que transformam dúvida em decisão. Veja quais funcionam em cada momento da venda.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:212:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:213:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:214:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:215:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:218:19">•</span><span data-tsd-source="/src/routes/blog.tsx:219:19">18 de agosto de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/como-usar-o-finame-para-viabilizar-projetos-solares" data-tsd-source="/src/routes/blog.tsx:224:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:225:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:226:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Como usar o FINAME para viabilizar projetos solares" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/14ee59dca758e450.webp 256w, /site-assets/117a7010b99cfeea.webp 384w, /site-assets/f2b180f5997fb923.webp 640w, /site-assets/65190f9d86fc3f97.webp 750w, /site-assets/e52097836359f951.webp 828w, /site-assets/ba3d484ae92fb409.webp 1080w, /site-assets/ba3d484ae92fb409.webp 1200w, /site-assets/ba3d484ae92fb409.webp 1920w, /site-assets/ba3d484ae92fb409.webp 2048w, /site-assets/ba3d484ae92fb409.webp 3840w" src="/site-assets/ba3d484ae92fb409.webp" data-tsd-source="/src/routes/blog.tsx:227:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:229:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:230:17">Mercado e Oportunidades</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:231:17">Como usar o FINAME para viabilizar projetos solares</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:232:17">O cliente aprovou o projeto, mas travou no investimento? FINAME é uma alternativa de financiamento real para sistemas solares com equipamentos nacionais credenciados. A Viener trabalha com MINASOL e LIVOLTEK para esses cenários.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:233:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:234:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:235:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Bruna Elisa Provenzi" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/302417fa0019f740.webp 640w, /site-assets/9034bdc87e5adeda.webp 750w, /site-assets/55cffc56a147d260.webp 828w, /site-assets/fd88434c65dedcf0.webp 1080w, /site-assets/e850a51da6c070c6.webp 1200w, /site-assets/d79da87aae5bd711.webp 1920w, /site-assets/d79da87aae5bd711.webp 2048w, /site-assets/d79da87aae5bd711.webp 3840w" src="/site-assets/d79da87aae5bd711.webp" data-tsd-source="/src/routes/blog.tsx:236:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:239:19">•</span><span data-tsd-source="/src/routes/blog.tsx:240:19">14 de agosto de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/plano-safra-202627-e-energia-solar-uma-oportunidade-real-para-quem-trabalha-com-produtor-rural" data-tsd-source="/src/routes/blog.tsx:245:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:246:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:247:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Plano Safra 2026/27 e energia solar: uma oportunidade real para quem trabalha com produtor rural" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/4d08a7e7ea30d0c1.webp 256w, /site-assets/299b9a6e8d9f68a1.webp 384w, /site-assets/da0601190de768cd.webp 640w, /site-assets/a1b11a669c956826.webp 750w, /site-assets/1a352f4adecc1022.webp 828w, /site-assets/f9c38ebe53368deb.webp 1080w, /site-assets/f9c38ebe53368deb.webp 1200w, /site-assets/f9c38ebe53368deb.webp 1920w, /site-assets/f9c38ebe53368deb.webp 2048w, /site-assets/f9c38ebe53368deb.webp 3840w" src="/site-assets/f9c38ebe53368deb.webp" data-tsd-source="/src/routes/blog.tsx:248:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:250:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:251:17">Mercado e Oportunidades</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:252:17">Plano Safra 2026/27 e energia solar: uma oportunidade real para quem trabalha com produtor rural</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:253:17">Se você trabalha com integradores em área rural, essa é a hora certa de conversar sobre sistemas off-grid e híbrido. O crédito tem taxas e prazos pensados para o setor, o que torna o payback mais rápido e atrai os produtores.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:254:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:255:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:256:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Eduarda Gabriela Strapazzon" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/0a6e56da977bfdd3.webp 640w, /site-assets/3e1173606836cb91.webp 750w, /site-assets/6bab3de5d365f8af.webp 828w, /site-assets/31e0404bca776482.webp 1080w, /site-assets/882142a8da06bbcd.webp 1200w, /site-assets/93bac4f2b0dcba0e.webp 1920w, /site-assets/93bac4f2b0dcba0e.webp 2048w, /site-assets/93bac4f2b0dcba0e.webp 3840w" src="/site-assets/93bac4f2b0dcba0e.webp" data-tsd-source="/src/routes/blog.tsx:257:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:260:19">•</span><span data-tsd-source="/src/routes/blog.tsx:261:19">12 de agosto de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/o-que-mudou-com-a-nova-nr-1-e-como-a-viener-se-preparou" data-tsd-source="/src/routes/blog.tsx:266:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:267:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:268:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="O que mudou com a nova NR-1 e como a Viener se preparou?" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/134d2321b7f331ce.webp 256w, /site-assets/684a8a7cc35f337d.webp 384w, /site-assets/9123c8f4c2364ef2.webp 640w, /site-assets/e031d7567f14b529.webp 750w, /site-assets/95693b611f28f248.webp 828w, /site-assets/14be7cf68f20aacf.webp 1080w, /site-assets/14be7cf68f20aacf.webp 1200w, /site-assets/14be7cf68f20aacf.webp 1920w, /site-assets/14be7cf68f20aacf.webp 2048w, /site-assets/14be7cf68f20aacf.webp 3840w" src="/site-assets/14be7cf68f20aacf.webp" data-tsd-source="/src/routes/blog.tsx:269:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:271:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:272:17">DNA</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:273:17">O que mudou com a nova NR-1 e como a Viener se preparou?</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:274:17">A nova NR-1 amplia o olhar sobre a segurança e a saúde no trabalho ao incluir os fatores de riscos psicossociais no Gerenciamento de Riscos Ocupacionais (GRO). Na prática, temas como sobrecarga, assédio, conflitos, falta de autonomia e pressão excessiva passam a receber ainda mais atenção.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:276:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:277:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:278:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Francieli Provenzi Bianchet" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/ef1be2480b041490.webp 640w, /site-assets/e289af274f35b2b3.webp 750w, /site-assets/6daa569ade83b0e1.webp 828w, /site-assets/d91e594877bc3290.webp 1080w, /site-assets/b70d7e11f11f280f.webp 1200w, /site-assets/130b0a66840034da.webp 1920w, /site-assets/130b0a66840034da.webp 2048w, /site-assets/130b0a66840034da.webp 3840w" src="/site-assets/130b0a66840034da.webp" data-tsd-source="/src/routes/blog.tsx:279:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:282:19">•</span><span data-tsd-source="/src/routes/blog.tsx:283:19">12 de agosto de 2026</span></div></div></div></a><a class="blog-post-card" style="text-decoration:none;display:block" href="/blog/tarifa-branca-uma-nova-oportunidade-para-energia-fotovoltaica" data-tsd-source="/src/routes/blog.tsx:288:11"><div style="background-color:rgb(255, 255, 255);border-radius:8px;border:1px solid var(--color-gray-light);cursor:pointer;transition:box-shadow 0.2s, transform 0.2s;display:flex;flex-direction:column;width:100%" data-tsd-source="/src/routes/blog.tsx:289:13"><div style="width:100%;aspect-ratio:4 / 3;background-color:var(--color-light);position:relative;flex-shrink:0;border-radius:8px 8px 0px 0px;overflow:hidden" data-tsd-source="/src/routes/blog.tsx:290:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Tarifa Branca: uma nova oportunidade para energia fotovoltaica" loading="lazy" decoding="async" sizes="(min-width: 768px) 33vw, 100vw" srcset="/site-assets/1569024ef8c1a83a.webp 256w, /site-assets/ca0968a3e125ab0f.webp 384w, /site-assets/7d46730208988a04.webp 640w, /site-assets/325dc3fe20b20745.webp 750w, /site-assets/1138fa3b5b3cda4c.webp 828w, /site-assets/7cee817c0e766e31.webp 1080w, /site-assets/75959ca1bfacee13.webp 1200w, /site-assets/04b7caaaa02ef50d.webp 1920w, /site-assets/04b7caaaa02ef50d.webp 2048w, /site-assets/04b7caaaa02ef50d.webp 3840w" src="/site-assets/04b7caaaa02ef50d.webp" data-tsd-source="/src/routes/blog.tsx:291:17"></div><div style="padding:1.25rem;display:flex;flex-direction:column;gap:0.2rem;flex:1 1 0%" data-tsd-source="/src/routes/blog.tsx:293:15"><span style="display:inline-block;align-self:flex-start;padding:0.2rem 0.65rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.7rem;font-weight:700;margin-bottom:0.15rem" data-tsd-source="/src/routes/blog.tsx:294:17">Apoio ao Integrador</span><h3 class="card-title swap" style="font-size:1rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3;height:67px" data-tsd-source="/src/routes/blog.tsx:295:17">Tarifa Branca: uma nova oportunidade para energia fotovoltaica</h3><p class="card-resumo" style="font-size:0.82rem;color:var(--color-primary);line-height:1.45" data-tsd-source="/src/routes/blog.tsx:296:17">Se você trabalha com integradores em área rural, essa é a hora certa de conversar sobre sistemas off-grid e híbrido. O crédito tem taxas e prazos pensados para o setor, o que torna o payback mais rápido e atrai os produtores.</p><div style="margin-top:0px;padding-top:0.2rem;display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--color-primary);font-weight:400" data-tsd-source="/src/routes/blog.tsx:297:17"><div style="position:relative;display:inline-flex" data-tsd-source="/src/routes/blog.tsx:298:19"><div style="width:26px;height:26px;border-radius:50%;overflow:hidden;position:relative;flex-shrink:0;background-color:var(--color-secondary);display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/blog.tsx:299:21"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Igor Mateus Manica" loading="lazy" decoding="async" sizes="100vw" srcset="/site-assets/02bbab795aba46d4.webp 640w, /site-assets/4d9c45d69af9f4ec.webp 750w, /site-assets/29d6511d4d4eba10.webp 828w, /site-assets/689a91faaa37c9c9.webp 1080w, /site-assets/766287fe70d02050.webp 1200w, /site-assets/78bcc5067c8dde2f.webp 1920w, /site-assets/78bcc5067c8dde2f.webp 2048w, /site-assets/78bcc5067c8dde2f.webp 3840w" src="/site-assets/78bcc5067c8dde2f.webp" data-tsd-source="/src/routes/blog.tsx:300:23"></div></div><span data-tsd-source="/src/routes/blog.tsx:303:19">•</span><span data-tsd-source="/src/routes/blog.tsx:304:19">12 de agosto de 2026</span></div></div></div></a></div><div style="background-color:var(--color-secondary);border-radius:12px;padding:1.25rem 1.5rem" data-tsd-source="/src/routes/blog.tsx:310:9"><div class="blog-newsletter-inner" style="display:flex;flex-wrap:wrap" data-tsd-source="/src/routes/blog.tsx:311:11"><div style="display:flex;align-items:center;gap:0.6rem;flex-shrink:0" data-tsd-source="/src/routes/blog.tsx:312:13"><svg style="flex-shrink:0" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-tsd-source="/src/routes/blog.tsx:313:15"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" data-tsd-source="/src/routes/blog.tsx:314:17"></path><path d="M13.73 21a2 2 0 0 1-3.46 0" data-tsd-source="/src/routes/blog.tsx:315:17"></path></svg><span style="color:rgb(255, 255, 255);font-size:1rem;font-weight:400" data-tsd-source="/src/routes/blog.tsx:317:15">Receba as <strong style="font-weight:700" data-tsd-source="/src/routes/blog.tsx:317:108">notícias</strong> do blog em <strong style="font-weight:700" data-tsd-source="/src/routes/blog.tsx:317:175">primeira mão</strong></span></div><form class="blog-newsletter-form" style="display:flex;gap:0.5rem" data-tsd-source="/src/routes/blog.tsx:319:13"><input style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0;" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" data-tsd-source="/src/routes/blog.tsx:320:15" name="site" value=""><input style="padding: 0.55rem 0.8rem; border-radius: 6px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none 100% / 1 / 0 stretch; font-size: 0.82rem; font-family: inherit; color: var(--color-primary); font-weight: 600;" type="text" placeholder="Nome" required="" data-tsd-source="/src/routes/blog.tsx:321:15" name="nome" value=""><input style="padding: 0.55rem 0.8rem; border-radius: 6px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none 100% / 1 / 0 stretch; font-size: 0.82rem; font-family: inherit; color: var(--color-primary); font-weight: 600;" type="email" placeholder="E-mail" required="" data-tsd-source="/src/routes/blog.tsx:322:15" name="email" value=""><button style="padding:0.55rem 1.25rem;border-radius:6px;border-width:medium;border-style:none;border-color:currentcolor;border-image:none;background-color:var(--color-primary);color:rgb(255, 255, 255);font-weight:700;font-size:0.82rem;cursor:pointer;opacity:1;font-family:inherit" type="submit" data-tsd-source="/src/routes/blog.tsx:323:15">Enviar</button></form></div></div></div><footer style="background-color:var(--color-primary);color:rgb(255, 255, 255)" data-tsd-source="/src/routes/blog.tsx:383:5"><div class="container" style="padding-top:3rem;padding-bottom:3rem" data-tsd-source="/src/routes/blog.tsx:384:7"><div class="footer-grid" data-tsd-source="/src/routes/blog.tsx:385:9"><div class="footer-col" data-tsd-source="/src/routes/blog.tsx:386:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/blog.tsx:387:13">Navegação</p><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/" data-tsd-source="/src/routes/blog.tsx:388:13">Home</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/equipamentos" data-tsd-source="/src/routes/blog.tsx:389:13">Equipamentos</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="#" data-tsd-source="/src/routes/blog.tsx:390:13">Blog</a></div><div class="footer-col" data-tsd-source="/src/routes/blog.tsx:392:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/blog.tsx:393:13">Contatos</p><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/contatos" data-tsd-source="/src/routes/blog.tsx:394:13">Contatos</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/fale-conosco" data-tsd-source="/src/routes/blog.tsx:395:13">Fale conosco</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/trabalhe-conosco" data-tsd-source="/src/routes/blog.tsx:396:13">Trabalhe conosco</a></div><div class="footer-col" data-tsd-source="/src/routes/blog.tsx:398:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/blog.tsx:399:13">Soluções</p><div class="footer-solucoes" data-tsd-source="/src/routes/blog.tsx:400:13"><div class="footer-solucoes-col" data-tsd-source="/src/routes/blog.tsx:401:15"><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/on-grid" data-tsd-source="/src/routes/blog.tsx:402:17">On-grid</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/off-grid" data-tsd-source="/src/routes/blog.tsx:403:17">Off-grid</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/hibrido" data-tsd-source="/src/routes/blog.tsx:404:17">Híbrido</a></div><div class="footer-solucoes-col" data-tsd-source="/src/routes/blog.tsx:406:15"><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/bess" data-tsd-source="/src/routes/blog.tsx:407:17">BESS</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/finame" data-tsd-source="/src/routes/blog.tsx:408:17">Finame</a></div></div></div><div class="footer-col" data-tsd-source="/src/routes/blog.tsx:412:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/blog.tsx:413:13">Siga a Viener</p><div style="display:flex;gap:0.625rem;justify-content:center;flex-wrap:wrap" data-tsd-source="/src/routes/blog.tsx:414:13"><a class="footer-social-icon [flex-shrink:0]" aria-label="Instagram" href="https://www.instagram.com/vienersolar/" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/blog.tsx:415:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/blog.tsx:416:17"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" data-tsd-source="/src/routes/blog.tsx:417:19"></path></svg></a><a class="footer-social-icon [flex-shrink:0]" aria-label="YouTube" href="https://www.youtube.com/@VienerSolar" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/blog.tsx:420:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/blog.tsx:421:17"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z" data-tsd-source="/src/routes/blog.tsx:422:19"></path></svg></a><a class="footer-social-icon [flex-shrink:0]" aria-label="Facebook" href="https://www.facebook.com/vienersolar/" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/blog.tsx:425:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/blog.tsx:426:17"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" data-tsd-source="/src/routes/blog.tsx:427:19"></path></svg></a><a class="footer-social-icon [flex-shrink:0]" aria-label="LinkedIn" href="https://br.linkedin.com/company/vienersolar" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/blog.tsx:430:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/blog.tsx:431:17"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" data-tsd-source="/src/routes/blog.tsx:432:19"></path></svg></a></div></div></div><div class="footer-bottom" data-tsd-source="/src/routes/blog.tsx:438:9"><p class="footer-bottom-lado" style="font-size:0.75rem;color:rgba(255, 255, 255, 0.65);margin:0px" data-tsd-source="/src/routes/blog.tsx:439:11">© 2026 Viener. Todos os direitos reservados.</p><a style="display:inline-flex" aria-label="Viener Solar — página inicial" href="/" data-tsd-source="/src/routes/blog.tsx:440:11"><svg style="height:28px;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704.42 119.94" data-tsd-source="/src/routes/blog.tsx:441:13"><polygon fill="#ffffff" points="274.5 118.08 246.86 2.27 271.45 2.27 291.29 95.53 298.24 95.53 317.74 2.27 342.32 2.27 315.19 118.08 274.5 118.08" data-tsd-source="/src/routes/blog.tsx:442:15"></polygon><path fill="#ffffff" d="M354.02,2h22.72v19.33h-22.72V2ZM354.02,31.3h22.55v86.78h-22.55V31.3Z" data-tsd-source="/src/routes/blog.tsx:443:15"></path><path fill="#ffffff" d="M425.95,119.94c-9.38,0-16.82-1.58-22.3-4.75-5.48-3.16-9.41-7.97-11.78-14.41-2.37-6.44-3.56-14.52-3.56-24.25,0-10.51,1.5-19.1,4.49-25.77,2.99-6.67,7.37-11.61,13.14-14.84,5.76-3.22,12.89-4.83,21.37-4.83,12.55,0,22.01,3.17,28.4,9.5,6.39,6.33,9.58,16.33,9.58,30.01l-1.02,12.55h-53.24c.11,6.33,1.41,11.08,3.9,14.24,2.48,3.17,6.78,4.75,12.89,4.75,3.5,0,7.35-.09,11.53-.25,4.18-.17,8.33-.37,12.46-.59,4.12-.23,7.66-.45,10.6-.68l.51,15.77c-2.83.45-6.39.96-10.68,1.53-4.3.57-8.73,1.04-13.31,1.44-4.58.39-8.9.59-12.97.59M411.02,68.74h31.71c0-7.69-1.22-13.06-3.65-16.11-2.43-3.05-6.36-4.58-11.78-4.58s-9.36,1.59-12.12,4.75c-2.77,3.17-4.15,8.48-4.15,15.94Z" data-tsd-source="/src/routes/blog.tsx:444:15"></path><path fill="#ffffff" d="M476.98,118.08V32.96h22.55v5.43c1.81-1.13,4.01-2.23,6.61-3.31,2.6-1.07,5.34-2,8.22-2.8,2.88-.79,5.68-1.19,8.39-1.19,7.91,0,14.04,1.39,18.4,4.15,4.35,2.77,7.43,7.29,9.24,13.56,1.81,6.27,2.71,14.67,2.71,25.18v44.08h-22.72v-42.9c0-5.88-.34-10.6-1.02-14.16-.68-3.56-1.98-6.13-3.9-7.71-1.92-1.58-4.75-2.37-8.48-2.37-2.03,0-4.15.2-6.36.59-2.2.4-4.3.93-6.27,1.61-1.98.68-3.59,1.36-4.83,2.03v62.9h-22.55Z" data-tsd-source="/src/routes/blog.tsx:445:15"></path><path fill="#ffffff" d="M602.42,119.94c-9.38,0-16.82-1.58-22.3-4.75-5.48-3.16-9.41-7.97-11.78-14.41-2.37-6.44-3.56-14.52-3.56-24.25,0-10.51,1.5-19.1,4.49-25.77,2.99-6.67,7.37-11.61,13.14-14.84,5.77-3.22,12.89-4.83,21.36-4.83,12.55,0,22.01,3.17,28.4,9.5,6.39,6.33,9.58,16.33,9.58,30.01l-1.02,12.55h-53.24c.11,6.33,1.41,11.08,3.9,14.24,2.49,3.17,6.78,4.75,12.89,4.75,3.5,0,7.35-.09,11.53-.25,4.18-.17,8.33-.37,12.46-.59,4.12-.23,7.66-.45,10.6-.68l.51,15.77c-2.83.45-6.39.96-10.68,1.53-4.3.57-8.73,1.04-13.31,1.44-4.58.39-8.9.59-12.97.59M587.5,68.74h31.71c0-7.69-1.22-13.06-3.65-16.11-2.43-3.05-6.36-4.58-11.78-4.58s-9.35,1.59-12.12,4.75c-2.77,3.17-4.15,8.48-4.15,15.94Z" data-tsd-source="/src/routes/blog.tsx:446:15"></path><path fill="#ffffff" d="M653.93,118.08V32.96h22.55v10c1.92-1.47,4.29-3.02,7.12-4.66,2.83-1.64,5.91-3.16,9.24-4.58,3.33-1.41,6.53-2.34,9.58-2.8v21.87c-2.94.45-6.05,1.22-9.33,2.29-3.28,1.08-6.36,2.23-9.24,3.48-2.88,1.24-5.34,2.37-7.38,3.39v56.12h-22.55Z" data-tsd-source="/src/routes/blog.tsx:447:15"></path><path fill="#ec7220" d="M55.99,118.08h64.47c16.87-32.72,33.75-65.45,50.62-98.17h-64.47c-16.87,32.72-33.75,65.45-50.62,98.17" data-tsd-source="/src/routes/blog.tsx:448:15"></path><path fill="#f9b81a" d="M115.09,101.21H50.62C33.75,68.48,16.87,35.76,0,3.03h64.47c16.87,32.73,33.75,65.45,50.62,98.18" data-tsd-source="/src/routes/blog.tsx:449:15"></path></svg></a><div class="footer-bottom-lado direita" aria-hidden="true" data-tsd-source="/src/routes/blog.tsx:452:11"></div></div></div></footer><div style="position:fixed;bottom:calc(90px + 5rem);right:1.5rem;z-index:49;animation:0.3s ease-out 0s 1 normal none running wppFadeUp;transition:bottom 0.3s" data-tsd-source="/src/routes/blog.tsx:329:7"><div style="background-color:rgb(255, 255, 255);border-radius:12px 12px 0px;padding:0.75rem 1rem;box-shadow:rgba(0, 0, 0, 0.12) 0px 4px 20px;max-width:220px;position:relative" data-tsd-source="/src/routes/blog.tsx:330:9"><button style="position:absolute;top:-8px;left:-8px;width:20px;height:20px;border-radius:50%;background-color:var(--color-gray);border-width:medium;border-style:none;border-color:currentcolor;border-image:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:10px;line-height:1;padding:0px" data-tsd-source="/src/routes/blog.tsx:331:11">✕</button><p style="font-size:0.7rem;font-weight:700;color:rgb(37, 211, 102);margin-bottom:0.25rem" data-tsd-source="/src/routes/blog.tsx:332:11">Viener Solar</p><p style="font-size:0.875rem;color:var(--color-dark);margin:0px;line-height:1.4" data-tsd-source="/src/routes/blog.tsx:333:11">Olá! Como posso ajudar? 👋</p><div style="position:absolute;bottom:-8px;right:12px;width:0px;height:0px;border-left:8px solid transparent;border-right:0px solid transparent;border-top:8px solid rgb(255, 255, 255)" data-tsd-source="/src/routes/blog.tsx:334:11"></div></div></div><button style="position:fixed;bottom:calc(90px + 1.5rem);right:1.5rem;z-index:50;width:56px;height:56px;border-radius:50%;background-color:rgb(37, 211, 102);border-width:medium;border-style:none;border-color:currentcolor;border-image:none;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:rgba(37, 211, 102, 0.4) 0px 4px 12px;transition:transform 0.2s, bottom 0.3s" aria-label="Fale conosco pelo WhatsApp" data-tsd-source="/src/routes/blog.tsx:337:7"><svg width="28" height="28" fill="white" viewBox="0 0 24 24" data-tsd-source="/src/routes/blog.tsx:338:9"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" data-tsd-source="/src/routes/blog.tsx:339:11"></path></svg></button><div class="cookie-banner [bottom:0px]" role="alert" aria-live="polite" data-tsd-source="/src/routes/blog.tsx:342:7"><p class="cookie-texto" data-tsd-source="/src/routes/blog.tsx:343:9">Este site utiliza cookies e coleta dados de navegação para melhorar sua experiência. Nenhum dado pessoal sensível é coletado. <a class="underline" href="/politica-de-privacidade" data-tsd-source="/src/routes/blog.tsx:343:163">Saiba mais</a>.</p><button class="cookie-btn [cursor:pointer]" data-tsd-source="/src/routes/blog.tsx:344:9">Entendi</button></div><!--/$--><script type="module" async="" src="/@id/virtual:tanstack-start-dev-client-entry"></script></body>

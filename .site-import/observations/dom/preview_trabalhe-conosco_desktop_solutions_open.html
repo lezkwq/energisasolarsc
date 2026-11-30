@@ -1,0 +1,607 @@
+<body data-tsd-source="/src/routes/__root.tsx:125:7"><!--$--><style data-tsd-source="/src/routes/trabalhe-conosco.tsx:14:7">@layer base { img, video { max-width: none; } html, body, html *, html::before, html::after, html *::before, html *::after, html *::marker, html *::placeholder, html *::file-selector-button { all: revert-layer; } }
+
+:root { --color-primary: #2d4739; --color-secondary: #5fac56; --color-accent: #fd7210; --color-yellow: #fbba15; --color-light: #f4f4f4; --color-white: #fff; --color-dark: #1a1a1a; --color-gray: #6b7280; --color-gray-light: #e5e7eb; }
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-cairo), sans-serif; background-color: var(--color-light); color: var(--color-dark); -webkit-font-smoothing: antialiased; }
+[contenteditable][data-placeholder]:empty::before { content: attr(data-placeholder); color: rgb(160, 174, 192); pointer-events: none; }
+
+
+
+
+
+
+.container { width: 100%; max-width: 1280px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+@media (min-width: 640px) {
+  .container { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
+@media (min-width: 1440px) {
+  .container { max-width: 1440px; padding-left: 3rem; padding-right: 3rem; }
+}
+.section-pad { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+@media (min-width: 640px) {
+  .section-pad { padding-top: 3rem; padding-bottom: 3rem; }
+}
+@media (min-width: 1024px) {
+  .section-pad { padding-top: 4rem; padding-bottom: 4rem; }
+}
+
+@media (min-width: 640px) {
+  
+}
+
+@media (min-width: 640px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+
+@media (min-width: 480px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+.titulo-hero { color: var(--color-primary); font-size: 1.75rem; font-weight: 800; line-height: 1.1; }
+@media (min-width: 640px) {
+  .titulo-hero { font-size: 2rem; }
+}
+@media (min-width: 1024px) {
+  .titulo-hero { font-size: 2.5rem; }
+}
+@media (min-width: 1440px) {
+  .titulo-hero { font-size: 3rem; }
+}
+.titulo-secao { color: var(--color-primary); font-size: 1.375rem; font-weight: 700; line-height: 1.2; }
+@media (min-width: 640px) {
+  .titulo-secao { font-size: 1.5rem; }
+}
+@media (min-width: 1024px) {
+  .titulo-secao { font-size: 1.875rem; }
+}
+
+@media (min-width: 640px) {
+  
+}
+@media (min-width: 1024px) {
+  
+}
+
+
+@media (min-width: 768px) {
+  
+  
+}
+
+@media (min-width: 640px) {
+  
+}
+.card { background-color: rgb(255, 255, 255); border-radius: 6px; padding: 1.25rem; box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 4px; }
+@media (min-width: 1024px) {
+  .card { padding: 1.5rem; }
+}
+img { max-width: 100%; height: auto; display: block; }
+
+.vk-scope input, .vk-scope select, .vk-scope textarea, .vk-scope button { font-family: inherit; }
+
+
+
+.vk-sidebar-head .vk-logo { align-items: center; padding: 0px 10px; display: flex; }
+.vk-sidebar .vk-logo svg { max-width: 100%; }
+
+
+.vk-logo-icon svg { width: 28px; height: 28px; }
+
+
+
+
+
+
+.vk-nav .grp { text-transform: uppercase; letter-spacing: 0.08em; color: var(--vk-sidebar-muted); cursor: pointer; background: 0px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; justify-content: space-between; align-items: center; gap: 6px; width: 100%; padding: 10px 10px 5px; font-family: inherit; font-size: 0.66rem; font-weight: 700; display: flex; }
+.vk-nav .grp:hover { color: rgb(255, 255, 255); }
+
+
+.vk-nav .grp-items { flex-direction: column; gap: 2px; display: flex; }
+.vk-nav .grp-items.is-collapsed { display: none; }
+.vk-nav a, .vk-sidebar-foot a { color: var(--vk-sidebar-muted); border-radius: 8px; align-items: center; gap: 10px; padding: 6px 10px; font-size: 0.86rem; font-weight: 400; text-decoration: none; display: flex; position: relative; }
+.vk-nav a .vk-tooltip-wrap, .vk-sidebar-foot a .vk-tooltip-wrap { align-items: center; gap: 10px; width: 100%; display: flex; }
+.vk-nav a svg, .vk-sidebar-foot a svg { flex: 0 0 auto; width: 17px; height: 17px; }
+.vk-nav a.active { background: var(--vk-sidebar-active); color: rgb(255, 255, 255); }
+.vk-nav a.active::before {
+  content: "";
+}
+
+.vk-nav a.active::before {
+  background: var(--vk-success);
+  border-radius: 0px 3px 3px 0px;
+  width: 3px;
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0px;
+}
+
+.vk-nav a .badge { background: var(--vk-primary); color: rgb(255, 255, 255); border-radius: 999px; margin-left: auto; padding: 1px 7px; font-size: 0.68rem; font-weight: 800; line-height: 1.4; }
+
+
+.vk-topbar-toggle svg { width: 17px; height: 17px; }
+
+.vk-sidebar.minimized .vk-sidebar-head { justify-content: center; padding-left: 8px; padding-right: 8px; }
+.vk-sidebar.minimized .vk-sidebar-head .vk-logo { padding: 0px; }
+.vk-sidebar.minimized .vk-sidebar-scroll { align-items: center; padding-left: 8px; padding-right: 8px; }
+.vk-sidebar.minimized .vk-nav .grp, .vk-sidebar.minimized .vk-nav a .label, .vk-sidebar.minimized .vk-logo-full { display: none; }
+.vk-sidebar.minimized .vk-logo-icon { display: flex; }
+.vk-sidebar.minimized .vk-nav .grp-items:not(:first-of-type) { border-top: 1px solid rgba(255, 255, 255, 0.14); margin-top: 12px; padding-top: 12px; }
+.vk-sidebar.minimized .vk-nav a { justify-content: center; padding: 10px; }
+.vk-sidebar.minimized .vk-nav a .vk-tooltip-wrap { justify-content: center; position: relative; }
+.vk-sidebar.minimized .vk-nav a .badge { border: 2px solid var(--vk-sidebar); box-sizing: content-box; justify-content: center; align-items: center; min-width: 16px; height: 16px; margin-left: 0px; padding: 0px 4px; font-size: 0.62rem; line-height: 16px; display: flex; position: absolute; top: 50%; left: 50%; transform: translate(calc(-50% + 9px), calc(-50% - 9px)); }
+
+.vk-sidebar-foot a.vk-logout:hover { color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.08); }
+
+
+
+
+.vk-user .who { text-align: left; line-height: 1.25; }
+.vk-user .who b { color: var(--vk-text); font-size: 0.82rem; display: block; }
+.vk-user .who span { color: var(--vk-muted); font-size: 0.7rem; }
+.vk-user .chev { width: 15px; height: 15px; color: var(--vk-muted); flex: 0 0 auto; transition: transform 0.15s; }
+.vk-user .chev.open { transform: rotate(180deg); }
+
+
+
+.vk-user-menu-item svg { flex: 0 0 auto; width: 14px; height: 14px; }
+
+
+
+
+.icon-btn svg { width: 17px; height: 17px; }
+
+
+
+.vk-breadcrumbs a { color: var(--vk-text); font-weight: 600; text-decoration: none; }
+.vk-breadcrumbs a:hover { color: var(--vk-primary); text-decoration: underline; }
+.vk-breadcrumbs svg { width: 13px; height: 13px; color: var(--vk-muted); flex: 0 0 auto; }
+.vk-breadcrumbs .current { color: var(--vk-muted); font-weight: 600; }
+
+.vk-page-head h3 { letter-spacing: -0.01em; margin: 0px; font-size: 1.2rem; font-weight: 800; }
+.vk-page-head p { color: var(--vk-muted); margin-top: 2px; font-size: 0.85rem; }
+
+
+.vk-stat .lbl { color: var(--vk-muted); font-size: 0.74rem; font-weight: 700; }
+.vk-stat .val { font-variant-numeric: tabular-nums; margin-top: 6px; font-size: 1.5rem; font-weight: 800; }
+.vk-stat .delta { margin-top: 4px; font-size: 0.74rem; font-weight: 700; }
+.vk-stat .delta.up { color: var(--vk-success); }
+.vk-stat .delta.down { color: var(--vk-danger); }
+
+
+.vk-card-head h4 { letter-spacing: -0.01em; margin: 0px; font-size: 0.95rem; font-weight: 800; }
+
+table.vk-table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+.vk-table thead th { text-align: left; text-transform: uppercase; letter-spacing: 0.05em; color: var(--vk-muted); border-bottom: 1px solid var(--vk-border); white-space: nowrap; padding: 10px 18px; font-size: 0.7rem; font-weight: 700; }
+.vk-table tbody td { border-bottom: 1px solid var(--vk-border); vertical-align: middle; padding: 12px 18px; }
+.vk-table tbody tr:last-child td { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+.vk-table tbody tr:hover { background: var(--vk-bg); }
+.vk-table .cell-main { font-weight: 700; }
+.vk-table .cell-sub { color: var(--vk-muted); font-size: 0.76rem; }
+.vk-table td.num { font-variant-numeric: tabular-nums; text-align: right; }
+
+
+
+
+
+
+
+
+
+
+
+.vk-pager button { border: 1px solid var(--vk-border); background: var(--vk-surface); width: 28px; height: 28px; font-style: inherit; font-variant: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: var(--vk-text); border-radius: 7px; font-size: 0.78rem; font-weight: 700; }
+.vk-pager button.active { background: var(--vk-text); color: rgb(255, 255, 255); border-color: var(--vk-text); }
+
+
+
+
+
+
+
+
+
+
+@container vkframe (max-width: 760px) {
+  
+  
+  .vk-sidebar-head .vk-logo { padding: 0px; }
+  
+  .vk-nav a .label, .vk-nav .grp, .vk-sidebar-foot a .label, .vk-logo-full { display: none; }
+  
+  .vk-nav a { justify-content: center; padding: 10px; }
+  
+  
+  .vk-nav a { position: relative; }
+  .vk-nav a .badge { border: 2px solid var(--vk-sidebar); box-sizing: content-box; justify-content: center; align-items: center; min-width: 16px; height: 16px; margin-left: 0px; padding: 0px 4px; font-size: 0.62rem; line-height: 16px; display: flex; position: absolute; top: 50%; left: 50%; transform: translate(calc(-50% + 9px), calc(-50% - 9px)); }
+  .vk-sidebar:not(.minimized) .vk-nav a[data-tip]::after, .vk-sidebar:not(.minimized) .vk-sidebar-foot a[data-tip]::after { content: attr(data-tip); background: var(--vk-text); color: rgb(255, 255, 255); white-space: nowrap; box-shadow: var(--vk-shadow-float); opacity: 0; pointer-events: none; z-index: 40; border-radius: 7px; padding: 6px 10px; font-size: 0.76rem; font-weight: 700; transition: opacity 0.15s, transform 0.15s; position: absolute; top: 50%; left: calc(100% + 12px); transform: translateY(-50%) translate(-6px); }
+  .vk-sidebar:not(.minimized) .vk-nav a[data-tip]:hover::after, .vk-sidebar:not(.minimized) .vk-sidebar-foot a[data-tip]:hover::after { opacity: 1; transform: translateY(-50%) translate(0px); }
+}
+@container vkframe (max-width: 480px) {
+  
+  
+  .vk-sidebar.minimized .vk-sidebar-head { justify-content: flex-start; padding-left: 12px; padding-right: 12px; }
+  .vk-sidebar.minimized .vk-sidebar-head .vk-logo { padding: 0px 10px; }
+  .vk-sidebar.minimized .vk-sidebar-scroll { align-items: stretch; padding-left: 12px; padding-right: 12px; }
+  .vk-sidebar.minimized .vk-nav .grp, .vk-sidebar.minimized .vk-nav a .label { display: block; }
+  .vk-sidebar.minimized .vk-nav .grp, .vk-sidebar.minimized .vk-logo-full { display: flex; }
+  .vk-sidebar.minimized .vk-logo-icon { display: none; }
+  .vk-sidebar.minimized .vk-nav a { justify-content: flex-start; padding: 6px 10px; }
+  
+  
+  
+  
+  
+  .vk-nav a .label, .vk-sidebar-foot a .label { display: block; }
+  .vk-nav .grp, .vk-logo-full { display: flex; }
+  
+  .vk-nav a { justify-content: flex-start; }
+  .vk-nav a .badge { box-sizing: border-box; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; width: auto; min-width: 16px; height: auto; margin-left: auto; padding: 1px 7px; font-size: 0.68rem; line-height: 1.4; position: static; top: auto; right: auto; overflow: visible; transform: none; }
+  .vk-nav a[data-tip]::after, .vk-sidebar-foot a[data-tip]::after { display: none; }
+  
+  
+  .vk-page-head h3 { font-size: 1.05rem; }
+  table.vk-table thead { display: none; }
+  table.vk-table, table.vk-table tbody, table.vk-table tr, table.vk-table td { width: 100%; display: block; }
+  table.vk-table tr { border-bottom: 1px solid var(--vk-border); padding: 12px 18px; }
+  table.vk-table td { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; justify-content: space-between; gap: 10px; padding: 3px 0px; display: flex; }
+  table.vk-table td.num { text-align: right; }
+  table.vk-table td::before { content: attr(data-label); text-transform: uppercase; letter-spacing: 0.04em; color: var(--vk-muted); font-size: 0.7rem; font-weight: 700; }
+  table.vk-table td.cell-main-td::before { display: none; }
+  .contatos-lista-2col table.vk-table tbody { grid-template-columns: repeat(2, 1fr); gap: 10px; display: grid; }
+  .contatos-lista-2col table.vk-table tr { border: 1px solid var(--vk-border); border-radius: var(--vk-radius-sm); flex-direction: column; padding: 10px 12px; display: flex; }
+  .contatos-lista-2col table.vk-table tr:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; max-width: calc(50% - 5px); }
+  .contatos-lista-2col table.vk-table td[data-label="Ações"] { flex-wrap: wrap; justify-content: flex-end; }
+}
+
+
+.vk-btn svg { width: 15px; height: 15px; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.field label { color: var(--vk-text); font-size: 0.9rem; font-weight: 600; }
+.field .hint { color: var(--vk-muted); font-size: 0.74rem; }
+.field .err { color: var(--vk-danger); font-size: 0.74rem; font-weight: 700; }
+.field input[type="text"], .field input[type="email"], .field input[type="password"], .field input[type="url"], .field input[type="tel"], .field input[type="number"], .field input[type="search"], .field textarea, .field select { font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; border-radius: var(--vk-radius-sm); border: 1px solid var(--vk-border); background: var(--vk-surface); color: var(--vk-text); width: 100%; padding: 10px 12px; font-size: 0.88rem; }
+.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--vk-primary); box-shadow: 0 0 0 3px var(--vk-primary-muted); outline: none; }
+.field.has-error input { border-color: var(--vk-danger); }
+.field.has-error input:focus { box-shadow: rgba(220, 38, 38, 0.1) 0px 0px 0px 3px; }
+.field textarea { resize: vertical; min-height: 72px; }
+
+.field-icon-wrap svg { width: 16px; height: 16px; color: var(--vk-muted); pointer-events: none; position: absolute; top: 50%; left: 12px; transform: translateY(-50%); }
+.field.field-icon input[type="text"], .field.field-icon input[type="search"], .field.field-icon input[type="email"], .field.field-icon input[type="url"], .field.field-icon input[type="tel"] { padding-left: 36px; }
+
+.vk-check input, .vk-radio input { width: 17px; height: 17px; accent-color: var(--vk-text); }
+
+.vk-switch input { appearance: none; background: var(--vk-border); cursor: pointer; border-radius: 999px; width: 38px; height: 22px; transition: background 0.15s; position: relative; }
+.vk-switch input::after {
+  content: "";
+}
+
+.vk-switch input::after {
+  background: rgb(255,255,255);
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  transition: left 0.15s;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  box-shadow: rgba(0,0,0,0.3) 0px 1px 2px;
+}
+
+.vk-switch input:checked { background: var(--vk-primary); }
+.vk-switch input:checked::after { left: 19px; }
+
+
+.vk-select-trigger svg { width: 14px; height: 14px; color: var(--vk-muted); pointer-events: none; position: absolute; top: 50%; right: 11px; transform: translateY(-50%); }
+
+.vk-select.open .vk-select-list { display: block; }
+.vk-select-list button { text-align: left; width: 100%; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; cursor: pointer; color: var(--vk-text); background: 0px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 7px; padding: 8px 10px; font-size: 0.86rem; }
+.vk-select-list button:hover { background: var(--vk-bg); }
+.vk-select-list button.selected { color: var(--vk-primary); font-weight: 800; }
+.vk-select-list.no-hover button:hover { background: 0px 0px; }
+
+.toast-static svg { flex: 0 0 auto; width: 18px; height: 18px; margin-top: 1px; }
+
+.toast-static.success svg { color: var(--vk-success,#5fac56); }
+
+.toast-static.warning svg { color: rgb(169, 122, 8); }
+
+.toast-static.danger svg { color: var(--vk-danger,#dc2626); }
+
+.toast-static.neutral svg { color: var(--vk-text,#2d4739); }
+.toast-static b { font-size: 0.85rem; display: block; }
+.toast-static span { color: var(--vk-muted,#5b6b63); font-size: 0.78rem; }
+#toast-stack { z-index: 200; flex-direction: column; gap: 10px; width: 300px; max-width: calc(-40px + 100vw); display: flex; position: fixed; bottom: 20px; right: 20px; }
+#toast-stack .toast-static { animation: 0.25s ease 0s 1 normal none running toastIn; }
+@keyframes toastIn { 
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: none; }
+}
+
+
+
+
+
+
+
+.imgpicker-idle svg { width: 26px; height: 26px; color: var(--vk-muted); }
+
+.imgpicker-cta b { color: var(--vk-primary); font-weight: 800; }
+
+
+
+
+.imgpicker-stage img { pointer-events: none; max-width: none; max-height: none; position: absolute; }
+
+.imgpicker-toolbar svg { width: 15px; height: 15px; color: var(--vk-muted); flex: 0 0 auto; }
+.imgpicker-toolbar input[type="range"] { accent-color: var(--vk-primary); flex: 1 1 0%; }
+
+
+
+
+
+.imgpicker-done-thumb canvas { width: 100%; height: 100%; display: block; }
+
+.imgpicker-done-meta b { font-size: 0.86rem; display: block; }
+.imgpicker-done-meta span { color: var(--vk-muted); font-size: 0.76rem; }
+
+
+
+.imgpicker[data-state="idle"] .imgpicker-edit, .imgpicker[data-state="idle"] .imgpicker-done, .imgpicker[data-state="edit"] .imgpicker-idle, .imgpicker[data-state="edit"] .imgpicker-done, .imgpicker[data-state="done"] .imgpicker-idle, .imgpicker[data-state="done"] .imgpicker-edit { display: none; }
+
+
+.login-modal .full-logo { justify-content: center; align-items: center; gap: 11px; display: flex; }
+.login-modal .full-logo svg { width: 30px; height: auto; }
+.login-modal .full-logo .wordmark { color: var(--vk-text); letter-spacing: -0.01em; font-size: 1.55rem; font-weight: 900; }
+.login-modal .head { text-align: center; }
+.login-modal .head h3 { letter-spacing: -0.01em; margin: 0px; font-size: 1.2rem; font-weight: 800; }
+.login-modal .head p { color: var(--vk-muted); margin-top: 4px; font-size: 0.86rem; }
+
+.login-form .row-between { justify-content: space-between; align-items: center; font-size: 0.8rem; display: flex; }
+.login-form .row-between a { color: var(--vk-primary); font-weight: 700; text-decoration: none; }
+@media (max-width: 480px) {
+  
+}
+
+
+
+
+.imgpicker-compact-thumb svg { width: 44px; height: 44px; }
+
+
+.imgpicker-compact-thumb canvas { object-fit: cover; width: 100%; height: 100%; display: block; }
+
+
+
+
+.imgpicker-compact[data-state="idle"] .imgpicker-compact-done, .imgpicker-compact[data-state="done"] .imgpicker-compact-idle, .imgpicker-compact[data-state="edit"] .imgpicker-compact-idle, .imgpicker-compact[data-state="edit"] .imgpicker-compact-done { display: none; }
+
+.imgpicker-compact[data-state="edit"] .imgpicker-modal-backdrop { display: flex; }
+
+
+
+
+
+
+.vk-loader-sm .vk-loader-ring { border-width: 2px; width: 16px; height: 16px; }
+.vk-loader-md .vk-loader-ring { border-width: 3px; width: 26px; height: 26px; }
+.vk-loader-lg .vk-loader-ring { border-width: 4px; width: 42px; height: 42px; }
+
+.vk-loader.inverted .vk-loader-ring { border-color: rgb(255, 255, 255) rgba(255, 255, 255, 0.25) rgba(255, 255, 255, 0.25); }
+.vk-loader.inverted .vk-loader-label { color: rgb(255, 255, 255); }
+
+
+@font-face { font-family: Cairo; font-style: normal; font-weight: 200; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 200; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 200; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 300; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 300; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 300; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 400; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 400; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 400; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 500; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 500; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 500; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 600; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 600; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 600; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 700; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 700; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 700; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 800; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 800; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 800; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 900; font-display: swap; src: url("/site-assets/ee992bd89b8950af.woff2") format("woff2"); unicode-range: U+600-6FF, U+750-77F, U+870-891, U+897-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 900; font-display: swap; src: url("/site-assets/7c0be5acc60d8143.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Cairo; font-style: normal; font-weight: 900; font-display: swap; src: url("/site-assets/6a21e27ed0770bd0.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Cairo Fallback"; src: local("Arial"); ascent-override: 137.65%; descent-override: 60.32%; line-gap-override: 0%; size-adjust: 94.66%; }
+
+.DsqLKa_variable { --font-cairo: "Cairo", "Cairo Fallback"; }
+
+
+.nav-desktop { display: none; }
+.nav-hamburguer { display: flex; }
+@media (min-width:768px) {
+  .nav-desktop {
+    display: flex;
+  }
+}
+
+@media (min-width:768px) {
+  .nav-hamburguer {
+    display: none;
+  }
+}
+
+.nav-link-hover:hover { color: var(--color-accent) !important; }
+
+
+
+.tc-hero-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; margin-bottom: 3.5rem; }
+@media (min-width: 768px) {
+  .tc-hero-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+}
+.tc-vagas-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-bottom: 3.5rem; }
+@media (min-width: 600px) and (max-width: 1023px) {
+  .tc-vagas-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .tc-vagas-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+}
+.tc-final-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+@media (min-width: 768px) {
+  .tc-final-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+}
+.tc-final-img { order: 2; }
+.tc-final-texto { order: 1; }
+@media (min-width:768px) {
+  .tc-final-img {
+    order: 1;
+  }
+}
+
+@media (min-width:768px) {
+  .tc-final-texto {
+    order: 2;
+  }
+}
+
+.tc-setores-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.875rem; }
+.tc-setor-btn:hover { background-color: var(--color-accent) !important; color: rgb(255, 255, 255) !important; }
+.tc-card:hover { box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 24px; transform: translateY(-2px); }
+
+
+.footer-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+@media (min-width: 640px) {
+  .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 2rem 1.5rem; }
+}
+@media (min-width: 1024px) {
+  .footer-grid { grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+}
+.footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.07); margin-top: 2.5rem; padding-top: 1.5rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+@media (min-width:640px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+@media (min-width:640px) {
+  .footer-bottom-lado {
+    flex: 1 1 0%;
+  }
+}
+
+@media (min-width:640px) {
+  .footer-bottom-lado.direita {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+.footer-col { display: flex; flex-direction: column; align-items: center; }
+.footer-solucoes { display: flex; flex-direction: column; align-items: center; }
+@media (min-width: 640px) {
+  .footer-solucoes { flex-direction: row; justify-content: center; align-items: flex-start; gap: 2rem; }
+}
+.footer-solucoes-col { display: flex; flex-direction: column; align-items: center; }
+.footer-social-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: rgb(255,255,255);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s,box-shadow 0.2s;
+}
+
+.footer-social-icon:hover { transform: translateY(-3px) scale(1.05); box-shadow: rgba(0, 0, 0, 0.25) 0px 6px 16px; }
+
+
+@keyframes wppFadeUp { 
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+
+.cookie-banner {
+  position: fixed;
+  left: 0px;
+  right: 0px;
+  z-index: 9999;
+  background: var(--color-primary);
+  color: rgb(255,255,255);
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  box-shadow: rgba(0,0,0,0.15) 0px -2px 12px;
+}
+
+.cookie-texto { font-size: 0.85rem; line-height: 1.6; flex: 1 1 0%; min-width: 200px; }
+.cookie-texto a {
+  color: var(--color-accent);
+}
+
+.cookie-btn {
+  padding: 0.5rem 1.5rem;
+  border-radius: 6px;
+  border-width: medium;
+  border-style: none;
+  border-color: currentcolor;
+  border-image: none;
+  background: var(--color-accent);
+  color: rgb(255,255,255);
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width:600px) {
+  .cookie-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width:600px) {
+  .cookie-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+
+@media (max-width: 767px) {
+  [data-site-import-responsive="13"] {
+    transform: none !important;
+  }
+}
+
+</style><div hidden="" data-tsd-source="/src/routes/trabalhe-conosco.tsx:15:7"></div><header style="background-color:rgb(255, 255, 255);border-bottom:1px solid rgba(0, 0, 0, 0.07);box-shadow:none;position:sticky;top:0px;left:0px;right:0px;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out" data-tsd-source="/src/routes/trabalhe-conosco.tsx:124:5"><div class="container" data-tsd-source="/src/routes/trabalhe-conosco.tsx:125:7"><div style="display:flex;align-items:center;justify-content:space-between;height:64px" data-tsd-source="/src/routes/trabalhe-conosco.tsx:126:9"><a style="display:flex;align-items:center;flex-shrink:0" aria-label="Viener Solar — página inicial" href="/" data-tsd-source="/src/routes/trabalhe-conosco.tsx:127:11"><svg style="height:36px;width:auto;flex-shrink:0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171.09 119.94" data-tsd-source="/src/routes/trabalhe-conosco.tsx:128:13"><path fill="#fd7210" d="M55.99,118.08h64.47c16.87-32.72,33.75-65.45,50.62-98.17h-64.47c-16.87,32.72-33.75,65.45-50.62,98.17" data-tsd-source="/src/routes/trabalhe-conosco.tsx:129:15"></path><path fill="#fbba15" d="M115.09,101.21H50.62C33.75,68.48,16.87,35.76,0,3.03h64.47c16.87,32.73,33.75,65.45,50.62,98.18" data-tsd-source="/src/routes/trabalhe-conosco.tsx:130:15"></path></svg></a><nav class="nav-desktop" style="align-items:center;gap:1.5rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:133:11"><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/" data-tsd-source="/src/routes/trabalhe-conosco.tsx:134:13">Home</a><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/equipamentos" data-tsd-source="/src/routes/trabalhe-conosco.tsx:135:13">Equipamentos</a><button class="nav-link-hover" style="display:flex;align-items:center;gap:0.25rem;font-size:0.875rem;font-weight:600;color:var(--color-primary);background:none;border-width:medium;border-style:none;border-color:currentcolor;border-image:none;cursor:pointer;padding:0px;transition:color 0.2s" data-tsd-source="/src/routes/trabalhe-conosco.tsx:136:13">Soluções<svg style="width:16px;height:16px;flex-shrink:0;transform:rotate(0deg);transition:transform 0.2s" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-site-import-responsive="13" data-tsd-source="/src/routes/trabalhe-conosco.tsx:136:386"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" data-tsd-source="/src/routes/trabalhe-conosco.tsx:136:594"></path></svg></button><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/blog" data-tsd-source="/src/routes/trabalhe-conosco.tsx:137:13">Blog</a><a class="nav-link-hover" style="font-size:0.875rem;font-weight:600;color:var(--color-primary);text-decoration:none;transition:color 0.2s" href="/fale-conosco" data-tsd-source="/src/routes/trabalhe-conosco.tsx:138:13">Fale Conosco</a><a class="nav-link-hover" style="font-size:0.875rem;font-weight:700;color:var(--color-accent);text-decoration:none;transition:color 0.2s" href="#" data-tsd-source="/src/routes/trabalhe-conosco.tsx:139:13">Trabalhe Conosco</a><a style="padding:0.5rem 1rem;border-radius:0.375rem;font-size:0.875rem;font-weight:700;color:rgb(255, 255, 255);background-color:var(--color-primary);text-decoration:none;white-space:nowrap" href="https://plataforma.viener.com.br" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/trabalhe-conosco.tsx:140:13">Plataforma</a></nav><button class="nav-hamburguer" style="padding:0.5rem;background:none;border-width:medium;border-style:none;border-color:currentcolor;border-image:none;cursor:pointer;align-items:center;justify-content:center" aria-label="Abrir menu" aria-expanded="false" data-tsd-source="/src/routes/trabalhe-conosco.tsx:142:11"><svg style="width:24px;height:24px;color:var(--color-primary);transition:color 0.5s ease-in-out" fill="none" stroke="currentColor" viewBox="0 0 24 24" data-tsd-source="/src/routes/trabalhe-conosco.tsx:143:13"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" data-tsd-source="/src/routes/trabalhe-conosco.tsx:144:15"></path></svg></button></div></div></header><div style="background-color:var(--color-light);min-height:80vh" data-tsd-source="/src/routes/trabalhe-conosco.tsx:17:7"><div class="container section-pad" data-tsd-source="/src/routes/trabalhe-conosco.tsx:18:9"><div class="tc-hero-grid" data-tsd-source="/src/routes/trabalhe-conosco.tsx:19:11"><div style="opacity:1;transform:translateY(0px);transition:opacity 500ms ease-out, transform 500ms ease-out" data-tsd-source="/src/routes/trabalhe-conosco.tsx:20:13"><div data-tsd-source="/src/routes/trabalhe-conosco.tsx:21:15"><h1 class="titulo-hero" style="margin-bottom:1rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:22:17">Faça parte do nosso time</h1><p style="font-size:0.95rem;color:var(--color-primary);line-height:1.7" data-tsd-source="/src/routes/trabalhe-conosco.tsx:23:17"><span data-tsd-source="/src/routes/trabalhe-conosco.tsx:24:19">Na Viener, acreditamos que pessoas felizes constroem </span><strong data-tsd-source="/src/routes/trabalhe-conosco.tsx:25:19">resultados extraordinários.</strong><span data-tsd-source="/src/routes/trabalhe-conosco.tsx:26:19"> Por isso, oferecemos um ambiente de trabalho acolhedor, colaborativo e com uma cultura organizacional sólida, onde cada colaborador é valorizado e faz parte de algo maior. Nossos </span><strong data-tsd-source="/src/routes/trabalhe-conosco.tsx:27:19">benefícios </strong><span data-tsd-source="/src/routes/trabalhe-conosco.tsx:28:19">incluem vale alimentação, day off no aniversário, banco de horas e ginástica laboral. Investimos no desenvolvimento dos nossos colaboradores por meio de </span><strong data-tsd-source="/src/routes/trabalhe-conosco.tsx:29:19">treinamentos </strong><strong data-tsd-source="/src/routes/trabalhe-conosco.tsx:30:19">técnicos </strong><span data-tsd-source="/src/routes/trabalhe-conosco.tsx:31:19">alinhados à área de atuação de cada um, além de palestras e ações voltadas ao bem-estar. </span><strong data-tsd-source="/src/routes/trabalhe-conosco.tsx:32:19">Venha fazer parte</strong><span data-tsd-source="/src/routes/trabalhe-conosco.tsx:33:19"> do time que está transformando o setor de energia solar no Brasil!</span></p></div></div><div style="opacity:1;transform:translateY(0px);transition:opacity 500ms ease-out 150ms, transform 500ms ease-out 150ms" data-tsd-source="/src/routes/trabalhe-conosco.tsx:37:13"><div style="position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4 / 3" data-tsd-source="/src/routes/trabalhe-conosco.tsx:38:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Faça parte do nosso time" loading="lazy" decoding="async" sizes="(min-width: 768px) 50vw, 100vw" srcset="/site-assets/3c3fa0b7e9d78e52.webp 384w, /site-assets/33eee85624e0558b.webp 640w, /site-assets/e0af9eb8120e5866.webp 750w, /site-assets/0c2c048350250242.webp 828w, /site-assets/b5786465bd55e357.webp 1080w, /site-assets/ee65c2301b2c716d.webp 1200w, /site-assets/7b4635371a46fff3.webp 1920w, /site-assets/b2b3dfed9c38f107.webp 2048w, /site-assets/b2b3dfed9c38f107.webp 3840w" src="/site-assets/b2b3dfed9c38f107.webp" data-tsd-source="/src/routes/trabalhe-conosco.tsx:39:17"></div></div></div><div style="opacity:1;transform:translateY(0px);transition:opacity 500ms ease-out, transform 500ms ease-out" data-tsd-source="/src/routes/trabalhe-conosco.tsx:43:11"><h2 class="titulo-secao" style="margin-bottom:1.5rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:44:13">Vagas abertas</h2></div><div class="tc-vagas-grid" data-tsd-source="/src/routes/trabalhe-conosco.tsx:46:11"><div style="opacity:1;transform:translateY(0px);transition:opacity 500ms ease-out, transform 500ms ease-out;display:flex" data-tsd-source="/src/routes/trabalhe-conosco.tsx:47:13"><div class="tc-card" style="background-color:rgb(255, 255, 255);border-radius:6px;overflow:hidden;border:1px solid rgb(229, 231, 235);display:flex;flex-direction:column;width:100%;transition:box-shadow 0.2s, transform 0.2s" data-tsd-source="/src/routes/trabalhe-conosco.tsx:48:15"><div style="padding:1.5rem 1.25rem 1.25rem;display:flex;flex-direction:column;align-items:center;text-align:center;gap:0.625rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:49:17"><span style="display:inline-block;padding:0.25rem 0.75rem;border-radius:6px;border:1px solid var(--color-secondary);color:var(--color-secondary);font-size:0.75rem;font-weight:700" data-tsd-source="/src/routes/trabalhe-conosco.tsx:50:19">Expedição</span><p style="font-size:1.05rem;font-weight:700;color:var(--color-primary);margin:0px;line-height:1.3" data-tsd-source="/src/routes/trabalhe-conosco.tsx:51:19">AUXILIAR DE ESTOQUE</p><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.375rem 1rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:52:19"><span style="display:inline-flex;align-items:center;gap:0.3rem;font-size:0.78rem;color:var(--color-gray)" data-tsd-source="/src/routes/trabalhe-conosco.tsx:53:21"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-tsd-source="/src/routes/trabalhe-conosco.tsx:53:148"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:53:298"></path><circle cx="12" cy="10" r="3" data-tsd-source="/src/routes/trabalhe-conosco.tsx:53:357"></circle></svg>Iraceminha - SC</span><span style="display:inline-flex;align-items:center;gap:0.3rem;font-size:0.78rem;color:var(--color-gray)" data-tsd-source="/src/routes/trabalhe-conosco.tsx:54:21"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-tsd-source="/src/routes/trabalhe-conosco.tsx:54:148"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" data-tsd-source="/src/routes/trabalhe-conosco.tsx:54:298"></path><circle cx="9" cy="7" r="4" data-tsd-source="/src/routes/trabalhe-conosco.tsx:54:352"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87" data-tsd-source="/src/routes/trabalhe-conosco.tsx:54:382"></path><path d="M16 3.13a4 4 0 0 1 0 7.75" data-tsd-source="/src/routes/trabalhe-conosco.tsx:54:421"></path></svg>Presencial</span><span style="display:inline-flex;align-items:center;gap:0.3rem;font-size:0.78rem;color:var(--color-gray)" data-tsd-source="/src/routes/trabalhe-conosco.tsx:55:21"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-tsd-source="/src/routes/trabalhe-conosco.tsx:55:148"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" data-tsd-source="/src/routes/trabalhe-conosco.tsx:55:298"></rect><line x1="16" y1="2" x2="16" y2="6" data-tsd-source="/src/routes/trabalhe-conosco.tsx:55:355"></line><line x1="8" y1="2" x2="8" y2="6" data-tsd-source="/src/routes/trabalhe-conosco.tsx:55:393"></line><line x1="3" y1="10" x2="21" y2="10" data-tsd-source="/src/routes/trabalhe-conosco.tsx:55:429"></line></svg>Segunda a Sexta</span><span style="display:inline-flex;align-items:center;gap:0.3rem;font-size:0.78rem;color:var(--color-gray)" data-tsd-source="/src/routes/trabalhe-conosco.tsx:56:21"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-tsd-source="/src/routes/trabalhe-conosco.tsx:56:148"><circle cx="12" cy="12" r="10" data-tsd-source="/src/routes/trabalhe-conosco.tsx:56:298"></circle><polyline points="12 6 12 12 16 14" data-tsd-source="/src/routes/trabalhe-conosco.tsx:56:331"></polyline></svg>44 horas semanais</span></div></div><div style="height:1px;background-color:rgb(229, 231, 235);flex-shrink:0" data-tsd-source="/src/routes/trabalhe-conosco.tsx:59:17"></div><div style="padding:1rem 1.25rem;flex:1 1 0%" data-tsd-source="/src/routes/trabalhe-conosco.tsx:60:17"><p style="font-size:0.7rem;font-weight:700;color:var(--color-gray);text-transform:uppercase;letter-spacing:0.07em;margin-bottom:0.5rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:61:19">Requisitos</p><ul style="margin:0px;padding-left:1.05rem;display:flex;flex-direction:column;gap:0.3rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:62:19"><li style="font-size:0.85rem;color:var(--color-primary);line-height:1.5" data-tsd-source="/src/routes/trabalhe-conosco.tsx:63:21">Buscamos uma pessoa comprometida, pontual, responsável, com facilidade para trabalhar em equipe que tenha Organização, responsabilidade e agilidade.</li></ul></div><div style="padding:0px 1.25rem 1.25rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:66:17"><a class="[&amp;:hover]:[filter:brightness(1.08)]" style="display:block;width:100%;padding:0.7rem 1rem;border-radius:6px;background-color:var(--color-accent);color:rgb(255, 255, 255);font-size:0.875rem;font-weight:700;text-decoration:none;text-align:center;box-sizing:border-box" href="/trabalhe-conosco/1" data-tsd-source="/src/routes/trabalhe-conosco.tsx:67:19">Quero me candidatar</a></div></div></div></div><div class="tc-final-grid" data-tsd-source="/src/routes/trabalhe-conosco.tsx:72:11"><div class="tc-final-img" style="opacity:1;transform:translateY(0px);transition:opacity 500ms ease-out, transform 500ms ease-out" data-tsd-source="/src/routes/trabalhe-conosco.tsx:73:13"><div style="position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4 / 3" data-tsd-source="/src/routes/trabalhe-conosco.tsx:74:15"><img style="position:absolute;height:100%;width:100%;inset:0px;object-fit:cover;color:transparent" alt="Candidate-se" loading="lazy" decoding="async" sizes="(min-width: 768px) 50vw, 100vw" srcset="/site-assets/62c52af9d401af11.webp 384w, /site-assets/f5ed0f22d5b51791.webp 640w, /site-assets/d32afbf3fd590123.webp 750w, /site-assets/c4cae0c2e0517550.webp 828w, /site-assets/7315309bde44af2c.webp 1080w, /site-assets/e105770dd62ef332.webp 1200w, /site-assets/8e976bff5d39dc45.webp 1920w, /site-assets/3691ae9152301208.webp 2048w, /site-assets/671db51149c2adb2.webp 3840w" src="/site-assets/671db51149c2adb2.webp" data-tsd-source="/src/routes/trabalhe-conosco.tsx:75:17"></div></div><div class="tc-final-texto" style="opacity:1;transform:translateY(0px);transition:opacity 500ms ease-out 150ms, transform 500ms ease-out 150ms" data-tsd-source="/src/routes/trabalhe-conosco.tsx:78:13"><div data-tsd-source="/src/routes/trabalhe-conosco.tsx:79:15"><h2 class="titulo-secao" style="margin-bottom:1.25rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:80:17">Candidate-se</h2><p style="font-size:0.95rem;color:var(--color-primary);line-height:1.7;margin-bottom:1rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:81:17"><span data-tsd-source="/src/routes/trabalhe-conosco.tsx:82:19">Escolha o setor com o qual você mais se identifica e preencha o formulário. Mesmo sem vagas abertas no momento, seu currículo ficará em nosso banco de talentos e poderá ser considerado em futuras oportunidades antes da divulgação pública das vagas.</span></p><p style="font-size:0.8rem;font-weight:700;color:var(--color-primary);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.75rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:84:17">Escolha um setor</p><div class="tc-setores-grid" data-tsd-source="/src/routes/trabalhe-conosco.tsx:85:17"><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=Comercial" data-tsd-source="/src/routes/trabalhe-conosco.tsx:86:19">Comercial</a><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=Financeiro" data-tsd-source="/src/routes/trabalhe-conosco.tsx:87:19">Financeiro</a><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=Fiscal" data-tsd-source="/src/routes/trabalhe-conosco.tsx:88:19">Fiscal</a><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=Marketing" data-tsd-source="/src/routes/trabalhe-conosco.tsx:89:19">Marketing</a><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=Log%C3%ADstica" data-tsd-source="/src/routes/trabalhe-conosco.tsx:90:19">Logística</a><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=Suporte%20T%C3%A9cnico" data-tsd-source="/src/routes/trabalhe-conosco.tsx:91:19">Suporte Técnico</a><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=T.I." data-tsd-source="/src/routes/trabalhe-conosco.tsx:92:19">T.I.</a><a class="tc-setor-btn" style="display:flex;align-items:center;justify-content:center;padding:0.875rem 1rem;border-radius:6px;border:1.5px solid var(--color-accent);background-color:transparent;color:var(--color-primary);font-size:0.9rem;font-weight:600;text-decoration:none;text-align:center" href="/trabalhe-conosco/candidatar?setor=Recursos%20Humanos" data-tsd-source="/src/routes/trabalhe-conosco.tsx:93:19">Recursos Humanos</a></div></div></div></div></div></div><footer style="background-color:var(--color-primary);color:rgb(255, 255, 255)" data-tsd-source="/src/routes/trabalhe-conosco.tsx:155:5"><div class="container" style="padding-top:3rem;padding-bottom:3rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:156:7"><div class="footer-grid" data-tsd-source="/src/routes/trabalhe-conosco.tsx:157:9"><div class="footer-col" data-tsd-source="/src/routes/trabalhe-conosco.tsx:158:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:159:13">Navegação</p><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/" data-tsd-source="/src/routes/trabalhe-conosco.tsx:160:13">Home</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/equipamentos" data-tsd-source="/src/routes/trabalhe-conosco.tsx:161:13">Equipamentos</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/blog" data-tsd-source="/src/routes/trabalhe-conosco.tsx:162:13">Blog</a></div><div class="footer-col" data-tsd-source="/src/routes/trabalhe-conosco.tsx:164:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:165:13">Contatos</p><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/contatos" data-tsd-source="/src/routes/trabalhe-conosco.tsx:166:13">Contatos</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/fale-conosco" data-tsd-source="/src/routes/trabalhe-conosco.tsx:167:13">Fale conosco</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="#" data-tsd-source="/src/routes/trabalhe-conosco.tsx:168:13">Trabalhe conosco</a></div><div class="footer-col" data-tsd-source="/src/routes/trabalhe-conosco.tsx:170:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:171:13">Soluções</p><div class="footer-solucoes" data-tsd-source="/src/routes/trabalhe-conosco.tsx:172:13"><div class="footer-solucoes-col" data-tsd-source="/src/routes/trabalhe-conosco.tsx:173:15"><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/on-grid" data-tsd-source="/src/routes/trabalhe-conosco.tsx:174:17">On-grid</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/off-grid" data-tsd-source="/src/routes/trabalhe-conosco.tsx:175:17">Off-grid</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/hibrido" data-tsd-source="/src/routes/trabalhe-conosco.tsx:176:17">Híbrido</a></div><div class="footer-solucoes-col" data-tsd-source="/src/routes/trabalhe-conosco.tsx:178:15"><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/bess" data-tsd-source="/src/routes/trabalhe-conosco.tsx:179:17">BESS</a><a style="display:block;font-size:0.875rem;color:rgb(255, 255, 255);text-decoration:none;margin-bottom:0.5rem" href="/solucoes/finame" data-tsd-source="/src/routes/trabalhe-conosco.tsx:180:17">Finame</a></div></div></div><div class="footer-col" data-tsd-source="/src/routes/trabalhe-conosco.tsx:184:11"><p style="font-size:0.78rem;font-weight:800;color:rgb(255, 255, 255);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.875rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:185:13">Siga a Viener</p><div style="display:flex;gap:0.625rem;justify-content:center;flex-wrap:wrap" data-tsd-source="/src/routes/trabalhe-conosco.tsx:186:13"><a class="footer-social-icon [flex-shrink:0]" aria-label="Instagram" href="https://www.instagram.com/vienersolar/" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/trabalhe-conosco.tsx:187:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/trabalhe-conosco.tsx:188:17"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:189:19"></path></svg></a><a class="footer-social-icon [flex-shrink:0]" aria-label="YouTube" href="https://www.youtube.com/@VienerSolar" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/trabalhe-conosco.tsx:192:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/trabalhe-conosco.tsx:193:17"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:194:19"></path></svg></a><a class="footer-social-icon [flex-shrink:0]" aria-label="Facebook" href="https://www.facebook.com/vienersolar/" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/trabalhe-conosco.tsx:197:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/trabalhe-conosco.tsx:198:17"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:199:19"></path></svg></a><a class="footer-social-icon [flex-shrink:0]" aria-label="LinkedIn" href="https://br.linkedin.com/company/vienersolar" rel="noopener noreferrer" target="_blank" data-tsd-source="/src/routes/trabalhe-conosco.tsx:202:15"><svg style="width:20px;height:20px;fill:var(--color-primary);display:block" viewBox="0 0 24 24" data-tsd-source="/src/routes/trabalhe-conosco.tsx:203:17"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:204:19"></path></svg></a></div></div></div><div class="footer-bottom" data-tsd-source="/src/routes/trabalhe-conosco.tsx:210:9"><p class="footer-bottom-lado" style="font-size:0.75rem;color:rgba(255, 255, 255, 0.65);margin:0px" data-tsd-source="/src/routes/trabalhe-conosco.tsx:211:11">© 2026 Viener. Todos os direitos reservados.</p><a style="display:inline-flex" aria-label="Viener Solar — página inicial" href="/" data-tsd-source="/src/routes/trabalhe-conosco.tsx:212:11"><svg style="height:28px;width:auto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704.42 119.94" data-tsd-source="/src/routes/trabalhe-conosco.tsx:213:13"><polygon fill="#ffffff" points="274.5 118.08 246.86 2.27 271.45 2.27 291.29 95.53 298.24 95.53 317.74 2.27 342.32 2.27 315.19 118.08 274.5 118.08" data-tsd-source="/src/routes/trabalhe-conosco.tsx:214:15"></polygon><path fill="#ffffff" d="M354.02,2h22.72v19.33h-22.72V2ZM354.02,31.3h22.55v86.78h-22.55V31.3Z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:215:15"></path><path fill="#ffffff" d="M425.95,119.94c-9.38,0-16.82-1.58-22.3-4.75-5.48-3.16-9.41-7.97-11.78-14.41-2.37-6.44-3.56-14.52-3.56-24.25,0-10.51,1.5-19.1,4.49-25.77,2.99-6.67,7.37-11.61,13.14-14.84,5.76-3.22,12.89-4.83,21.37-4.83,12.55,0,22.01,3.17,28.4,9.5,6.39,6.33,9.58,16.33,9.58,30.01l-1.02,12.55h-53.24c.11,6.33,1.41,11.08,3.9,14.24,2.48,3.17,6.78,4.75,12.89,4.75,3.5,0,7.35-.09,11.53-.25,4.18-.17,8.33-.37,12.46-.59,4.12-.23,7.66-.45,10.6-.68l.51,15.77c-2.83.45-6.39.96-10.68,1.53-4.3.57-8.73,1.04-13.31,1.44-4.58.39-8.9.59-12.97.59M411.02,68.74h31.71c0-7.69-1.22-13.06-3.65-16.11-2.43-3.05-6.36-4.58-11.78-4.58s-9.36,1.59-12.12,4.75c-2.77,3.17-4.15,8.48-4.15,15.94Z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:216:15"></path><path fill="#ffffff" d="M476.98,118.08V32.96h22.55v5.43c1.81-1.13,4.01-2.23,6.61-3.31,2.6-1.07,5.34-2,8.22-2.8,2.88-.79,5.68-1.19,8.39-1.19,7.91,0,14.04,1.39,18.4,4.15,4.35,2.77,7.43,7.29,9.24,13.56,1.81,6.27,2.71,14.67,2.71,25.18v44.08h-22.72v-42.9c0-5.88-.34-10.6-1.02-14.16-.68-3.56-1.98-6.13-3.9-7.71-1.92-1.58-4.75-2.37-8.48-2.37-2.03,0-4.15.2-6.36.59-2.2.4-4.3.93-6.27,1.61-1.98.68-3.59,1.36-4.83,2.03v62.9h-22.55Z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:217:15"></path><path fill="#ffffff" d="M602.42,119.94c-9.38,0-16.82-1.58-22.3-4.75-5.48-3.16-9.41-7.97-11.78-14.41-2.37-6.44-3.56-14.52-3.56-24.25,0-10.51,1.5-19.1,4.49-25.77,2.99-6.67,7.37-11.61,13.14-14.84,5.77-3.22,12.89-4.83,21.36-4.83,12.55,0,22.01,3.17,28.4,9.5,6.39,6.33,9.58,16.33,9.58,30.01l-1.02,12.55h-53.24c.11,6.33,1.41,11.08,3.9,14.24,2.49,3.17,6.78,4.75,12.89,4.75,3.5,0,7.35-.09,11.53-.25,4.18-.17,8.33-.37,12.46-.59,4.12-.23,7.66-.45,10.6-.68l.51,15.77c-2.83.45-6.39.96-10.68,1.53-4.3.57-8.73,1.04-13.31,1.44-4.58.39-8.9.59-12.97.59M587.5,68.74h31.71c0-7.69-1.22-13.06-3.65-16.11-2.43-3.05-6.36-4.58-11.78-4.58s-9.35,1.59-12.12,4.75c-2.77,3.17-4.15,8.48-4.15,15.94Z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:218:15"></path><path fill="#ffffff" d="M653.93,118.08V32.96h22.55v10c1.92-1.47,4.29-3.02,7.12-4.66,2.83-1.64,5.91-3.16,9.24-4.58,3.33-1.41,6.53-2.34,9.58-2.8v21.87c-2.94.45-6.05,1.22-9.33,2.29-3.28,1.08-6.36,2.23-9.24,3.48-2.88,1.24-5.34,2.37-7.38,3.39v56.12h-22.55Z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:219:15"></path><path fill="#ec7220" d="M55.99,118.08h64.47c16.87-32.72,33.75-65.45,50.62-98.17h-64.47c-16.87,32.72-33.75,65.45-50.62,98.17" data-tsd-source="/src/routes/trabalhe-conosco.tsx:220:15"></path><path fill="#f9b81a" d="M115.09,101.21H50.62C33.75,68.48,16.87,35.76,0,3.03h64.47c16.87,32.73,33.75,65.45,50.62,98.18" data-tsd-source="/src/routes/trabalhe-conosco.tsx:221:15"></path></svg></a><div class="footer-bottom-lado direita" aria-hidden="true" data-tsd-source="/src/routes/trabalhe-conosco.tsx:224:11"></div></div></div></footer><div style="position:fixed;bottom:calc(90px + 5rem);right:1.5rem;z-index:49;animation:0.3s ease-out 0s 1 normal none running wppFadeUp;transition:bottom 0.3s" data-tsd-source="/src/routes/trabalhe-conosco.tsx:101:7"><div style="background-color:rgb(255, 255, 255);border-radius:12px 12px 0px;padding:0.75rem 1rem;box-shadow:rgba(0, 0, 0, 0.12) 0px 4px 20px;max-width:220px;position:relative" data-tsd-source="/src/routes/trabalhe-conosco.tsx:102:9"><button style="position:absolute;top:-8px;left:-8px;width:20px;height:20px;border-radius:50%;background-color:var(--color-gray);border-width:medium;border-style:none;border-color:currentcolor;border-image:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:rgb(255, 255, 255);font-size:10px;line-height:1;padding:0px" data-tsd-source="/src/routes/trabalhe-conosco.tsx:103:11">✕</button><p style="font-size:0.7rem;font-weight:700;color:rgb(37, 211, 102);margin-bottom:0.25rem" data-tsd-source="/src/routes/trabalhe-conosco.tsx:104:11">Viener Solar</p><p style="font-size:0.875rem;color:var(--color-dark);margin:0px;line-height:1.4" data-tsd-source="/src/routes/trabalhe-conosco.tsx:105:11">Olá! Como posso ajudar? 👋</p><div style="position:absolute;bottom:-8px;right:12px;width:0px;height:0px;border-left:8px solid transparent;border-right:0px solid transparent;border-top:8px solid rgb(255, 255, 255)" data-tsd-source="/src/routes/trabalhe-conosco.tsx:106:11"></div></div></div><button style="position:fixed;bottom:calc(90px + 1.5rem);right:1.5rem;z-index:50;width:56px;height:56px;border-radius:50%;background-color:rgb(37, 211, 102);border-width:medium;border-style:none;border-color:currentcolor;border-image:none;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:rgba(37, 211, 102, 0.4) 0px 4px 12px;transition:transform 0.2s, bottom 0.3s" aria-label="Fale conosco pelo WhatsApp" data-tsd-source="/src/routes/trabalhe-conosco.tsx:109:7"><svg width="28" height="28" fill="white" viewBox="0 0 24 24" data-tsd-source="/src/routes/trabalhe-conosco.tsx:110:9"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" data-tsd-source="/src/routes/trabalhe-conosco.tsx:111:11"></path></svg></button><div class="cookie-banner [bottom:0px]" role="alert" aria-live="polite" data-tsd-source="/src/routes/trabalhe-conosco.tsx:114:7"><p class="cookie-texto" data-tsd-source="/src/routes/trabalhe-conosco.tsx:115:9">Este site utiliza cookies e coleta dados de navegação para melhorar sua experiência. Nenhum dado pessoal sensível é coletado. <a class="underline" href="/politica-de-privacidade" data-tsd-source="/src/routes/trabalhe-conosco.tsx:115:163">Saiba mais</a>.</p><button class="cookie-btn [cursor:pointer]" data-tsd-source="/src/routes/trabalhe-conosco.tsx:116:9">Entendi</button></div><!--/$--><script type="module" async="" src="/@id/virtual:tanstack-start-dev-client-entry"></script></body>
