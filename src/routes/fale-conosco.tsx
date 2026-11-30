@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { CSSProperties } from "react";
+import type { CSSProperties, FormEvent } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/fale-conosco.css?raw";
 
@@ -12,6 +12,19 @@ export const Route = createFileRoute("/fale-conosco")({
 function Index() {
   const [cookieAccepted, setCookieAccepted] = useState(false);
   const [whatsAppOpen, setWhatsAppOpen] = useState(true);
+  const [sector, setSector] = useState("");
+  const fieldStyle: CSSProperties = { width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229,231,235)", fontSize: "0.875rem", color: "rgb(26,26,26)", outline: "none", boxSizing: "border-box", backgroundColor: "white", fontFamily: "inherit" };
+  function submitLead(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const name = String(data.get("name") || "");
+    const state = String(data.get("state") || "");
+    const city = String(data.get("city") || "");
+    const message = String(data.get("message") || "");
+    const text = `Olá! Sou ${name}, de ${city}/${state}.
+${message}`;
+    window.open(`https://api.whatsapp.com/send/?phone=5549999885059&text=${encodeURIComponent(text)}&type=phone_number&app_absent=0`, "_blank", "noopener,noreferrer");
+  }
   return (
     <>
       <style>{capturedCSS}</style>
@@ -27,64 +40,50 @@ function Index() {
             <div style={{ opacity: "1", transform: "translateY(0px)", transition: "opacity 500ms ease-out, transform 500ms ease-out" } as CSSProperties}>
               <div className="fale-form-sticky">
                 <div style={{ backgroundColor: "rgb(255, 255, 255)", borderRadius: "6px", padding: "1.5rem", boxShadow: "rgba(0, 0, 0, 0.06) 0px 1px 4px" }}>
-                  <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+                  <form onSubmit={submitLead} style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
                     <div>
                       <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>Nome completo *</label>
-                      <input style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit" }} type="text" placeholder="Seu nome completo" defaultValue="" />
+                      <input style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit" }} type="text" placeholder="Seu nome completo" name="name" required defaultValue="" />
                     </div>
                     <div className="lead-row-2">
                       <div>
                         <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>Telefone *</label>
-                        <input style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit" }} type="tel" placeholder="(00) 00000-0000" defaultValue="" />
+                        <input style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit" }} type="tel" placeholder="(00) 00000-0000" name="phone" required defaultValue="" />
                       </div>
                       <div>
                         <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>E-mail *</label>
-                        <input style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit" }} type="email" placeholder="seu@email.com" defaultValue="" />
+                        <input style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit" }} type="email" placeholder="seu@email.com" name="email" required defaultValue="" />
                       </div>
                     </div>
                     <div>
                       <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>Você é *</label>
-                      <div style={{ position: "relative", width: "100%" }}>
-                        <button style={{ width: "100%", padding: "0.625rem 2.25rem 0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(118, 118, 118)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit", textAlign: "left", cursor: "pointer", opacity: "1", transition: "border-color 0.15s" } as CSSProperties} type="button">Selecione...</button>
-                        <svg style={{ position: "absolute", right: "0.875rem", top: "50%", transform: "translateY(-50%) rotate(0deg)", pointerEvents: "none", transition: "transform 0.2s" }} width="14" height="14" fill="none" stroke="#767676" strokeWidth="2.5" viewBox="0 0 24 24">
-                          <polyline points="6 9 12 15 18 9" />
-                        </svg>
-                      </div>
+                      <select name="profile" required defaultValue="" style={fieldStyle}><option value="" disabled>Selecione...</option><option>Integrador</option><option>Fabricante</option><option>Distribuidor</option><option>Cliente Final</option></select>
                     </div>
                     <div>
                       <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>Com qual setor deseja falar? *</label>
+                      <input type="hidden" name="sector" value={sector} required />
                       <div style={{ display: "flex", gap: "0.75rem" }}>
-                        <button className="setor-btn [cursor:pointer] [font-family:inherit]" type="button">Comercial</button>
-                        <button className="setor-btn [cursor:pointer] [font-family:inherit]" type="button">Suporte Técnico</button>
-                        <button className="setor-btn [cursor:pointer] [font-family:inherit]" type="button">Recepção</button>
+                        <button className="setor-btn [cursor:pointer] [font-family:inherit]" type="button" aria-pressed={sector === "Comercial"} onClick={() => setSector("Comercial")}>Comercial</button>
+                        <button className="setor-btn [cursor:pointer] [font-family:inherit]" type="button" aria-pressed={sector === "Suporte Técnico"} onClick={() => setSector("Suporte Técnico")}>Suporte Técnico</button>
+                        <button className="setor-btn [cursor:pointer] [font-family:inherit]" type="button" aria-pressed={sector === "Recepção"} onClick={() => setSector("Recepção")}>Recepção</button>
                       </div>
                     </div>
                     <div className="lead-row-estado">
                       <div>
                         <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>Estado *</label>
-                        <div style={{ position: "relative", width: "100%" }}>
-                          <button style={{ width: "100%", padding: "0.625rem 2.25rem 0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(118, 118, 118)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit", textAlign: "left", cursor: "pointer", opacity: "1", transition: "border-color 0.15s" } as CSSProperties} type="button">UF</button>
-                          <svg style={{ position: "absolute", right: "0.875rem", top: "50%", transform: "translateY(-50%) rotate(0deg)", pointerEvents: "none", transition: "transform 0.2s" }} width="14" height="14" fill="none" stroke="#767676" strokeWidth="2.5" viewBox="0 0 24 24">
-                            <polyline points="6 9 12 15 18 9" />
-                          </svg>
-                        </div>
+                        <select name="state" required defaultValue="" style={fieldStyle}><option value="" disabled>UF</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select>
                       </div>
                       <div>
                         <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>Cidade *</label>
-                        <div style={{ position: "relative", width: "100%" }}>
-                          <button style={{ width: "100%", padding: "0.625rem 2.25rem 0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(118, 118, 118)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit", textAlign: "left", cursor: "not-allowed", opacity: "0.6", transition: "border-color 0.15s" } as CSSProperties} type="button" disabled>Selecione o estado primeiro</button>
-                          <svg style={{ position: "absolute", right: "0.875rem", top: "50%", transform: "translateY(-50%) rotate(0deg)", pointerEvents: "none", transition: "transform 0.2s" }} width="14" height="14" fill="none" stroke="#767676" strokeWidth="2.5" viewBox="0 0 24 24">
-                            <polyline points="6 9 12 15 18 9" />
-                          </svg>
-                        </div>
+                        <input name="city" required placeholder="Sua cidade" style={fieldStyle} />
                       </div>
                     </div>
                     <div>
                       <label style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", marginBottom: "0.375rem" }}>Mensagem *</label>
-                      <textarea style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit", minHeight: "100px", resize: "vertical" }} placeholder="Como podemos ajudar?" />
+                      <textarea style={{ width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229, 231, 235)", fontSize: "0.875rem", color: "rgb(26, 26, 26)", outline: "none", boxSizing: "border-box", backgroundColor: "rgb(255, 255, 255)", fontFamily: "inherit", minHeight: "100px", resize: "vertical" }} placeholder="Como podemos ajudar?" name="message" required />
                     </div>
-                    <button style={{ width: "100%", padding: "0.875rem", borderRadius: "6px", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", backgroundColor: "rgb(37, 211, 102)", color: "rgb(255, 255, 255)", fontSize: "0.875rem", fontWeight: "700", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: "0.5rem" } as CSSProperties}><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" /></svg>Enviar e continuar no WhatsApp</button>
-                  </div>
+                    <button style={{ width: "100%", padding: "0.875rem", borderRadius: "6px", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", backgroundColor: "rgb(37, 211, 102)", color: "rgb(255, 255, 255)", fontSize: "0.875rem", fontWeight: "700", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: "0.5rem" } as CSSProperties} type="submit"><svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" /></svg>Enviar e continuar no WhatsApp</button>
+                  </form>
                 </div>
               </div>
             </div>
