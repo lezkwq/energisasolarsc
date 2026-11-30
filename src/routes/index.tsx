@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
 import type { CSSProperties, FormEvent } from "react";
+import roofPanelsImage from "@/assets/uploads/32071.jpg";
+import redRoofImage from "@/assets/uploads/32072.jpg";
+import railInstallationImage from "@/assets/uploads/32073.jpg";
+import cityPanelsImage from "@/assets/uploads/32074.jpg";
+import inverterImage from "@/assets/uploads/32075.jpg";
+import gardenPanelsImage from "@/assets/uploads/32076.jpg";
 import { createFileRoute } from "@tanstack/react-router";
 import {
   CHECKOUT_URL,
@@ -19,6 +25,49 @@ function Index() {
   const [cookieAccepted, setCookieAccepted] = useState(false);
   const [whatsAppOpen, setWhatsAppOpen] = useState(true);
   const [sellerOpen, setSellerOpen] = useState(false);
+
+  useEffect(() => {
+    const photos = {
+      roofPanels: { src: roofPanelsImage, alt: "Painéis solares instalados em telhado metálico" },
+      redRoof: { src: redRoofImage, alt: "Painéis solares em telhado de telhas vermelhas" },
+      railInstallation: { src: railInstallationImage, alt: "Estrutura e trilhos em instalação para painéis solares" },
+      cityPanels: { src: cityPanelsImage, alt: "Painéis solares instalados com vista da cidade" },
+      inverter: { src: inverterImage, alt: "Inversor solar instalado na parede" },
+      gardenPanels: { src: gardenPanelsImage, alt: "Painéis solares organizados junto ao jardim" },
+    };
+
+    const replaceImages = (images: NodeListOf<HTMLImageElement> | undefined, sources: typeof photos[keyof typeof photos][]) => {
+      if (!images?.length) return;
+      Array.from(images).forEach((image, index) => {
+        const photo = sources[index % sources.length];
+        image.src = photo.src;
+        image.alt = photo.alt;
+        image.removeAttribute("srcset");
+        image.removeAttribute("sizes");
+        image.removeAttribute("data-site-import-responsive");
+      });
+    };
+
+    replaceImages(document.querySelectorAll<HTMLImageElement>("#inicio .hero-img"), [photos.redRoof, photos.cityPanels]);
+    replaceImages(document.querySelectorAll<HTMLImageElement>(".sobre-2col")[0]?.querySelectorAll("img"), [
+      photos.roofPanels,
+      photos.railInstallation,
+      photos.inverter,
+      photos.gardenPanels,
+    ]);
+    replaceImages(document.querySelectorAll<HTMLImageElement>(".sobre-2col")[1]?.querySelectorAll("img"), [photos.cityPanels]);
+    replaceImages(document.querySelectorAll<HTMLImageElement>(".sobre-evento img"), [
+      photos.cityPanels,
+      photos.roofPanels,
+      photos.redRoof,
+    ]);
+    replaceImages(document.querySelectorAll<HTMLImageElement>("#projetos .trein-grid img"), [
+      photos.railInstallation,
+      photos.gardenPanels,
+      photos.inverter,
+    ]);
+  }, []);
+
   return (
     <>
       <style>{capturedCSS}</style>
