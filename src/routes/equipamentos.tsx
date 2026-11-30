@@ -4,7 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/equipamentos.css?raw";
 
 export const Route = createFileRoute("/equipamentos")({
-  head: () => ({ meta: [{ title: "Equipamentos | Viener" }] }),
+  head: () => ({ meta: [{ title: "Equipamentos | Viener" }, { name: "description", content: "Explore o catálogo Viener de painéis, inversores, baterias, estruturas e equipamentos para energia solar." }, { property: "og:title", content: "Equipamentos | Viener" }, { property: "og:description", content: "Explore o catálogo Viener de painéis, inversores, baterias, estruturas e equipamentos para energia solar." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
   staticData: { importedDocument: { html: { "className": "DsqLKa_variable", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });

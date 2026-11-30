@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
-import type { CSSProperties } from "react";
+import type { CSSProperties, FormEvent } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "Viener - Distribuindo Energia, Gerando Conexões" }] }),
+  head: () => ({ meta: [{ title: "Viener - Distribuindo Energia, Gerando Conexões" }, { name: "description", content: "Soluções solares completas, equipamentos fotovoltaicos e suporte para integradores em todo o Brasil." }, { property: "og:title", content: "Viener - Distribuindo Energia, Gerando Conexões" }, { property: "og:description", content: "Soluções solares completas, equipamentos fotovoltaicos e suporte para integradores em todo o Brasil." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
   staticData: { importedDocument: { html: { "className": "DsqLKa_variable", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });
@@ -12,6 +12,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   const [cookieAccepted, setCookieAccepted] = useState(false);
   const [whatsAppOpen, setWhatsAppOpen] = useState(true);
+  const [sellerOpen, setSellerOpen] = useState(false);
   return (
     <>
       <style>{capturedCSS}</style>
@@ -189,7 +190,7 @@ function Index() {
                 </p>
                 <div>
                   <p style={{ fontSize: "1rem", fontWeight: "700", color: "var(--color-primary)", marginBottom: "0.75rem" }}>Venha conhecer o vendedor de sua região</p>
-                  <button style={{ padding: "0.75rem 2rem", borderRadius: "6px", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", backgroundColor: "var(--color-secondary)", color: "rgb(255, 255, 255)", fontSize: "1rem", fontWeight: "700", cursor: "pointer" } as CSSProperties}>Conheça aqui</button>
+                  <button style={{ padding: "0.75rem 2rem", borderRadius: "6px", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", backgroundColor: "var(--color-secondary)", color: "rgb(255, 255, 255)", fontSize: "1rem", fontWeight: "700", cursor: "pointer" } as CSSProperties} onClick={() => setSellerOpen(true)}>Conheça aqui</button>
                 </div>
               </div>
               <div className="atuacao-mapa">
@@ -294,6 +295,7 @@ function Index() {
         </div>
       </div>
       <ImportedFooter />
+      {sellerOpen && <SellerModal onClose={() => setSellerOpen(false)} />}
       {whatsAppOpen && <div style={{ position: "fixed", bottom: "calc(90px + 5rem)", right: "1.5rem", zIndex: "49", animation: "0.3s ease-out 0s 1 normal none running wppFadeUp", transition: "bottom 0.3s" } as CSSProperties}>
         <div style={{ backgroundColor: "rgb(255, 255, 255)", borderRadius: "12px 12px 0px", padding: "0.75rem 1rem", boxShadow: "rgba(0, 0, 0, 0.12) 0px 4px 20px", maxWidth: "220px", position: "relative" }}>
           <button style={{ position: "absolute", top: "-8px", left: "-8px", width: "20px", height: "20px", borderRadius: "50%", backgroundColor: "var(--color-gray)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", color: "rgb(255, 255, 255)", fontSize: "10px", lineHeight: "1", padding: "0px" } as CSSProperties} onClick={() => setWhatsAppOpen(false)} aria-label="Fechar mensagem do WhatsApp">✕</button>
@@ -313,6 +315,36 @@ function Index() {
       </div>}
     </>
   );
+}
+
+
+function SellerModal({ onClose }: { onClose: () => void }) {
+  const [sector, setSector] = useState("");
+  const field: CSSProperties = { width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229,231,235)", fontSize: "0.875rem", fontFamily: "inherit", boxSizing: "border-box", background: "white" };
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const text = `Olá! Sou ${String(data.get("name") || "")}, de ${String(data.get("city") || "")}/${String(data.get("state") || "")}.
+${String(data.get("message") || "")}`;
+    window.open(`https://api.whatsapp.com/send/?phone=5549999885059&text=${encodeURIComponent(text)}&type=phone_number&app_absent=0`, "_blank", "noopener,noreferrer");
+  }
+  return <div role="dialog" aria-modal="true" aria-label="Entre em contato" style={{ position: "fixed", inset: "0", zIndex: "1000", background: "rgba(0,0,0,0.55)", display: "flex", alignItems: "center", justifyContent: "center", padding: "1rem" }} onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}>
+    <div style={{ position: "relative", background: "white", borderRadius: "10px", width: "100%", maxWidth: "560px", maxHeight: "calc(100svh - 2rem)", overflowY: "auto", padding: "1.5rem 2rem" }}>
+      <button onClick={onClose} aria-label="Fechar formulário" style={{ position: "absolute", right: "1rem", top: "1rem", border: "0", background: "none", color: "var(--color-gray)", fontSize: "1.25rem", cursor: "pointer" }}>✕</button>
+      <h2 style={{ color: "var(--color-primary)", fontSize: "1.25rem", marginBottom: "0.75rem" }}>Entre em contato</h2>
+      <p style={{ color: "var(--color-gray)", fontSize: "0.85rem", marginBottom: "1.25rem" }}>Preencha os dados e fale com nossa equipe pelo WhatsApp.</p>
+      <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: "0.875rem" }}>
+        <input aria-label="Nome completo" name="name" required placeholder="Seu nome completo" style={field} />
+        <div className="lead-row-2"><input aria-label="Telefone" name="phone" required placeholder="(00) 00000-0000" style={field} /><input aria-label="E-mail" name="email" required type="email" placeholder="seu@email.com" style={field} /></div>
+        <select aria-label="Você é" name="profile" required defaultValue="" style={field}><option value="" disabled>Selecione...</option><option>Integrador</option><option>Fabricante</option><option>Distribuidor</option><option>Cliente Final</option></select>
+        <input type="hidden" name="sector" value={sector} required />
+        <div style={{ display: "flex", gap: "0.75rem" }}>{["Comercial", "Suporte Técnico", "Recepção"].map((item) => <button key={item} className="setor-btn" type="button" aria-pressed={sector === item} onClick={() => setSector(item)}>{item}</button>)}</div>
+        <div className="lead-row-estado"><select aria-label="Estado" name="state" required defaultValue="" style={field}><option value="" disabled>UF</option>{"AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ").map((uf) => <option key={uf}>{uf}</option>)}</select><input aria-label="Cidade" name="city" required placeholder="Sua cidade" style={field} /></div>
+        <textarea aria-label="Mensagem" name="message" required placeholder="Como podemos ajudar?" style={{ ...field, minHeight: "100px", resize: "vertical" }} />
+        <button type="submit" style={{ ...field, background: "rgb(37,211,102)", color: "white", border: "0", fontWeight: "700", cursor: "pointer", padding: "0.875rem" }}>Enviar e continuar no WhatsApp</button>
+      </form>
+    </div>
+  </div>;
 }
 
 function ImportedHeader() {
@@ -367,10 +399,15 @@ function ImportedHeader() {
 }
 
 function ImportedSection() {
+  const [slide, setSlide] = useState(1);
+  useEffect(() => {
+    const timer = window.setInterval(() => setSlide((current) => current === 0 ? 1 : 0), 6000);
+    return () => window.clearInterval(timer);
+  }, []);
   return (
     <section style={{ position: "relative", height: "100svh", minHeight: "500px", display: "flex", alignItems: "center", overflow: "hidden", backgroundColor: "rgb(26, 26, 26)" }}>
-      <img className="hero-img" style={{ position: "absolute", height: "100%", width: "100%", inset: "0px", objectFit: "cover", objectPosition: "center center", color: "transparent", opacity: "0", transition: "opacity 0.8s" } as CSSProperties} alt="Viener Solar" decoding="async" sizes="100vw" srcSet="/site-assets/d2daf6e33f6be754.webp 640w, /site-assets/066be5b51ba3d368.webp 750w, /site-assets/b325efd89805ca4c.webp 828w, /site-assets/fb94f67c90fdfb61.webp 1080w, /site-assets/4152c966ae243d98.webp 1200w, /site-assets/151aca3282c67dc3.webp 1920w, /site-assets/151aca3282c67dc3.webp 2048w, /site-assets/151aca3282c67dc3.webp 3840w" src="/site-assets/151aca3282c67dc3.webp" />
-      <img className="hero-img" style={{ position: "absolute", height: "100%", width: "100%", inset: "0px", objectFit: "cover", objectPosition: "center center", color: "transparent", opacity: "1", transition: "opacity 0.8s" } as CSSProperties} alt="Viener Solar" loading="lazy" decoding="async" sizes="100vw" srcSet="/site-assets/c04f54534ec2ebfc.webp 640w, /site-assets/4f82afacf23f5962.webp 750w, /site-assets/c276c600528149d5.webp 828w, /site-assets/c3b007e10c5f2d2c.webp 1080w, /site-assets/966cc6f35ff00b3a.webp 1200w, /site-assets/d24edaf51844222c.webp 1920w, /site-assets/d24edaf51844222c.webp 2048w, /site-assets/d24edaf51844222c.webp 3840w" src="/site-assets/d24edaf51844222c.webp" />
+      <img className="hero-img" style={{ position: "absolute", height: "100%", width: "100%", inset: "0px", objectFit: "cover", objectPosition: "center center", color: "transparent", opacity: slide === 0 ? "1" : "0", transition: "opacity 0.8s" } as CSSProperties} alt="Viener Solar" decoding="async" sizes="100vw" srcSet="/site-assets/d2daf6e33f6be754.webp 640w, /site-assets/066be5b51ba3d368.webp 750w, /site-assets/b325efd89805ca4c.webp 828w, /site-assets/fb94f67c90fdfb61.webp 1080w, /site-assets/4152c966ae243d98.webp 1200w, /site-assets/151aca3282c67dc3.webp 1920w, /site-assets/151aca3282c67dc3.webp 2048w, /site-assets/151aca3282c67dc3.webp 3840w" src="/site-assets/151aca3282c67dc3.webp" />
+      <img className="hero-img" style={{ position: "absolute", height: "100%", width: "100%", inset: "0px", objectFit: "cover", objectPosition: "center center", color: "transparent", opacity: slide === 1 ? "1" : "0", transition: "opacity 0.8s" } as CSSProperties} alt="Viener Solar" loading="lazy" decoding="async" sizes="100vw" srcSet="/site-assets/c04f54534ec2ebfc.webp 640w, /site-assets/4f82afacf23f5962.webp 750w, /site-assets/c276c600528149d5.webp 828w, /site-assets/c3b007e10c5f2d2c.webp 1080w, /site-assets/966cc6f35ff00b3a.webp 1200w, /site-assets/d24edaf51844222c.webp 1920w, /site-assets/d24edaf51844222c.webp 2048w, /site-assets/d24edaf51844222c.webp 3840w" src="/site-assets/d24edaf51844222c.webp" />
       <div className="hero-overlay-mobile" style={{ position: "absolute", inset: "0px", backgroundColor: "rgba(0, 0, 0, 0.35)", zIndex: "1" }} />
       <div className="hero-section-wrap" style={{ position: "relative", zIndex: "2", width: "100%", height: "100%", display: "flex", alignItems: "center" }}>
         <div className="hero-content" style={{ width: "100%", maxWidth: "680px", margin: "0px auto", textAlign: "center", padding: "0px 1.25rem" }}>
@@ -386,8 +423,7 @@ function ImportedSection() {
         </div>
       </div>
       <div style={{ position: "absolute", bottom: "2rem", left: "50%", transform: "translateX(-50%)", display: "flex", gap: "0.5rem", zIndex: "2" }}>
-        <button style={{ width: "8px", height: "8px", borderRadius: "4px", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", backgroundColor: "rgba(255, 255, 255, 0.5)", cursor: "pointer", padding: "0px", transition: "0.3s" } as CSSProperties} aria-label="Ir para slide 1" />
-        <button style={{ width: "24px", height: "8px", borderRadius: "4px", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", backgroundColor: "rgb(255, 255, 255)", cursor: "pointer", padding: "0px", transition: "0.3s" } as CSSProperties} aria-label="Ir para slide 2" />
+        {[0, 1].map((item) => <button key={item} onClick={() => setSlide(item)} style={{ width: slide === item ? "24px" : "8px", height: "8px", borderRadius: "4px", border: "0", backgroundColor: slide === item ? "rgb(255,255,255)" : "rgba(255,255,255,0.5)", cursor: "pointer", padding: "0px", transition: "0.3s" } as CSSProperties} aria-label={`Ir para slide ${item + 1}`} aria-pressed={slide === item} />)}
       </div>
     </section>
   );
