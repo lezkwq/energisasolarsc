@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import type { CSSProperties } from "react";
+import { Children, cloneElement, isValidElement, useEffect, useState } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/equipamentos.css?raw";
 
@@ -12,6 +12,9 @@ export const Route = createFileRoute("/equipamentos")({
 function Index() {
   const [cookieAccepted, setCookieAccepted] = useState(false);
   const [whatsAppOpen, setWhatsAppOpen] = useState(true);
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState("Todas as categorias");
+  const [categoriesOpen, setCategoriesOpen] = useState(false);
   return (
     <>
       <style>{capturedCSS}</style>
@@ -26,17 +29,18 @@ function Index() {
                 <circle cx="11" cy="11" r="8" />
                 <path d="m21 21-4.3-4.3" />
               </svg>
-              <input style={{ width: "100%", padding: "0.75rem 1rem 0.75rem 2.6rem", borderRadius: "10px", border: "1.5px solid rgb(229, 231, 235)", outline: "none", fontSize: "0.95rem", backgroundColor: "rgb(255, 255, 255)", color: "var(--color-primary)", boxSizing: "border-box", transition: "border-color 0.2s", fontFamily: "inherit" } as CSSProperties} type="text" placeholder="Buscar equipamento..." defaultValue="" />
+              <input style={{ width: "100%", padding: "0.75rem 1rem 0.75rem 2.6rem", borderRadius: "10px", border: "1.5px solid rgb(229, 231, 235)", outline: "none", fontSize: "0.95rem", backgroundColor: "rgb(255, 255, 255)", color: "var(--color-primary)", boxSizing: "border-box", transition: "border-color 0.2s", fontFamily: "inherit" } as CSSProperties} type="text" placeholder="Buscar equipamento..." value={query} onChange={(event) => setQuery(event.target.value)} />
             </div>
             <div style={{ minWidth: "200px", position: "relative", flex: "1 1 0%", zIndex: "50" }}>
-              <button style={{ width: "100%", padding: "0.75rem 2.5rem 0.75rem 1rem", borderRadius: "10px", border: "1.5px solid rgb(229, 231, 235)", outline: "none", fontSize: "0.95rem", backgroundColor: "rgb(255, 255, 255)", color: "var(--color-gray)", boxSizing: "border-box", cursor: "pointer", textAlign: "left", transition: "border-color 0.2s", fontFamily: "inherit" } as CSSProperties} type="button">Todas as categorias</button>
+              <button style={{ width: "100%", padding: "0.75rem 2.5rem 0.75rem 1rem", borderRadius: "10px", border: "1.5px solid rgb(229, 231, 235)", outline: "none", fontSize: "0.95rem", backgroundColor: "rgb(255, 255, 255)", color: "var(--color-gray)", boxSizing: "border-box", cursor: "pointer", textAlign: "left", transition: "border-color 0.2s", fontFamily: "inherit" } as CSSProperties} type="button" onClick={() => setCategoriesOpen((open) => !open)} aria-expanded={categoriesOpen}>{category}</button>
               <svg style={{ position: "absolute", right: "0.875rem", top: "50%", transform: "translateY(-50%) rotate(0deg)", pointerEvents: "none", transition: "transform 0.2s" }} width="14" height="14" fill="none" stroke="var(--color-gray)" strokeWidth="2.5" viewBox="0 0 24 24">
                 <polyline points="6 9 12 15 18 9" />
               </svg>
+              {categoriesOpen && <div style={{ position: "absolute", top: "calc(100% + 6px)", left: "0", right: "0", backgroundColor: "white", borderRadius: "10px", border: "1.5px solid var(--color-secondary)", boxShadow: "0 8px 24px rgba(0,0,0,0.1)", zIndex: "9999", overflow: "hidden" }}>{["Todas as categorias", "Painel", "Inversor", "StringBox", "Estrutura", "Cabos", "Bateria", "EPM", "BESS", "Outros"].map((item) => <button key={item} type="button" onClick={() => { setCategory(item); setCategoriesOpen(false); }} style={{ width: "100%", padding: "0.75rem 1rem", border: "0", backgroundColor: category === item ? "var(--color-secondary)" : "white", color: category === item ? "white" : "var(--color-primary)", fontSize: "0.875rem", fontWeight: category === item ? "700" : "400", cursor: "pointer", textAlign: "left", fontFamily: "inherit" }}>{item}</button>)}</div>}
             </div>
           </div>
           <div style={{ opacity: "1", transform: "translateY(0px)", transition: "opacity 500ms ease-out 160ms, transform 500ms ease-out 160ms", position: "relative", zIndex: "1" } as CSSProperties}>
-            <div className="equip-grid">
+            <EquipmentGrid query={query} category={category}>
               <div className="equip-card-wrapper" style={{ animationDelay: "0ms", transform: "translateY(0px)", opacity: "1" } as CSSProperties}>
                 <a style={{ textDecoration: "none", display: "flex", height: "100%" }} href="/equipamentos/dah-solar-dhn-66z16dg">
                   <div style={{ backgroundColor: "rgb(255, 255, 255)", borderRadius: "6px", overflow: "hidden", border: "1px solid rgb(229, 231, 235)", cursor: "pointer", transition: "box-shadow 0.2s, transform 0.2s", display: "flex", flexDirection: "column", width: "100%" } as CSSProperties}>
@@ -1462,7 +1466,7 @@ function Index() {
                   </div>
                 </a>
               </div>
-            </div>
+            </EquipmentGrid>
           </div>
         </div>
       </div>
@@ -1486,6 +1490,23 @@ function Index() {
       </div>}
     </>
   );
+}
+
+
+function nodeText(node: ReactNode): string {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(nodeText).join(" ");
+  if (isValidElement<{ children?: ReactNode }>(node)) return nodeText(node.props.children);
+  return "";
+}
+function EquipmentGrid({ query, category, children }: { query: string; category: string; children: ReactNode }) {
+  const term = query.trim().toLocaleLowerCase("pt-BR");
+  return <div className="equip-grid">{Children.map(children, (child) => {
+    if (!isValidElement<{ children?: ReactNode; style?: CSSProperties }>(child)) return child;
+    const text = nodeText(child).toLocaleLowerCase("pt-BR");
+    const visible = (!term || text.includes(term)) && (category === "Todas as categorias" || text.includes(category.toLocaleLowerCase("pt-BR")));
+    return cloneElement(child, { style: { ...child.props.style, display: visible ? "block" : "none" } });
+  })}</div>;
 }
 
 function ImportedHeader() {

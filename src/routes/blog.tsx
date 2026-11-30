@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import type { CSSProperties } from "react";
+import { Children, cloneElement, isValidElement, useEffect, useState } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.css?raw";
 
@@ -12,6 +12,8 @@ export const Route = createFileRoute("/blog")({
 function Index() {
   const [cookieAccepted, setCookieAccepted] = useState(false);
   const [whatsAppOpen, setWhatsAppOpen] = useState(true);
+  const [category, setCategory] = useState("Todas as categorias");
+  const [categoriesOpen, setCategoriesOpen] = useState(false);
   return (
     <>
       <style>{capturedCSS}</style>
@@ -91,13 +93,14 @@ function Index() {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem", marginBottom: "1.5rem" }}>
           <h2 style={{ fontSize: "1.4rem", fontWeight: "700", color: "var(--color-primary)", margin: "0px" }}>Todas as notícias</h2>
           <div style={{ width: "100%", maxWidth: "220px", position: "relative", zIndex: "50" }}>
-            <button style={{ width: "100%", padding: "0.75rem 2.5rem 0.75rem 1rem", borderRadius: "10px", border: "1.5px solid rgb(229, 231, 235)", outline: "none", fontSize: "0.95rem", backgroundColor: "rgb(255, 255, 255)", color: "var(--color-primary)", fontWeight: "400", boxSizing: "border-box", cursor: "pointer", textAlign: "left", transition: "border-color 0.2s", fontFamily: "inherit" } as CSSProperties} type="button">Todas as categorias</button>
+            <button style={{ width: "100%", padding: "0.75rem 2.5rem 0.75rem 1rem", borderRadius: "10px", border: "1.5px solid rgb(229, 231, 235)", outline: "none", fontSize: "0.95rem", backgroundColor: "rgb(255, 255, 255)", color: "var(--color-primary)", fontWeight: "400", boxSizing: "border-box", cursor: "pointer", textAlign: "left", transition: "border-color 0.2s", fontFamily: "inherit" } as CSSProperties} type="button" onClick={() => setCategoriesOpen((open) => !open)} aria-expanded={categoriesOpen}>{category}</button>
             <svg style={{ position: "absolute", right: "0.875rem", top: "50%", transform: "translateY(-50%) rotate(0deg)", pointerEvents: "none", transition: "transform 0.2s" }} width="14" height="14" fill="none" stroke="var(--color-primary)" strokeWidth="2.5" viewBox="0 0 24 24">
               <polyline points="6 9 12 15 18 9" />
             </svg>
+            {categoriesOpen && <div style={{ position: "absolute", top: "calc(100% + 6px)", left: "0", right: "0", backgroundColor: "white", borderRadius: "10px", border: "1.5px solid var(--color-secondary)", boxShadow: "0 8px 24px rgba(0,0,0,0.1)", zIndex: "9999", overflow: "hidden" }}>{["Todas as categorias", "Mercado e Oportunidades", "Apoio ao Integrador", "DNA", "Educação Técnica", "Produtos e Especificações"].map((item) => <button key={item} type="button" onClick={() => { setCategory(item); setCategoriesOpen(false); }} style={{ width: "100%", padding: "0.75rem 1rem", border: "0", backgroundColor: category === item ? "var(--color-secondary)" : "white", color: category === item ? "white" : "var(--color-primary)", fontSize: "0.875rem", textAlign: "left", cursor: "pointer", fontFamily: "inherit" }}>{item}</button>)}</div>}
           </div>
         </div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gridAutoRows: "min-content", alignItems: "start", gap: "1.25rem", marginBottom: "2rem" } as CSSProperties}>
+        <FilteredBlogGrid category={category}>
           <a className="blog-post-card" style={{ textDecoration: "none", display: "block" }} href="/blog/como-o-integrador-pode-usar-as-tendencias-de-marketing-solar">
             <div style={{ backgroundColor: "rgb(255, 255, 255)", borderRadius: "8px", border: "1px solid var(--color-gray-light)", cursor: "pointer", transition: "box-shadow 0.2s, transform 0.2s", display: "flex", flexDirection: "column", width: "100%" } as CSSProperties}>
               <div style={{ width: "100%", aspectRatio: "4 / 3", backgroundColor: "var(--color-light)", position: "relative", flexShrink: "0", borderRadius: "8px 8px 0px 0px", overflow: "hidden" }}>
@@ -309,7 +312,7 @@ function Index() {
               </div>
             </div>
           </a>
-        </div>
+        </FilteredBlogGrid>
         <div style={{ backgroundColor: "var(--color-secondary)", borderRadius: "12px", padding: "1.25rem 1.5rem" }}>
           <div className="blog-newsletter-inner" style={{ display: "flex", flexWrap: "wrap" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "0.6rem", flexShrink: "0" }}>
@@ -348,6 +351,21 @@ function Index() {
       </div>}
     </>
   );
+}
+
+
+function blogNodeText(node: ReactNode): string {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(blogNodeText).join(" ");
+  if (isValidElement<{ children?: ReactNode }>(node)) return blogNodeText(node.props.children);
+  return "";
+}
+function FilteredBlogGrid({ category, children }: { category: string; children: ReactNode }) {
+  return <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gridAutoRows: "min-content", alignItems: "start", gap: "1.25rem", marginBottom: "2rem" } as CSSProperties}>{Children.map(children, (child) => {
+    if (!isValidElement<{ children?: ReactNode; style?: CSSProperties }>(child)) return child;
+    const visible = category === "Todas as categorias" || blogNodeText(child).includes(category);
+    return cloneElement(child, { style: { ...child.props.style, display: visible ? "block" : "none" } });
+  })}</div>;
 }
 
 function ImportedHeader() {
