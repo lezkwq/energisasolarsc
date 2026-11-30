@@ -1,0 +1,26 @@
+{
+  "images": [
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Ftrabalhe-conosco%2Ff1539945498b49e59b96593a7eb6a14a.jpg&w=750&q=75",
+      "complete": true,
+      "naturalWidth": 720,
+      "rect": {
+        "w": 648,
+        "h": 486
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Ftrabalhe-conosco%2Fc0a1598f20584e63bc598d3958099b08.jpg&w=750&q=75",
+      "complete": true,
+      "naturalWidth": 720,
+      "rect": {
+        "w": 648,
+        "h": 486
+      }
+    }
+  ],
+  "videos": [],
+  "styles": [
+    "https://viener.com.br/_next/static/chunks/23imx83ph_uu6.css"
+  ]
+}

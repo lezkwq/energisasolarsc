@@ -1,0 +1,125 @@
+{
+  "images": [
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fhero%2FDSC03651.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 390,
+        "h": 844
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fhero%2FDSC03648.jpg.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 390,
+        "h": 844
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fhistoria%2FDJI_0122.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 358,
+        "h": 268.5
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fhistoria%2FIMG_3820.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 358,
+        "h": 268.5
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fhistoria%2FDJI_0151.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 358,
+        "h": 268.5
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fhistoria%2FDJI_0934.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 358,
+        "h": 268.5
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fconecta%2FDesign_sem_nome_1.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 358,
+        "h": 268.5
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fevento%2FDSC01952.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 390,
+        "h": 360
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fevento%2FDSC02021_pmCj0Vv.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 390,
+        "h": 360
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fsobre%2Fevento%2FDSC02427.jpg&w=640&q=70",
+      "complete": true,
+      "naturalWidth": 390,
+      "rect": {
+        "w": 390,
+        "h": 360
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Ftreinamentos%2FIMG_3919.jpg&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 169,
+        "h": 169
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Ftreinamentos%2FIMG_4123.jpg&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 169,
+        "h": 169
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Ftreinamentos%2FIMG_3918.jpg&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 169,
+        "h": 169
+      }
+    }
+  ],
+  "videos": [],
+  "styles": [
+    "https://viener.com.br/_next/static/chunks/23imx83ph_uu6.css"
+  ]
+}

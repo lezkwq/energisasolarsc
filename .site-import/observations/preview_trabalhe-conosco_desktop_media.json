@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "src": "http://localhost:8080/site-assets/e0af9eb8120e5866.webp",
+      "complete": true,
+      "naturalWidth": 720,
+      "rect": {
+        "w": 648,
+        "h": 486
+      }
+    },
+    {
+      "src": "http://localhost:8080/site-assets/d32afbf3fd590123.webp",
+      "complete": true,
+      "naturalWidth": 720,
+      "rect": {
+        "w": 648,
+        "h": 486
+      }
+    }
+  ],
+  "videos": []
+}

@@ -1,0 +1,863 @@
+{
+  "images": [
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdah-solar-dhn-66z16dg-1746.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fgokin-solar-gk-4-66htbd-620m-f-2002.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fminasol-ms-b-610-1747.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdyness-d36lxc-5-220v-512kwh-36kw-off-grid-2088.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fauxsol-asn-4sl-g2-2160.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fauxsol-asn-6sl-g2-2159.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fauxsol-asn-3sl-1800.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fauxsol-asn-75sl-1741.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fauxsol-asn-15tl-g2-2164.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fauxsol-asn-25tl-2161.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdeye-sun-12ksg04lp3-eu-1738.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdeye-sun-15k-sg05lp3-eu-sm2-2082.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdeye-sun-105k-g02p1-eu-cm2-p-2106.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdeye-sun-40k-g03-1668.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdeye-sun-60k-g-1669.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Flivoltek-gt1-10kt2-1728.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Flivoltek-gt1-6kd2-1726.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Flivoltek-gt1-7k5t2-1727.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Flivoltek-gt3-15kd1-1729.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Flivoltek-gt3-20kd1-1730.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Flivoltek-gt3-25kd1-1731.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fnansen-asn-10sl-1744.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fnansen-asn-75sl-2004.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsofar-75ktlx-g3-2048.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh1p5k-l-plus-1680.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh1p5k-l-plus-1-2109.webp&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh2p75k02-sv-yd-l-1703.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p100k10-nv-yd-h-1721.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-s6-eh3p10k2-lv-yd-l-1981.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p15k-h-lv-1975.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p25k-h-lv-1972.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p35k-h-lv-1969.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p375k-h-bat-hv-1712.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p30k-h-bat-hv-1709.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p75k10-nv-yd-h-1718.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p75k10-lv-yd-h-1978.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-s6-eh3p7k2-lv-yd-l-1984.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gr1p10k03-nv-nd-1700.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gr1p3k-m-1594.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gr1p4k-s-1693.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gr1p5k-s-1598.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gr1p6k-s-1691.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gr1p75k-1667.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gc110k-1988.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gr3p15k-1604.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gc15k-lv-1630.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gr3p17k-1607.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gr3p20k-1664.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gc25k-2115.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-solis-25k-lv-1633.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gc30k-1615.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gc3p375k04-nv-nd-1963.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gc375k-1618.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gc375k-lv-1636.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gc50k-1621.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gc50k-lv-1734.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gr3p60k05-nv-nd-2023.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s5-gc60k-1624.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-solis-75k-5g-pro-1627.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-gc75k-lv-1685.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Funipower-upinv3000-48-220-1756.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Funipower-upinv5000-48-220-1754.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Flivoltek-gt1-5kd2-1725.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdeye-sun-m225g4-eu-q0-i-1735.png&w=256&q=75",
+      "complete": true,
+      "naturalWidth": 195,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p125k10-nv-yd-h-bat-hv-1724.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-s6-eh3p50k-h-bat-hv-1715.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Funipower-45kw48kwh-120v-1990.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Funipower-5kw48kwh-220v-1997.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Funipower-5kw96kwh-220v-1994.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-2e2s-1040vcc-32a-ip65-1670.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 162.671875,
+        "h": 162.671875
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-3e3s-1040vcc-32a-ip65-1675.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 162.671875,
+        "h": 162.671875
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-4e2s-1040vcc-20a-ip65-1672.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 162.671875,
+        "h": 162.671875
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fpratyc-carport-1889.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-solo-para-8-modulos-1134mm-1643.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-3035mm-h2-1645.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-h2-1646.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-autobrocante-100mm-1648.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-base-madeira-1649.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-base-metalica-1650.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-estrutura-1651.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 139.984375,
+        "h": 139.984375
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-estrutura-telhado-1652.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 161.34375,
+        "h": 161.34375
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-4mm-1638.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-4mm-1-1639.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-6mm-1637.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-6mm-1-1640.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fdyness-lv-dl5of-512kwh-512v-100ah-2087.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Funipower-uplfp48-100iw-1681.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Funipower-uplfp48-100-3u-en-estacionaria-lv-1753.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-evercore-100kwh-1845.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-evercore-120kwh-1847.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-evercore-261kwh-1849.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-solis-epm3-5g-pro-1686.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 145.640625,
+        "h": 145.640625
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-mc4-1641.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 153.703125,
+        "h": 153.703125
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fviener-gaveta-6-unidades-1748.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 167,
+        "h": 167
+      }
+    },
+    {
+      "src": "https://viener.com.br/_next/image?url=https%3A%2F%2Fsite-viener-prod-media.s3.amazonaws.com%2Fsolar%2Fequipamentos%2Fimagens%2Fsolis-wifi-1674.png&w=3840&q=75",
+      "complete": false,
+      "naturalWidth": 0,
+      "rect": {
+        "w": 135.46875,
+        "h": 135.46875
+      }
+    }
+  ],
+  "videos": [],
+  "styles": [
+    "https://viener.com.br/_next/static/chunks/23imx83ph_uu6.css"
+  ]
+}
