@@ -1,24 +1,13 @@
-# energisasolarsc
+# Energisa Solar
 
-Imported website: https://viener.com.br/
+Site institucional de página única da Energisa Solar, empresa de equipamentos e soluções em energia solar localizada em Florianópolis, Santa Catarina.
 
-This project was built with [Lovable](https://lovable.dev).
+## Desenvolvimento
 
-## Build with Lovable
+Instale as dependências com npm install e inicie o ambiente local com npm run dev.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/f5d753d0-7e0a-47cc-aa47-e4eedcaadd65).
+## Verificações
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Os comandos disponíveis são npm run lint, npm run test e npm run build.
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+A página inicial concentra as informações da empresa, os projetos, a localização e os canais oficiais de contato. Os endereços antigos de páginas internas redirecionam para a página inicial.
