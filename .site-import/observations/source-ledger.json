@@ -50,19 +50,6 @@
     "environment": "source",
     "route": "/",
     "viewport": "desktop",
-    "control": "desktop solutions menu",
-    "trigger": "Hover Soluções",
-    "expected": "Show solution links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/_desktop_solutions_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/_desktop_solutions_before.png"
-    ]
-  },
-  {
-    "environment": "source",
-    "route": "/",
-    "viewport": "desktop",
     "control": "scroll and header",
     "trigger": "Wheel down",
     "expected": "Reveal content and record header state",
@@ -243,19 +230,6 @@
       "screenshots/source_home_phone_top_initial.png"
     ],
     "pageErrors": []
-  },
-  {
-    "environment": "source",
-    "route": "/",
-    "viewport": "phone",
-    "control": "phone navigation",
-    "trigger": "Tap header menu",
-    "expected": "Open navigation with main links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/_phone_menu_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/_phone_menu_before.png"
-    ]
   },
   {
     "environment": "source",
@@ -446,19 +420,6 @@
     "environment": "source",
     "route": "/equipamentos",
     "viewport": "desktop",
-    "control": "desktop solutions menu",
-    "trigger": "Hover Soluções",
-    "expected": "Show solution links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/equipamentos_desktop_solutions_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/equipamentos_desktop_solutions_before.png"
-    ]
-  },
-  {
-    "environment": "source",
-    "route": "/equipamentos",
-    "viewport": "desktop",
     "control": "scroll and header",
     "trigger": "Wheel down",
     "expected": "Reveal content and record header state",
@@ -639,19 +600,6 @@
       "screenshots/source_equipamentos_phone_top_initial.png"
     ],
     "pageErrors": []
-  },
-  {
-    "environment": "source",
-    "route": "/equipamentos",
-    "viewport": "phone",
-    "control": "phone navigation",
-    "trigger": "Tap header menu",
-    "expected": "Open navigation with main links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/equipamentos_phone_menu_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/equipamentos_phone_menu_before.png"
-    ]
   },
   {
     "environment": "source",
@@ -855,19 +803,6 @@
     "environment": "source",
     "route": "/blog",
     "viewport": "desktop",
-    "control": "desktop solutions menu",
-    "trigger": "Hover Soluções",
-    "expected": "Show solution links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/blog_desktop_solutions_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/blog_desktop_solutions_before.png"
-    ]
-  },
-  {
-    "environment": "source",
-    "route": "/blog",
-    "viewport": "desktop",
     "control": "scroll and header",
     "trigger": "Wheel down",
     "expected": "Reveal content and record header state",
@@ -1048,19 +983,6 @@
       "screenshots/source_blog_phone_top_initial.png"
     ],
     "pageErrors": []
-  },
-  {
-    "environment": "source",
-    "route": "/blog",
-    "viewport": "phone",
-    "control": "phone navigation",
-    "trigger": "Tap header menu",
-    "expected": "Open navigation with main links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/blog_phone_menu_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/blog_phone_menu_before.png"
-    ]
   },
   {
     "environment": "source",
@@ -1258,19 +1180,6 @@
       "screenshots/source_fale-conosco_desktop_top_initial.png"
     ],
     "pageErrors": []
-  },
-  {
-    "environment": "source",
-    "route": "/fale-conosco",
-    "viewport": "desktop",
-    "control": "desktop solutions menu",
-    "trigger": "Hover Soluções",
-    "expected": "Show solution links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/fale-conosco_desktop_solutions_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/fale-conosco_desktop_solutions_before.png"
-    ]
   },
   {
     "environment": "source",
@@ -1509,19 +1418,6 @@
     "environment": "source",
     "route": "/fale-conosco",
     "viewport": "phone",
-    "control": "phone navigation",
-    "trigger": "Tap header menu",
-    "expected": "Open navigation with main links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/fale-conosco_phone_menu_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/fale-conosco_phone_menu_before.png"
-    ]
-  },
-  {
-    "environment": "source",
-    "route": "/fale-conosco",
-    "viewport": "phone",
     "control": "scroll and header",
     "trigger": "Wheel down",
     "expected": "Reveal content and record header state",
@@ -1743,19 +1639,6 @@
     "environment": "source",
     "route": "/trabalhe-conosco",
     "viewport": "desktop",
-    "control": "desktop solutions menu",
-    "trigger": "Hover Soluções",
-    "expected": "Show solution links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/trabalhe-conosco_desktop_solutions_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/trabalhe-conosco_desktop_solutions_before.png"
-    ]
-  },
-  {
-    "environment": "source",
-    "route": "/trabalhe-conosco",
-    "viewport": "desktop",
     "control": "scroll and header",
     "trigger": "Wheel down",
     "expected": "Reveal content and record header state",
@@ -1941,19 +1824,6 @@
     "environment": "source",
     "route": "/trabalhe-conosco",
     "viewport": "phone",
-    "control": "phone navigation",
-    "trigger": "Tap header menu",
-    "expected": "Open navigation with main links",
-    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/trabalhe-conosco_phone_menu_open.html'",
-    "status": "failed",
-    "screenshots": [
-      "screenshots/source_/trabalhe-conosco_phone_menu_before.png"
-    ]
-  },
-  {
-    "environment": "source",
-    "route": "/trabalhe-conosco",
-    "viewport": "phone",
     "control": "scroll and header",
     "trigger": "Wheel down",
     "expected": "Reveal content and record header state",
@@ -2087,5 +1957,1755 @@
     "screenshots": [
       "screenshots/source_trabalhe-conosco_phone_returned_top.png"
     ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Click Soluções",
+    "expected": "Show all five solution links",
+    "observed": [
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_desktop_solutions_before.png",
+      "screenshots/source_home_desktop_solutions_open.png"
+    ],
+    "dom": "dom/source_home_desktop_solutions_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": {
+      "greetingVisible": false,
+      "links": []
+    },
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_home_desktop_whatsapp.png"
+    ],
+    "dom": "dom/source_home_desktop_whatsapp.html"
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "hero carousel",
+    "trigger": "Tap Ir para slide 2",
+    "expected": "Show second hero slide",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_label(re.compile(r\"Ir para slide 2\", re.IGNORECASE)).first\\n    - locator resolved to <button aria-label=\"Ir para slide 2\"></button>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  2 × retrying click action\\n      - waiting 100ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n  3 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <div>…</div> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div>…</div> from <div>…</div> subtree intercepts pointer events\\n  2 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> intercepts pointer events\\n  2 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <div>…</div> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "regional seller CTA",
+    "trigger": "Click Conheça aqui",
+    "expected": "Open regional seller next step",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Conheça aqui\", re.IGNORECASE)).first\\n    - locator resolved to <button>Conheça aqui</button>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n  3 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> intercepts pointer events\\n  2 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap Abrir menu",
+    "expected": "Open navigation with main links",
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Contatos",
+        "href": "/contatos"
+      },
+      {
+        "text": "Fale conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "Saiba mais",
+        "href": "/politica-de-privacidade"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_phone_menu_before.png",
+      "screenshots/source_home_phone_menu_open.png"
+    ],
+    "dom": "dom/source_home_phone_menu_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "phone solutions submenu",
+    "trigger": "Tap Soluções in open menu",
+    "expected": "Show five solution links and submenu navigation",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Soluções\", re.IGNORECASE)).last\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_label(re.compile(r\"Fale conosco pelo WhatsApp\", re.IGNORECASE)).first\\n    - locator resolved to <button aria-label=\"Fale conosco pelo WhatsApp\">…</button>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n      - waiting 100ms\\n    15 × waiting for element to be visible, enabled and stable\\n       - element is visible, enabled and stable\\n       - scrolling into view if needed\\n       - done scrolling\\n       - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n     - retrying click action\\n       - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "hero carousel",
+    "trigger": "Tap Ir para slide 2",
+    "expected": "Show second hero slide",
+    "observed": "ValueError('not enough values to unpack (expected 4, got 3)')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "regional seller CTA",
+    "trigger": "Click Conheça aqui",
+    "expected": "Open regional seller next step",
+    "observed": "✕\nEntre em contato\n\nPreencha os dados e fale com nossa equipe pelo WhatsApp.\n\nNome completo *\nTelefone *\nE-mail *\nVocê é *\nSelecione...\nCom qual setor deseja falar? *\nComercial\nSuporte Técnico\nRecepção\nEstado *\nUF\nCidade *\nSelecione o estado primeiro\nMensagem *\nEnviar e continuar no WhatsApp\n\nHorário de atendimento: Seg a Sex, 07:30 às 11:45 — 13:15 às 17:30\n\nDistribuindo energia,\ngerando conexões\n\nSoluções solares completas e confiáveis para o presente e futuro sustentável. Transforme energia em oportunidades.\n\n01.\n\nMissão\n\nPensamos no futuro do nosso planeta e, por isso, nos dedicamos a apresentar ao nosso público soluções tecnológicas que visam efeitos ecologicamente mais sustentáveis.\n\n02.\n\nVisão\n\nSer referência nacional em distribuição de soluções para geração de energia elétrica fotovoltaica, conectando pessoas e empresas a um futuro mais sustentável através de inovação e excelência no atendimento.\n\n03.\n\nValores\n\nSustentabilidade, inovação, transparência e compromisso com o cliente. Acreditamos em relações de longo prazo baseadas em confiança e resultados concretos.\n\nNossa história\n\nMais do que distribuir equipamentos, a Viener nasceu para conectar pessoas através da energia. Fundada em 2019, em Santa Catarina, a empresa surgiu da visão de que a energia solar seria uma das grandes protagonistas da transformação energética do país. Desde então, construímos uma trajetória baseada em confiança, proximidade e inovação, oferecendo soluções que ajudam integradores e clientes a transformar o potencial do sol em desenvolvimento, economia e sustentabilidade. Hoje, seguimos firmes em nosso propósito de distribuir energia e gerar conexões que impulsionam o futuro.\n\nConecta\n\nO Conecta surgiu como um evento, voltado a conhecimento, networking e aproximação dos nossos integradores.\n\nA primeira edição aconteceu em 2025 em nossa empresa, reunindo grandes nomes do setor solar, fornecedores, integradores e colaboradores para gerar conexões de sucesso.\n\nHoje o Conecta continua, como treinamentos onlines ou presenciais, para entender cada vez mais as novidades que o mercado trás.\n\nTreinamentos\n\nAplicações Práticas\n\nApresentação da Estrutura da Empresa\n\nTreinamento Técnico\n\nÁrea de Atuação\n\nCom abrangência nacional, a Viener distribui equipamentos\nfotovoltaicos de alta qualidade para integradores\ne instaladores em todos os estados brasileiros,\ncom suporte técnico e comercial dedicado.\n\nVenha conhecer o vendedor de sua região\n\nConheça aqui\nLocalização\n\nVisite-nos e conheça nossa estrutura\n\nNAVEGAÇÃO\n\nHome\nEquipamentos\nBlog\n\nCONTATOS\n\nContatos\nFale conosco\nTrabalhe conosco\n\nSOLUÇÕES\n\nOn-grid\nOff-grid\nHíbrido\nBESS\nFiname\n\nSIGA A VIENER\n\n© 2026 Viener. Todos os direitos reservados.\n\n✕\n\nViener Solar\n\nOlá! Como posso ajudar? 👋\n\nEste site utiliza cookies e coleta dados de navegação para melhorar sua experiência. Nenhum dado pessoal sensível é coletado. Saiba mais.\n\nEntendi",
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_phone_seller_before.png",
+      "screenshots/source_home_phone_seller_open.png"
+    ],
+    "dom": "dom/source_home_phone_seller_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Click Soluções",
+    "expected": "Show all five solution links",
+    "observed": [
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Inversor\n\nALL-IN-ONE Dyness AquaVolt-LV\n\n(D3,6LXC-5) 220V 5,12kWh 3,6kW OFF-GRID",
+        "href": "/equipamentos/dyness-d36lxc-5-220v-512kwh-36kw-off-grid"
+      },
+      {
+        "text": "Inversor\n\nInversor Deye Híbrido Tri 12kW BAT LV\n\nSUN-12KSG04LP3-EU",
+        "href": "/equipamentos/deye-sun-12ksg04lp3-eu"
+      },
+      {
+        "text": "Inversor\n\nInversor Deye Híbrido Tri 380V 15kW\n\nSUN-15K-SG05LP3-EU-SM2",
+        "href": "/equipamentos/deye-sun-15k-sg05lp3-eu-sm2"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Mono 5kW 220V\n\nS6-EH1P5K-L-PLUS",
+        "href": "/equipamentos/solis-s6-eh1p5k-l-plus"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Mono 7.5kW 220V\n\nS6-EH1P5K-L-PLUS",
+        "href": "/equipamentos/solis-s6-eh1p5k-l-plus-1"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido SPLIT PHASE 7.5kW BAT LV\n\nS6-EH2P7.5K02-SV-YD-L BAT LV",
+        "href": "/equipamentos/solis-s6-eh2p75k02-sv-yd-l"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 100kW BAT HV\n\nS6-EH3P100K10-NV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p100k10-nv-yd-h"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 10kW LV 220V\n\nS6-EH3P10K2-LV-YD-L",
+        "href": "/equipamentos/viener-s6-eh3p10k2-lv-yd-l"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 15kW LV 220V\n\nS6-EH3P15K-H-LV",
+        "href": "/equipamentos/solis-s6-eh3p15k-h-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 25kW LV 220V\n\nS6-EH3P25K-H-LV",
+        "href": "/equipamentos/solis-s6-eh3p25k-h-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 35kW LV 220V\n\nS6-EH3P35K-H-LV",
+        "href": "/equipamentos/solis-s6-eh3p35k-h-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 37.5kW BAT HV\n\nS6-EH3P37,5K-H",
+        "href": "/equipamentos/solis-s6-eh3p375k-h-bat-hv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 380V 30K BAT HV\n\nS6-EH3P30K-H",
+        "href": "/equipamentos/solis-s6-eh3p30k-h-bat-hv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 75K BAT HV\n\nS6-EH3P75K10-NV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p75k10-nv-yd-h"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 75kW LV 220V\n\nS6-EH3P75K10-LV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p75k10-lv-yd-h"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 7K LV 220V\n\nS6-EH3P7K2-LV-YD-L",
+        "href": "/equipamentos/viener-s6-eh3p7k2-lv-yd-l"
+      },
+      {
+        "text": "Inversor\n\nSolis Híbrido Tri 125kW BAT HV\n\nS6-EH3P125K10-NV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p125k10-nv-yd-h-bat-hv"
+      },
+      {
+        "text": "Inversor\n\nSolis Híbrido Tri 380V 50K BAT HV\n\nS6-EH3P50K-H",
+        "href": "/equipamentos/solis-s6-eh3p50k-h-bat-hv"
+      },
+      {
+        "text": "BESS\n\nBESS Solis Evercore 100kWh\n\nEvercore 100kWh",
+        "href": "/equipamentos/solis-evercore-100kwh"
+      },
+      {
+        "text": "BESS\n\nBESS Solis Evercore 120kWh\n\nEvercore 120kWh",
+        "href": "/equipamentos/solis-evercore-120kwh"
+      },
+      {
+        "text": "BESS\n\nBESS Solis Evercore 261kWh\n\nEvercore 261kWh",
+        "href": "/equipamentos/solis-evercore-261kwh"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_desktop_solutions_before.png",
+      "screenshots/source_equipamentos_desktop_solutions_open.png"
+    ],
+    "dom": "dom/source_equipamentos_desktop_solutions_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": {
+      "greetingVisible": false,
+      "links": []
+    },
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_equipamentos_desktop_whatsapp.png"
+    ],
+    "dom": "dom/source_equipamentos_desktop_whatsapp.html"
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "equipment search",
+    "trigger": "Type Dyness",
+    "expected": "Show only matching equipment",
+    "observed": "ValueError('not enough values to unpack (expected 4, got 3)')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "equipment product",
+    "trigger": "Click first filtered product",
+    "expected": "Open product details route",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for locator(\"a[href^=\\\\\"/equipamentos/\\\\\"]:visible\").first\\n    - locator resolved to <a href=\"/equipamentos/dah-solar-dhn-66z16dg\">…</a>\\n  - attempting click action\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 20ms\\n    - waiting for element to be visible, enabled and stable\\n  - element was detached from the DOM, retrying\\n    - locator resolved to <a href=\"/equipamentos/dyness-d36lxc-5-220v-512kwh-36kw-off-grid\">…</a>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> intercepts pointer events\\n    - retrying click action\\n      - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  14 × retrying click action\\n       - waiting 500ms\\n       - waiting for element to be visible, enabled and stable\\n       - element is visible, enabled and stable\\n       - scrolling into view if needed\\n       - done scrolling\\n       - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap Abrir menu",
+    "expected": "Open navigation with main links",
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Fale Conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe Conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Plataforma",
+        "href": "https://plataforma.viener.com.br"
+      },
+      {
+        "text": "Painel\n\nMódulo Dah Solar Bifacial 620W\n\nDHN-66Z16/DG",
+        "href": "/equipamentos/dah-solar-dhn-66z16dg"
+      },
+      {
+        "text": "Painel\n\nMódulo Gokin Solar Bifacial 620W\n\nGK-4-66HTBD-620M-F",
+        "href": "/equipamentos/gokin-solar-gk-4-66htbd-620m-f"
+      },
+      {
+        "text": "Painel\n\nMódulo Minasol Bifacial 610W Nacional\n\nMS-B-610",
+        "href": "/equipamentos/minasol-ms-b-610"
+      },
+      {
+        "text": "Inversor\n\nALL-IN-ONE Dyness AquaVolt-LV\n\n(D3,6LXC-5) 220V 5,12kWh 3,6kW OFF-GRID",
+        "href": "/equipamentos/dyness-d36lxc-5-220v-512kwh-36kw-off-grid"
+      },
+      {
+        "text": "Inversor\n\nInversor Auxsol Mono 220V 4kW\n\nASN-4SL-G2",
+        "href": "/equipamentos/auxsol-asn-4sl-g2"
+      },
+      {
+        "text": "Inversor\n\nInversor Auxsol Mono 220V 6kW\n\nASN-6SL-G2",
+        "href": "/equipamentos/auxsol-asn-6sl-g2"
+      },
+      {
+        "text": "Inversor\n\nInversor Auxsol Mono 3K\n\nASN-3SL-G2",
+        "href": "/equipamentos/auxsol-asn-3sl"
+      },
+      {
+        "text": "Inversor\n\nInversor Auxsol Mono 7,5kW\n\nASN-7,5SL-G2-PRO",
+        "href": "/equipamentos/auxsol-asn-75sl"
+      },
+      {
+        "text": "Inversor\n\nInversor Auxsol Tri 380V 15kW\n\nASN-15TL-G2",
+        "href": "/equipamentos/auxsol-asn-15tl-g2"
+      },
+      {
+        "text": "Inversor\n\nInversor Auxsol Tri 380V 25kW\n\nASN-25TL",
+        "href": "/equipamentos/auxsol-asn-25tl"
+      },
+      {
+        "text": "Inversor\n\nInversor Deye Híbrido Tri 12kW BAT LV\n\nSUN-12KSG04LP3-EU",
+        "href": "/equipamentos/deye-sun-12ksg04lp3-eu"
+      },
+      {
+        "text": "Inversor\n\nInversor Deye Híbrido Tri 380V 15kW\n\nSUN-15K-SG05LP3-EU-SM2",
+        "href": "/equipamentos/deye-sun-15k-sg05lp3-eu-sm2"
+      },
+      {
+        "text": "Inversor\n\nInversor Deye Mono 10kW 220V\n\nSUN-10,5K-G02P1-EU-CM2-P",
+        "href": "/equipamentos/deye-sun-105k-g02p1-eu-cm2-p"
+      },
+      {
+        "text": "Inversor\n\nInversor Deye Tri 40kW\n\nSUN-40K-G03",
+        "href": "/equipamentos/deye-sun-40k-g03"
+      },
+      {
+        "text": "Inversor\n\nInversor Deye Tri 60K\n\nSUN-60K-G",
+        "href": "/equipamentos/deye-sun-60k-g"
+      },
+      {
+        "text": "Inversor\n\nInversor Livoltek Mono 10kW\n\nGT1-10KT2",
+        "href": "/equipamentos/livoltek-gt1-10kt2"
+      },
+      {
+        "text": "Inversor\n\nInversor Livoltek Mono 6kW\n\nGT1-6KD2",
+        "href": "/equipamentos/livoltek-gt1-6kd2"
+      },
+      {
+        "text": "Inversor\n\nInversor Livoltek Mono 7.5kW\n\nGT1-7K5T2",
+        "href": "/equipamentos/livoltek-gt1-7k5t2"
+      },
+      {
+        "text": "Inversor\n\nInversor Livoltek Tri 15kW\n\nGT3-15KD1",
+        "href": "/equipamentos/livoltek-gt3-15kd1"
+      },
+      {
+        "text": "Inversor\n\nInversor Livoltek Tri 20kW\n\nGT3-20KD1",
+        "href": "/equipamentos/livoltek-gt3-20kd1"
+      },
+      {
+        "text": "Inversor\n\nInversor Livoltek Tri 25kW\n\nGT3-25KD1",
+        "href": "/equipamentos/livoltek-gt3-25kd1"
+      },
+      {
+        "text": "Inversor\n\nInversor Nansen Mono 10kW\n\nASN-10SL",
+        "href": "/equipamentos/nansen-asn-10sl"
+      },
+      {
+        "text": "Inversor\n\nInversor Nansen Mono 7.5kW\n\nASN-7.5SL",
+        "href": "/equipamentos/nansen-asn-75sl"
+      },
+      {
+        "text": "Inversor\n\nInversor Sofar Tri 75kW\n\n75KTLX-G3",
+        "href": "/equipamentos/sofar-75ktlx-g3"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Mono 5kW 220V\n\nS6-EH1P5K-L-PLUS",
+        "href": "/equipamentos/solis-s6-eh1p5k-l-plus"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Mono 7.5kW 220V\n\nS6-EH1P5K-L-PLUS",
+        "href": "/equipamentos/solis-s6-eh1p5k-l-plus-1"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido SPLIT PHASE 7.5kW BAT LV\n\nS6-EH2P7.5K02-SV-YD-L BAT LV",
+        "href": "/equipamentos/solis-s6-eh2p75k02-sv-yd-l"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 100kW BAT HV\n\nS6-EH3P100K10-NV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p100k10-nv-yd-h"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 10kW LV 220V\n\nS6-EH3P10K2-LV-YD-L",
+        "href": "/equipamentos/viener-s6-eh3p10k2-lv-yd-l"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 15kW LV 220V\n\nS6-EH3P15K-H-LV",
+        "href": "/equipamentos/solis-s6-eh3p15k-h-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 25kW LV 220V\n\nS6-EH3P25K-H-LV",
+        "href": "/equipamentos/solis-s6-eh3p25k-h-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 35kW LV 220V\n\nS6-EH3P35K-H-LV",
+        "href": "/equipamentos/solis-s6-eh3p35k-h-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 37.5kW BAT HV\n\nS6-EH3P37,5K-H",
+        "href": "/equipamentos/solis-s6-eh3p375k-h-bat-hv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 380V 30K BAT HV\n\nS6-EH3P30K-H",
+        "href": "/equipamentos/solis-s6-eh3p30k-h-bat-hv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 75K BAT HV\n\nS6-EH3P75K10-NV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p75k10-nv-yd-h"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 75kW LV 220V\n\nS6-EH3P75K10-LV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p75k10-lv-yd-h"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Híbrido Tri 7K LV 220V\n\nS6-EH3P7K2-LV-YD-L",
+        "href": "/equipamentos/viener-s6-eh3p7k2-lv-yd-l"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Mono 10kW\n\nS6-GR1P10K03-NV-ND",
+        "href": "/equipamentos/solis-s6-gr1p10k03-nv-nd"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Mono 3kW Mini\n\nS6-GR1P3K-M",
+        "href": "/equipamentos/solis-s6-gr1p3k-m"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Mono 4kW\n\nS6-GR1P4K-S",
+        "href": "/equipamentos/solis-s6-gr1p4k-s"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Mono 5kW\n\nS6-GR1P5K-S",
+        "href": "/equipamentos/solis-s6-gr1p5k-s"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Mono 6kW\n\nS6-GR1P6K-S",
+        "href": "/equipamentos/solis-s6-gr1p6k-s"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Mono 7.5kW\n\nS6-GR1P7.5K2",
+        "href": "/equipamentos/solis-s6-gr1p75k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 110kW\n\nS6-GC110K",
+        "href": "/equipamentos/solis-s6-gc110k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 15kW\n\nS5-GR3P15K",
+        "href": "/equipamentos/solis-s5-gr3p15k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 15kW LV 220V\n\nS5-GC15K-LV",
+        "href": "/equipamentos/solis-s5-gc15k-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 17kW\n\nS5-GR3P17K",
+        "href": "/equipamentos/solis-s5-gr3p17k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 20kW\n\nS5-GR3P20K",
+        "href": "/equipamentos/solis-s5-gr3p20k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 25kW\n\nS5-GC25K(21A)",
+        "href": "/equipamentos/solis-s5-gc25k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 25kW LV 220V\n\nSOLIS-25K-LV",
+        "href": "/equipamentos/solis-solis-25k-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 30kW\n\nS5-GC30K",
+        "href": "/equipamentos/solis-s5-gc30k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 35.5kW\n\nS6-GC3P37,5K04-NV-ND",
+        "href": "/equipamentos/solis-s6-gc3p375k04-nv-nd"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 37.5kW\n\nS5-GC37.5K",
+        "href": "/equipamentos/solis-s5-gc375k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 37.5kW LV 220V\n\nS5-GC37.5K-LV",
+        "href": "/equipamentos/solis-s5-gc375k-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 50kW\n\nS5-GC50K",
+        "href": "/equipamentos/solis-s5-gc50k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 50kW LV 220V\n\nS6-GC50K-LV",
+        "href": "/equipamentos/solis-s6-gc50k-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 60kW\n\nS6-GR3P60K05-NV-ND",
+        "href": "/equipamentos/solis-s6-gr3p60k05-nv-nd"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 60kW\n\nS5-GC60K",
+        "href": "/equipamentos/solis-s5-gc60k"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 75kW\n\nSOLIS-75K-5G-PRO",
+        "href": "/equipamentos/solis-solis-75k-5g-pro"
+      },
+      {
+        "text": "Inversor\n\nInversor Solis Tri 75kW LV 220V\n\nS6-GC75K-LV",
+        "href": "/equipamentos/solis-s6-gc75k-lv"
+      },
+      {
+        "text": "Inversor\n\nInversor Unipower Off Grid Mono 3kW\n\nUPINV3000-48-220",
+        "href": "/equipamentos/unipower-upinv3000-48-220"
+      },
+      {
+        "text": "Inversor\n\nInversor Unipower Off Grid Mono 5kW\n\nUPINV5000-48-220",
+        "href": "/equipamentos/unipower-upinv5000-48-220"
+      },
+      {
+        "text": "Inversor\n\nInvesor Livoltek Mono 5kW\n\nGT1-5KD2",
+        "href": "/equipamentos/livoltek-gt1-5kd2"
+      },
+      {
+        "text": "Inversor\n\nMicro Inversor Deye Mono 2.25kW\n\nSUN-M225G4-EU-Q0-I",
+        "href": "/equipamentos/deye-sun-m225g4-eu-q0-i"
+      },
+      {
+        "text": "Inversor\n\nSolis Híbrido Tri 125kW BAT HV\n\nS6-EH3P125K10-NV-YD-H",
+        "href": "/equipamentos/solis-s6-eh3p125k10-nv-yd-h-bat-hv"
+      },
+      {
+        "text": "Inversor\n\nSolis Híbrido Tri 380V 50K BAT HV\n\nS6-EH3P50K-H",
+        "href": "/equipamentos/solis-s6-eh3p50k-h-bat-hv"
+      },
+      {
+        "text": "Inversor\n\nUnipower Home Slim 4,5kW/4,8kWh 120V\n\n4,5kW/4,8kWh 120V",
+        "href": "/equipamentos/unipower-45kw48kwh-120v"
+      },
+      {
+        "text": "Inversor\n\nUnipower Home Slim 5kW/4,8kWh 220V\n\n5kW/4,8kWh 220V",
+        "href": "/equipamentos/unipower-5kw48kwh-220v"
+      },
+      {
+        "text": "Inversor\n\nUnipower Home Slim 5kW/9,6kWh 220V\n\n5kW/9,6kWh 220V",
+        "href": "/equipamentos/unipower-5kw96kwh-220v"
+      },
+      {
+        "text": "StringBox\n\nString Box 2E 2S\n\n2E2S 1040Vcc 32A IP65",
+        "href": "/equipamentos/viener-2e2s-1040vcc-32a-ip65"
+      },
+      {
+        "text": "StringBox\n\nString Box 3E 3S\n\n3E3S 1040Vcc 32A IP65",
+        "href": "/equipamentos/viener-3e3s-1040vcc-32a-ip65"
+      },
+      {
+        "text": "StringBox\n\nString Box 4E 2S\n\n4E2S 1040Vcc 20A IP65",
+        "href": "/equipamentos/viener-4e2s-1040vcc-20a-ip65"
+      },
+      {
+        "text": "Estrutura\n\nCarport p/ 2 vagas 15 módulos\n\nCarport",
+        "href": "/equipamentos/pratyc-carport"
+      },
+      {
+        "text": "Estrutura\n\nEstrutura Solo Aço Galv. Completa\n\nSolo para 8 Módulos 1134mm",
+        "href": "/equipamentos/viener-solo-para-8-modulos-1134mm"
+      },
+      {
+        "text": "Estrutura\n\nGrampo Final 30/35mm P/ Perfil H2\n\n30/35mm H2",
+        "href": "/equipamentos/viener-3035mm-h2"
+      },
+      {
+        "text": "Estrutura\n\nGrampo Intermediário P/ Perfil H2\n\nH2",
+        "href": "/equipamentos/viener-h2"
+      },
+      {
+        "text": "Estrutura\n\nParafuso Autobrocante 100mm\n\nAutobrocante 100mm",
+        "href": "/equipamentos/viener-autobrocante-100mm"
+      },
+      {
+        "text": "Estrutura\n\nParafuso Haste P/ Telhado Base Mdeira\n\nBase Madeira",
+        "href": "/equipamentos/viener-base-madeira"
+      },
+      {
+        "text": "Estrutura\n\nParafuso Haste P/ Telhado Bse Metálica\n\nBase Metálica",
+        "href": "/equipamentos/viener-base-metalica"
+      },
+      {
+        "text": "Estrutura\n\nSuporte Kalhetão\n\nEstrutura",
+        "href": "/equipamentos/viener-estrutura"
+      },
+      {
+        "text": "Estrutura\n\nSuporte L P/ Telhado\n\nEstrutura Telhado",
+        "href": "/equipamentos/viener-estrutura-telhado"
+      },
+      {
+        "text": "Cabos\n\nCabo Solar 4mm Preto\n\n4mm",
+        "href": "/equipamentos/viener-4mm"
+      },
+      {
+        "text": "Cabos\n\nCabo Solar 4mm Vermelho\n\n4mm",
+        "href": "/equipamentos/viener-4mm-1"
+      },
+      {
+        "text": "Cabos\n\nCabo Solar 6mm Preto\n\n6mm",
+        "href": "/equipamentos/viener-6mm"
+      },
+      {
+        "text": "Cabos\n\nCabo Solar 6mm Vermelho\n\n6mm",
+        "href": "/equipamentos/viener-6mm-1"
+      },
+      {
+        "text": "Bateria\n\nBateria Dyness LV DL5.OF 5,12kWh 51,2V 100Ah\n\nLV DL5.OF 5,12kWh 51,2V 100Ah",
+        "href": "/equipamentos/dyness-lv-dl5of-512kwh-512v-100ah"
+      },
+      {
+        "text": "Bateria\n\nBateria de Lítio Unipower 100Ah 48V\n\nUPLFP48-100IW",
+        "href": "/equipamentos/unipower-uplfp48-100iw"
+      },
+      {
+        "text": "Bateria\n\nBateria de Lítio Unipower 100Ah 48V\n\nUPLFP48-100 3U EN",
+        "href": "/equipamentos/unipower-uplfp48-100-3u-en-estacionaria-lv"
+      },
+      {
+        "text": "BESS\n\nBESS Solis Evercore 100kWh\n\nEvercore 100kWh",
+        "href": "/equipamentos/solis-evercore-100kwh"
+      },
+      {
+        "text": "BESS\n\nBESS Solis Evercore 120kWh\n\nEvercore 120kWh",
+        "href": "/equipamentos/solis-evercore-120kwh"
+      },
+      {
+        "text": "BESS\n\nBESS Solis Evercore 261kWh\n\nEvercore 261kWh",
+        "href": "/equipamentos/solis-evercore-261kwh"
+      },
+      {
+        "text": "EPM\n\nEPM Solis Tri Pro\n\nSolis-EPM3-5G-PRO",
+        "href": "/equipamentos/solis-solis-epm3-5g-pro"
+      },
+      {
+        "text": "Outros\n\nConector Solar MC4\n\nMc4",
+        "href": "/equipamentos/viener-mc4"
+      },
+      {
+        "text": "Outros\n\nEstrutura Rack para até 6 Baterias\n\nGaveta 6 unidades",
+        "href": "/equipamentos/viener-gaveta-6-unidades"
+      },
+      {
+        "text": "Outros\n\nLogger Wifi Solis\n\nWifi",
+        "href": "/equipamentos/solis-wifi"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Contatos",
+        "href": "/contatos"
+      },
+      {
+        "text": "Fale conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "Saiba mais",
+        "href": "/politica-de-privacidade"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_phone_menu_before.png",
+      "screenshots/source_equipamentos_phone_menu_open.png"
+    ],
+    "dom": "dom/source_equipamentos_phone_menu_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "phone solutions submenu",
+    "trigger": "Tap Soluções in open menu",
+    "expected": "Show five solution links and submenu navigation",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Soluções\", re.IGNORECASE)).last\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_label(re.compile(r\"Fale conosco pelo WhatsApp\", re.IGNORECASE)).first\\n    - locator resolved to <button aria-label=\"Fale conosco pelo WhatsApp\">…</button>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n      - waiting 100ms\\n    15 × waiting for element to be visible, enabled and stable\\n       - element is visible, enabled and stable\\n       - scrolling into view if needed\\n       - done scrolling\\n       - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n     - retrying click action\\n       - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "equipment search",
+    "trigger": "Type Dyness",
+    "expected": "Show only matching equipment",
+    "observed": "ValueError('not enough values to unpack (expected 4, got 3)')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "equipment product",
+    "trigger": "Click first filtered product",
+    "expected": "Open product details route",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for locator(\"a[href^=\\\\\"/equipamentos/\\\\\"]:visible\").first\\n    - locator resolved to <a href=\"/equipamentos/dah-solar-dhn-66z16dg\">…</a>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/solucoes/finame\">Finame</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n  - element was detached from the DOM, retrying\\n    - locator resolved to <a href=\"/equipamentos/dyness-d36lxc-5-220v-512kwh-36kw-off-grid\">…</a>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n    - waiting 20ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div class=\"nav-mobile-menu\">…</div> from <header>…</header> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  3 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/equipamentos\">Equipamentos</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plataforma.viener.com.br\">Plataforma</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/solucoes/finame\">Finame</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/equipamentos\">Equipamentos</a> from <header>…</header> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <a href=\"/equipamentos\">Equipamentos</a> from <header>…</header> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plataforma.viener.com.br\">Plataforma</a> from <header>…</header> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Click Soluções",
+    "expected": "Show all five solution links",
+    "observed": [
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Apoio ao Integrador\nViener Conecta: Como ele continua, mesmo após o encerramento do evento\n\nO Viener Conecta omeçou como um evento e funcionou tão bem que virou programa permanente. Toda semana um integrador diferente passa pela Viener para aprender a dimensionar sistemas híbridos com nosso suporte técnico. Quer participar do Conecta? Leia o artigo completo e venha até nós!\n\n•\n22 de setembro de 2026",
+        "href": "/blog/viener-conecta-como-ele-continua-mesmo-apos-o-encerramento-do-evento"
+      },
+      {
+        "text": "Apoio ao Integrador\nViener Conecta: Como ele continua, mesmo após o encerramento do evento\n\nO Viener Conecta omeçou como um evento e funcionou tão bem que virou programa permanente. Toda semana um integrador diferente passa pela Viener para aprender a dimensionar sistemas híbridos com nosso suporte técnico. Quer participar do Conecta? Leia o artigo completo e venha até nós!\n\n•\n22 de setembro de 2026",
+        "href": "/blog/viener-conecta-como-ele-continua-mesmo-apos-o-encerramento-do-evento"
+      },
+      {
+        "text": "Mercado e Oportunidades\nComo usar o FINAME para viabilizar projetos solares\n\nO cliente aprovou o projeto, mas travou no investimento? FINAME é uma alternativa de financiamento real para sistemas solares com equipamentos nacionais credenciados. A Viener trabalha com MINASOL e LIVOLTEK para esses cenários.\n\n•\n14 de agosto de 2026",
+        "href": "/blog/como-usar-o-finame-para-viabilizar-projetos-solares"
+      },
+      {
+        "text": "Mercado e Oportunidades\nPlano Safra 2026/27 e energia solar: uma oportunidade real para quem trabalha com produtor rural\n\nSe você trabalha com integradores em área rural, essa é a hora certa de conversar sobre sistemas off-grid e híbrido. O crédito tem taxas e prazos pensados para o setor, o que torna o payback mais rápido e atrai os produtores.\n\n•\n12 de agosto de 2026",
+        "href": "/blog/plano-safra-202627-e-energia-solar-uma-oportunidade-real-para-quem-trabalha-com-produtor-rural"
+      },
+      {
+        "text": "Apoio ao Integrador\nTarifa Branca: uma nova oportunidade para energia fotovoltaica\n\nSe você trabalha com integradores em área rural, essa é a hora certa de conversar sobre sistemas off-grid e híbrido. O crédito tem taxas e prazos pensados para o setor, o que torna o payback mais rápido e atrai os produtores.\n\n•\n12 de agosto de 2026",
+        "href": "/blog/tarifa-branca-uma-nova-oportunidade-para-energia-fotovoltaica"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_desktop_solutions_before.png",
+      "screenshots/source_blog_desktop_solutions_open.png"
+    ],
+    "dom": "dom/source_blog_desktop_solutions_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": {
+      "greetingVisible": false,
+      "links": []
+    },
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_blog_desktop_whatsapp.png"
+    ],
+    "dom": "dom/source_blog_desktop_whatsapp.html"
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "blog article",
+    "trigger": "Click first article",
+    "expected": "Open article route",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for locator(\"a[href^=\\\\\"/blog/\\\\\"]:visible\").first\\n    - locator resolved to <a class=\"destaque-card\" href=\"/blog/como-o-integrador-pode-usar-as-tendencias-de-marketing-solar\">…</a>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <div>…</div> subtree intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <div>…</div> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  14 × retrying click action\\n       - waiting 500ms\\n       - waiting for element to be visible, enabled and stable\\n       - element is visible, enabled and stable\\n       - scrolling into view if needed\\n       - done scrolling\\n       - <div>…</div> from <div>…</div> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap Abrir menu",
+    "expected": "Open navigation with main links",
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Fale Conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe Conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Plataforma",
+        "href": "https://plataforma.viener.com.br"
+      },
+      {
+        "text": "Apoio ao Integrador\nComo o integrador pode usar as tendências de marketing solar\n\nO cliente pesquisa, compara e desconfia antes de pedir orçamento. A gente mostra as tendências de marketing que mais ajudam o integrador a ser encontrado, lembrado e escolhido na hora da decisão.\n\n•\n14 de outubro de 2026",
+        "href": "/blog/como-o-integrador-pode-usar-as-tendencias-de-marketing-solar"
+      },
+      {
+        "text": "DNA\nOutubro Rosa: tarde de autoconhecimento para as mulheres da Viener\n\nOutubro Rosa na Viener foi tarde de conversa sobre autoconhecimento com a estudante de psicologia Juliana Assoni, e todas as mulheres da empresa participaram. Veja por que cuidar de quem faz a Viener acontecer também muda o atendimento que chega até você.\n\n•\n06 de outubro de 2026",
+        "href": "/blog/outubro-rosa-tarde-de-autoconhecimento-para-as-mulheres-da-viener"
+      },
+      {
+        "text": "Apoio ao Integrador\nViener Conecta: Como ele continua, mesmo após o encerramento do evento\n\nO Viener Conecta omeçou como um evento e funcionou tão bem que virou programa permanente. Toda semana um integrador diferente passa pela Viener para aprender a dimensionar sistemas híbridos com nosso suporte técnico. Quer participar do Conecta? Leia o artigo completo e venha até nós!\n\n•\n22 de setembro de 2026",
+        "href": "/blog/viener-conecta-como-ele-continua-mesmo-apos-o-encerramento-do-evento"
+      },
+      {
+        "text": "Apoio ao Integrador\nComo o integrador pode usar as tendências de marketing solar\n\nO cliente pesquisa, compara e desconfia antes de pedir orçamento. A gente mostra as tendências de marketing que mais ajudam o integrador a ser encontrado, lembrado e escolhido na hora da decisão.\n\n•\n14 de outubro de 2026",
+        "href": "/blog/como-o-integrador-pode-usar-as-tendencias-de-marketing-solar"
+      },
+      {
+        "text": "DNA\nOutubro Rosa: tarde de autoconhecimento para as mulheres da Viener\n\nOutubro Rosa na Viener foi tarde de conversa sobre autoconhecimento com a estudante de psicologia Juliana Assoni, e todas as mulheres da empresa participaram. Veja por que cuidar de quem faz a Viener acontecer também muda o atendimento que chega até você.\n\n•\n06 de outubro de 2026",
+        "href": "/blog/outubro-rosa-tarde-de-autoconhecimento-para-as-mulheres-da-viener"
+      },
+      {
+        "text": "Apoio ao Integrador\nViener Conecta: Como ele continua, mesmo após o encerramento do evento\n\nO Viener Conecta omeçou como um evento e funcionou tão bem que virou programa permanente. Toda semana um integrador diferente passa pela Viener para aprender a dimensionar sistemas híbridos com nosso suporte técnico. Quer participar do Conecta? Leia o artigo completo e venha até nós!\n\n•\n22 de setembro de 2026",
+        "href": "/blog/viener-conecta-como-ele-continua-mesmo-apos-o-encerramento-do-evento"
+      },
+      {
+        "text": "DNA\nAntes de chegar ao limite: quando cuidar também é uma forma de estar presente\n\nE se a gente aprendesse a cuidar de si antes de chegar ao limite? Na Viener, a gente reuniu todo o time para conversar sobre saúde mental, autocuidado e o que significa realmente estar presente para o outro. Uma reflexão que vai além do Setembro Amarelo.\n\n•\n11 de setembro de 2026",
+        "href": "/blog/antes-de-chegar-ao-limite-quando-cuidar-tambem-e-uma-forma-de-estar-presente"
+      },
+      {
+        "text": "Apoio ao Integrador\nA sua distribuidora defende o mercado e as pautas do setor solar?\n\nVocê trabalha com uma distribuidora que só vende equipamento? Fica sozinho quando as coisas mudam no mercado. A Viener acompanha as pautas do setor porque sabe que isso protege você. Quando regulação muda, quando prazo muda, quando crédito muda, a gente já está conversando sobre como resolver.\n\n•\n28 de agosto de 2026",
+        "href": "/blog/a-sua-uma-distribuidora-defende-o-mercado-e-as-pautas-do-setor-solar"
+      },
+      {
+        "text": "Apoio ao Integrador\n10 Frases que você pode usar para fechar venda de energia solar\n\n10 frases que você integrador deve usar para fechar venda de energia solar. Não são script, são ferramentas de consultoria que transformam dúvida em decisão. Veja quais funcionam em cada momento da venda.\n\n•\n18 de agosto de 2026",
+        "href": "/blog/10-frases-que-voce-pode-usar-para-fechar-venda-de-energia-solar"
+      },
+      {
+        "text": "Mercado e Oportunidades\nComo usar o FINAME para viabilizar projetos solares\n\nO cliente aprovou o projeto, mas travou no investimento? FINAME é uma alternativa de financiamento real para sistemas solares com equipamentos nacionais credenciados. A Viener trabalha com MINASOL e LIVOLTEK para esses cenários.\n\n•\n14 de agosto de 2026",
+        "href": "/blog/como-usar-o-finame-para-viabilizar-projetos-solares"
+      },
+      {
+        "text": "Mercado e Oportunidades\nPlano Safra 2026/27 e energia solar: uma oportunidade real para quem trabalha com produtor rural\n\nSe você trabalha com integradores em área rural, essa é a hora certa de conversar sobre sistemas off-grid e híbrido. O crédito tem taxas e prazos pensados para o setor, o que torna o payback mais rápido e atrai os produtores.\n\n•\n12 de agosto de 2026",
+        "href": "/blog/plano-safra-202627-e-energia-solar-uma-oportunidade-real-para-quem-trabalha-com-produtor-rural"
+      },
+      {
+        "text": "DNA\nO que mudou com a nova NR-1 e como a Viener se preparou?\n\nA nova NR-1 amplia o olhar sobre a segurança e a saúde no trabalho ao incluir os fatores de riscos psicossociais no Gerenciamento de Riscos Ocupacionais (GRO). Na prática, temas como sobrecarga, assédio, conflitos, falta de autonomia e pressão excessiva passam a receber ainda mais atenção.\n\n•\n12 de agosto de 2026",
+        "href": "/blog/o-que-mudou-com-a-nova-nr-1-e-como-a-viener-se-preparou"
+      },
+      {
+        "text": "Apoio ao Integrador\nTarifa Branca: uma nova oportunidade para energia fotovoltaica\n\nSe você trabalha com integradores em área rural, essa é a hora certa de conversar sobre sistemas off-grid e híbrido. O crédito tem taxas e prazos pensados para o setor, o que torna o payback mais rápido e atrai os produtores.\n\n•\n12 de agosto de 2026",
+        "href": "/blog/tarifa-branca-uma-nova-oportunidade-para-energia-fotovoltaica"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Contatos",
+        "href": "/contatos"
+      },
+      {
+        "text": "Fale conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "Saiba mais",
+        "href": "/politica-de-privacidade"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_phone_menu_before.png",
+      "screenshots/source_blog_phone_menu_open.png"
+    ],
+    "dom": "dom/source_blog_phone_menu_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "phone solutions submenu",
+    "trigger": "Tap Soluções in open menu",
+    "expected": "Show five solution links and submenu navigation",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Soluções\", re.IGNORECASE)).last\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_label(re.compile(r\"Fale conosco pelo WhatsApp\", re.IGNORECASE)).first\\n    - locator resolved to <button aria-label=\"Fale conosco pelo WhatsApp\">…</button>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n      - waiting 100ms\\n    15 × waiting for element to be visible, enabled and stable\\n       - element is visible, enabled and stable\\n       - scrolling into view if needed\\n       - done scrolling\\n       - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n     - retrying click action\\n       - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "blog article",
+    "trigger": "Click first article",
+    "expected": "Open article route",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for locator(\"a[href^=\\\\\"/blog/\\\\\"]:visible\").first\\n    - locator resolved to <a class=\"destaque-card\" href=\"/blog/como-o-integrador-pode-usar-as-tendencias-de-marketing-solar\">…</a>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  2 × retrying click action\\n      - waiting 100ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <a href=\"/solucoes/finame\">Finame</a> from <header>…</header> subtree intercepts pointer events\\n  3 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/solucoes/finame\">Finame</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/\">Home</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/\">Home</a> from <header>…</header> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Click Soluções",
+    "expected": "Show all five solution links",
+    "observed": [
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_desktop_solutions_before.png",
+      "screenshots/source_fale-conosco_desktop_solutions_open.png"
+    ],
+    "dom": "dom/source_fale-conosco_desktop_solutions_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_label(re.compile(r\"Fale conosco pelo WhatsApp\", re.IGNORECASE)).first\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "contact sector",
+    "trigger": "Click Comercial",
+    "expected": "Select contact sector",
+    "observed": "ValueError('not enough values to unpack (expected 4, got 3)')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "contact details popup",
+    "trigger": "Click Ver contatos",
+    "expected": "Reveal sector contact details",
+    "observed": "TimeoutError('Locator.scroll_into_view_if_needed: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Ver contatos\", re.IGNORECASE)).first\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap Abrir menu",
+    "expected": "Open navigation with main links",
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Fale Conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe Conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Plataforma",
+        "href": "https://plataforma.viener.com.br"
+      },
+      {
+        "text": "Contatos\n\nConheça outros setores\n\nVer contatos",
+        "href": "/contatos"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Contatos",
+        "href": "/contatos"
+      },
+      {
+        "text": "Fale conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "Saiba mais",
+        "href": "/politica-de-privacidade"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_phone_menu_before.png",
+      "screenshots/source_fale-conosco_phone_menu_open.png"
+    ],
+    "dom": "dom/source_fale-conosco_phone_menu_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "phone solutions submenu",
+    "trigger": "Tap Soluções in open menu",
+    "expected": "Show five solution links and submenu navigation",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Soluções\", re.IGNORECASE)).last\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_label(re.compile(r\"Fale conosco pelo WhatsApp\", re.IGNORECASE)).first\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "contact sector",
+    "trigger": "Click Comercial",
+    "expected": "Select contact sector",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^Comercial$\", re.IGNORECASE)).first\\n    - locator resolved to <button type=\"button\" class=\"setor-btn\">Comercial</button>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/solucoes/finame\">Finame</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  2 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <button class=\"cookie-btn\">Entendi</button> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  3 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/solucoes/finame\">Finame</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <button class=\"cookie-btn\">Entendi</button> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "contact details popup",
+    "trigger": "Click Ver contatos",
+    "expected": "Reveal sector contact details",
+    "observed": "TimeoutError('Locator.scroll_into_view_if_needed: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Ver contatos\", re.IGNORECASE)).first\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Click Soluções",
+    "expected": "Show all five solution links",
+    "observed": [
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_desktop_solutions_before.png",
+      "screenshots/source_trabalhe-conosco_desktop_solutions_open.png"
+    ],
+    "dom": "dom/source_trabalhe-conosco_desktop_solutions_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": {
+      "greetingVisible": false,
+      "links": []
+    },
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_desktop_whatsapp.png"
+    ],
+    "dom": "dom/source_trabalhe-conosco_desktop_whatsapp.html"
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "job application",
+    "trigger": "Click Quero me candidatar",
+    "expected": "Open application next step",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_text(re.compile(r\"Quero me candidatar\", re.IGNORECASE)).first\\n    - locator resolved to <a class=\"tc-card-botao\" href=\"/trabalhe-conosco/1\">Quero me candidatar</a>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  2 × retrying click action\\n      - waiting 100ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  3 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> intercepts pointer events\\n  2 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <p class=\"cookie-texto\">…</p> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "candidate sector",
+    "trigger": "Click Comercial",
+    "expected": "Reveal sector application form",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "inputs": [
+        {
+          "name": "",
+          "placeholder": "Seu nome completo",
+          "type": "text"
+        },
+        {
+          "name": "",
+          "placeholder": "(00) 00000-0000",
+          "type": "tel"
+        },
+        {
+          "name": "",
+          "placeholder": "seu@email.com",
+          "type": "email"
+        },
+        {
+          "name": "",
+          "placeholder": "Como podemos ajudar?",
+          "type": "textarea"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_desktop_sector_form.png"
+    ],
+    "dom": "dom/source_trabalhe-conosco_desktop_sector_form.html"
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap Abrir menu",
+    "expected": "Open navigation with main links",
+    "observed": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Fale Conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe Conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Plataforma",
+        "href": "https://plataforma.viener.com.br"
+      },
+      {
+        "text": "Quero me candidatar",
+        "href": "/trabalhe-conosco/1"
+      },
+      {
+        "text": "Comercial",
+        "href": "/trabalhe-conosco/candidatar?setor=Comercial"
+      },
+      {
+        "text": "Financeiro",
+        "href": "/trabalhe-conosco/candidatar?setor=Financeiro"
+      },
+      {
+        "text": "Fiscal",
+        "href": "/trabalhe-conosco/candidatar?setor=Fiscal"
+      },
+      {
+        "text": "Marketing",
+        "href": "/trabalhe-conosco/candidatar?setor=Marketing"
+      },
+      {
+        "text": "Logística",
+        "href": "/trabalhe-conosco/candidatar?setor=Log%C3%ADstica"
+      },
+      {
+        "text": "Suporte Técnico",
+        "href": "/trabalhe-conosco/candidatar?setor=Suporte%20T%C3%A9cnico"
+      },
+      {
+        "text": "T.I.",
+        "href": "/trabalhe-conosco/candidatar?setor=T.I."
+      },
+      {
+        "text": "Recursos Humanos",
+        "href": "/trabalhe-conosco/candidatar?setor=Recursos%20Humanos"
+      },
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "Equipamentos",
+        "href": "/equipamentos"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog"
+      },
+      {
+        "text": "Contatos",
+        "href": "/contatos"
+      },
+      {
+        "text": "Fale conosco",
+        "href": "/fale-conosco"
+      },
+      {
+        "text": "Trabalhe conosco",
+        "href": "/trabalhe-conosco"
+      },
+      {
+        "text": "On-grid",
+        "href": "/solucoes/on-grid"
+      },
+      {
+        "text": "Off-grid",
+        "href": "/solucoes/off-grid"
+      },
+      {
+        "text": "Híbrido",
+        "href": "/solucoes/hibrido"
+      },
+      {
+        "text": "BESS",
+        "href": "/solucoes/bess"
+      },
+      {
+        "text": "Finame",
+        "href": "/solucoes/finame"
+      },
+      {
+        "text": "Saiba mais",
+        "href": "/politica-de-privacidade"
+      }
+    ],
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_phone_menu_before.png",
+      "screenshots/source_trabalhe-conosco_phone_menu_open.png"
+    ],
+    "dom": "dom/source_trabalhe-conosco_phone_menu_open.html"
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "phone solutions submenu",
+    "trigger": "Tap Soluções in open menu",
+    "expected": "Show five solution links and submenu navigation",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"Soluções\", re.IGNORECASE)).last\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "WhatsApp popup",
+    "trigger": "Tap WhatsApp button",
+    "expected": "Open greeting and expose contact destination",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_label(re.compile(r\"Fale conosco pelo WhatsApp\", re.IGNORECASE)).first\\n    - locator resolved to <button aria-label=\"Fale conosco pelo WhatsApp\">…</button>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n    - retrying click action\\n      - waiting 100ms\\n    15 × waiting for element to be visible, enabled and stable\\n       - element is visible, enabled and stable\\n       - scrolling into view if needed\\n       - done scrolling\\n       - <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> intercepts pointer events\\n     - retrying click action\\n       - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "job application",
+    "trigger": "Click Quero me candidatar",
+    "expected": "Open application next step",
+    "observed": "TimeoutError('Locator.click: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_text(re.compile(r\"Quero me candidatar\", re.IGNORECASE)).first\\n    - locator resolved to <a class=\"tc-card-botao\" href=\"/trabalhe-conosco/1\">Quero me candidatar</a>\\n  - attempting click action\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n    - waiting 20ms\\n    2 × waiting for element to be visible, enabled and stable\\n      - element is not stable\\n    - retrying click action\\n      - waiting 100ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is not stable\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <p>Soluções</p> from <header>…</header> subtree intercepts pointer events\\n  3 × retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <button class=\"cookie-btn\">Entendi</button> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <a href=\"/solucoes/finame\">Finame</a> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <header>…</header> subtree intercepts pointer events\\n    - retrying click action\\n      - waiting 500ms\\n      - waiting for element to be visible, enabled and stable\\n      - element is visible, enabled and stable\\n      - scrolling into view if needed\\n      - done scrolling\\n      - <div>…</div> from <header>…</header> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n    - waiting for element to be visible, enabled and stable\\n    - element is visible, enabled and stable\\n    - scrolling into view if needed\\n    - done scrolling\\n    - <button class=\"cookie-btn\">Entendi</button> from <div role=\"alert\" aria-live=\"polite\" class=\"cookie-banner\">…</div> subtree intercepts pointer events\\n  - retrying click action\\n    - waiting 500ms\\n')",
+    "status": "failed",
+    "screenshots": []
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "candidate sector",
+    "trigger": "Click Comercial",
+    "expected": "Reveal sector application form",
+    "observed": "TimeoutError('Locator.scroll_into_view_if_needed: Timeout 8000ms exceeded. Sandbox note: 8000ms was this sandbox\\'s default timeout for Playwright actions and waits (page loads: 30000ms). A missing or misnamed element fails the same way; timeout=<ms> on one call and page.set_default_timeout(<ms>) both override the default.\\nCall log:\\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^Comercial$\", re.IGNORECASE)).last\\n')",
+    "status": "failed",
+    "screenshots": []
   }
 ]
