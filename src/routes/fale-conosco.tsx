@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
 import type { CSSProperties, FormEvent } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/fale-conosco.css?raw";
 
 export const Route = createFileRoute("/fale-conosco")({
+  beforeLoad: () => { throw redirect({ to: "/" }); },
   head: () => ({ meta: [{ title: "Fale Conosco | Viener" }, { name: "description", content: "Entre em contato com a equipe Viener e encontre a melhor solução em energia solar para você." }, { property: "og:title", content: "Fale Conosco | Viener" }, { property: "og:description", content: "Entre em contato com a equipe Viener e encontre a melhor solução em energia solar para você." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
   staticData: { importedDocument: { html: { "className": "DsqLKa_variable", "lang": "pt-BR" }, body: {  } } },
   component: Index,

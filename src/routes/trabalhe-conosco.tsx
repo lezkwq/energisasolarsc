@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/trabalhe-conosco.css?raw";
 
 export const Route = createFileRoute("/trabalhe-conosco")({
+  beforeLoad: () => { throw redirect({ to: "/" }); },
   head: () => ({ meta: [{ title: "Trabalhe Conosco | Viener" }, { name: "description", content: "Conheça as oportunidades e candidate-se para fazer parte do time Viener." }, { property: "og:title", content: "Trabalhe Conosco | Viener" }, { property: "og:description", content: "Conheça as oportunidades e candidate-se para fazer parte do time Viener." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
   staticData: { importedDocument: { html: { "className": "DsqLKa_variable", "lang": "pt-BR" }, body: {  } } },
   component: Index,

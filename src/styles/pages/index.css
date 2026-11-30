@@ -666,3 +666,7 @@ table.vk-table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
 @media (max-width: 767px) { .nav-mobile-menu { display: flex; } }
 @media (min-width: 768px) { .solutions-bar { display: flex; } }
 .setor-btn[aria-pressed="true"] { border-color: var(--color-accent); color: var(--color-accent); background: rgba(253,114,16,0.06); }
+
+.energisa-cta { display: inline-flex; width: min(100%, 360px); justify-content: center; margin-top: 1.25rem; padding: 0.875rem 1.25rem; border-radius: 6px; background: var(--color-primary); color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 8px 22px rgba(0,0,0,0.2); animation: energisaPulse 2.4s ease-in-out infinite; }
+@keyframes energisaPulse { 0%, 100% { box-shadow: 0 8px 22px rgba(0,0,0,0.2); } 50% { box-shadow: 0 8px 28px rgba(45,71,57,0.55); } }
+@media (max-width: 767px) { .energisa-cta { width: 100%; } }

@@ -1,9 +1,10 @@
 import { Children, cloneElement, isValidElement, useEffect, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.css?raw";
 
 export const Route = createFileRoute("/blog")({
+  beforeLoad: () => { throw redirect({ to: "/" }); },
   head: () => ({ meta: [{ title: "Blog | Viener" }, { name: "description", content: "Notícias, conteúdos técnicos e oportunidades para integradores e profissionais de energia solar." }, { property: "og:title", content: "Blog | Viener" }, { property: "og:description", content: "Notícias, conteúdos técnicos e oportunidades para integradores e profissionais de energia solar." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
   staticData: { importedDocument: { html: { "className": "DsqLKa_variable", "lang": "pt-BR" }, body: {  } } },
   component: Index,

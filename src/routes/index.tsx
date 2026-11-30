@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import type { CSSProperties, FormEvent } from "react";
 import { createFileRoute } from "@tanstack/react-router";
+import { CHECKOUT_URL, INSTAGRAM_URL } from "../config/links";
 import capturedCSS from "../styles/pages/index.css?raw";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "Viener - Distribuindo Energia, Gerando Conexões" }, { name: "description", content: "Soluções solares completas, equipamentos fotovoltaicos e suporte para integradores em todo o Brasil." }, { property: "og:title", content: "Viener - Distribuindo Energia, Gerando Conexões" }, { property: "og:description", content: "Soluções solares completas, equipamentos fotovoltaicos e suporte para integradores em todo o Brasil." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
+  head: () => ({ meta: [{ title: "Energisa Solar | Equipamentos e soluções de energia" }, { name: "description", content: "Conheça a Energisa Solar, empresa de equipamentos e soluções de energia em Florianópolis. Entre em contato pelo WhatsApp e solicite seu orçamento." }, { property: "og:title", content: "Energisa Solar | Equipamentos e soluções de energia" }, { property: "og:description", content: "Conheça a Energisa Solar, empresa de equipamentos e soluções de energia em Florianópolis. Entre em contato pelo WhatsApp e solicite seu orçamento." }, { property: "og:type", content: "website" }, { property: "og:locale", content: "pt_BR" }, { name: "twitter:card", content: "summary_large_image" }] }),
   staticData: { importedDocument: { html: { "className": "DsqLKa_variable", "lang": "pt-BR" }, body: {  } } },
   component: Index,
 });
@@ -16,6 +17,7 @@ function Index() {
   return (
     <>
       <style>{capturedCSS}</style>
+      <style>{`.mapa-brasil-antigo { display: none; } header a[aria-label="Energisa Solar — início"] > svg { display: none; } header a[aria-label="Energisa Solar — início"]::after { content: "ENERGISA SOLAR"; color: var(--color-primary); font-size: 1.05rem; font-weight: 800; letter-spacing: 0.02em; white-space: nowrap; } footer .footer-bottom a[aria-label="Energisa Solar — início"] > svg { display: none; } footer .footer-bottom a[aria-label="Energisa Solar — início"]::after { content: "ENERGISA SOLAR"; color: white; font-size: 0.9rem; font-weight: 800; letter-spacing: 0.02em; white-space: nowrap; }`}</style>
       <div hidden />
       <ImportedHeader />
       <div>
@@ -27,21 +29,21 @@ function Index() {
                 <p style={{ fontSize: "0.75rem", fontWeight: "700", color: "var(--color-accent)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "0.5rem" }}>01.</p>
                 <h3 className="titulo-secao" style={{ marginBottom: "0.75rem" }}>Missão</h3>
                 <p style={{ fontSize: "0.9rem", color: "var(--color-primary)", lineHeight: "1.7" }}>
-                  <span>Pensamos no futuro do nosso planeta e, por isso, nos dedicamos a apresentar ao nosso público soluções tecnológicas que visam efeitos ecologicamente mais sustentáveis.</span>
+                  <span>Atenção e proximidade no atendimento aos clientes, buscando compreender suas necessidades e apresentar soluções adequadas.</span>
                 </p>
               </div>
               <div>
                 <p style={{ fontSize: "0.75rem", fontWeight: "700", color: "var(--color-accent)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "0.5rem" }}>02.</p>
                 <h3 className="titulo-secao" style={{ marginBottom: "0.75rem" }}>Visão</h3>
                 <p style={{ fontSize: "0.9rem", color: "var(--color-primary)", lineHeight: "1.7" }}>
-                  <span>Ser referência nacional em distribuição de soluções para geração de energia elétrica fotovoltaica, conectando pessoas e empresas a um futuro mais sustentável através de inovação e excelência no atendimento.</span>
+                  <span>Valorização de materiais de qualidade e atenção aos equipamentos utilizados nas soluções de energia solar.</span>
                 </p>
               </div>
               <div>
                 <p style={{ fontSize: "0.75rem", fontWeight: "700", color: "var(--color-accent)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "0.5rem" }}>03.</p>
                 <h3 className="titulo-secao" style={{ marginBottom: "0.75rem" }}>Valores</h3>
                 <p style={{ fontSize: "0.9rem", color: "var(--color-primary)", lineHeight: "1.7" }}>
-                  <span>Sustentabilidade, inovação, transparência e compromisso com o cliente. Acreditamos em relações de longo prazo baseadas em confiança e resultados concretos.</span>
+                  <span>Comprometimento, honestidade e profissionalismo, características destacadas pelos clientes nas avaliações da empresa.</span>
                 </p>
               </div>
             </div>
@@ -51,8 +53,8 @@ function Index() {
           <div className={"\x63ontainer section-pad"}>
             <div className="sobre-2col">
               <div>
-                <h2 className="titulo-secao" style={{ marginBottom: "1.25rem" }}>Nossa história</h2>
-                <p style={{ fontSize: "0.95rem", color: "var(--color-primary)", lineHeight: "1.7" }}>Mais do que distribuir equipamentos, a Viener nasceu para conectar pessoas através da energia. Fundada em 2019, em Santa Catarina, a empresa surgiu da visão de que a energia solar seria uma das grandes protagonistas da transformação energética do país. Desde então, construímos uma trajetória baseada em confiança, proximidade e inovação, oferecendo soluções que ajudam integradores e clientes a transformar o potencial do sol em desenvolvimento, economia e sustentabilidade. Hoje, seguimos firmes em nosso propósito de distribuir energia e gerar conexões que impulsionam o futuro.</p>
+                <h2 id="sobre" className="titulo-secao" style={{ marginBottom: "1.25rem" }}>Sobre a Energisa Solar</h2>
+                <p style={{ fontSize: "0.95rem", color: "var(--color-primary)", lineHeight: "1.7" }}>A Energisa Solar é uma empresa do segmento de equipamentos e soluções de energia, localizada no Centro de Florianópolis, em Santa Catarina. Seu trabalho está relacionado a sistemas fotovoltaicos, equipamentos e instalações de energia solar, buscando oferecer atendimento próximo, materiais de qualidade e profissionalismo. Entre em contato para conhecer as opções disponíveis e solicitar um orçamento gratuito.</p>
               </div>
               <div style={{ borderRadius: "6px", overflow: "hidden" }}>
                 <div style={{ position: "relative", width: "100%", overflow: "hidden", aspectRatio: "4 / 3" }}>
@@ -80,20 +82,11 @@ function Index() {
                 </div>
               </div>
               <div>
-                <h2 className="titulo-secao" style={{ marginBottom: "1.25rem" }}>Conecta</h2>
+                <h2 id="solucoes" className="titulo-secao" style={{ marginBottom: "1.25rem" }}>Soluções em energia solar</h2>
                 <p style={{ fontSize: "0.95rem", color: "var(--color-primary)", lineHeight: "1.7" }}>
-                  <span style={{ color: "rgb(46, 71, 57)" }}>O Conecta surgiu como um evento, voltado a conhecimento, networking e aproximação dos nossos integradores.</span>
-                  <span style={{ color: "rgb(46, 71, 57)" }}>
-                    <br />
-                  </span>
-                  <span />
-                  <span style={{ color: "rgb(46, 71, 57)" }}><br />A primeira edição aconteceu em 2025 em nossa empresa, reunindo grandes nomes do setor solar, fornecedores, integradores e colaboradores para gerar conexões de sucesso.</span>
-                  <span style={{ color: "rgb(46, 71, 57)" }}>
-                    <br />
-                  </span>
-                  <span />
-                  <span style={{ color: "rgb(46, 71, 57)" }}><br />Hoje o Conecta continua, como treinamentos onlines ou presenciais, para entender cada vez mais as novidades que o mercado trás.</span>
+                  A Energisa Solar trabalha com equipamentos e soluções relacionados à energia solar. Conheça opções de painéis solares, inversores e componentes utilizados em sistemas fotovoltaicos. Entre em contato para conhecer as opções disponíveis e solicitar um orçamento gratuito.
                 </p>
+                <a href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", marginTop: "1.25rem", padding: "0.75rem 1.5rem", borderRadius: "6px", backgroundColor: "var(--color-primary)", color: "white", fontWeight: "700", textDecoration: "none" }}>Quero solicitar meu orçamento gratuito</a>
               </div>
             </div>
           </div>
@@ -114,7 +107,7 @@ function Index() {
         </div>
         <div style={{ opacity: "1", transform: "translateY(0px)", transition: "opacity 500ms ease-out, transform 500ms ease-out", padding: "4rem 0px", backgroundColor: "rgb(255, 255, 255)", borderTop: "1px solid rgb(229, 231, 235)" } as CSSProperties}>
           <div className={"\x63ontainer"}>
-            <h2 className="titulo-secao" style={{ marginBottom: "2rem" }}>Treinamentos</h2>
+            <h2 id="projetos" className="titulo-secao" style={{ marginBottom: "2rem" }}>Projetos e instalações</h2>
             <div className="trein-grid">
               <div style={{ perspective: "1000px", cursor: "pointer" } as CSSProperties}>
                 <div style={{ position: "relative", width: "100%", aspectRatio: "1 / 1", transformStyle: "preserve-3d", transition: "transform 0.5s cubic-bezier(0.4, 0, 0.2, 1)", transform: "rotateY(0deg)" } as CSSProperties}>
@@ -176,25 +169,18 @@ function Index() {
           <div className={"\x63ontainer section-pad"}>
             <div className="atuacao-grid">
               <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", gap: "1.25rem" }}>
-                <h2 className="titulo-secao">Área de Atuação</h2>
+                <h2 id="localizacao" className="titulo-secao">Onde estamos</h2>
                 <p style={{ fontSize: "0.95rem", color: "var(--color-primary)", lineHeight: "1.7" }}>
-                  <span>Com abrangência nacional, a Viener distribui equipamentos</span>
-                  <br />
-                  <span>fotovoltaicos de alta qualidade para integradores</span>
-                  <br />
-                  <span>e instaladores em </span>
-                  <strong>todos os estados brasileiros</strong>
-                  <span>,</span>
-                  <br />
-                  <span>com suporte técnico e comercial dedicado.</span>
+                  A Energisa Solar está localizada no Centro de Florianópolis, em Santa Catarina. Entre em contato para conhecer nossas soluções e solicitar um orçamento.
                 </p>
                 <div>
-                  <p style={{ fontSize: "1rem", fontWeight: "700", color: "var(--color-primary)", marginBottom: "0.75rem" }}>Venha conhecer o vendedor de sua região</p>
-                  <button style={{ padding: "0.75rem 2rem", borderRadius: "6px", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", backgroundColor: "var(--color-secondary)", color: "rgb(255, 255, 255)", fontSize: "1rem", fontWeight: "700", cursor: "pointer" } as CSSProperties} onClick={() => setSellerOpen(true)}>Conheça aqui</button>
+                  <p style={{ fontSize: "1rem", fontWeight: "700", color: "var(--color-primary)", marginBottom: "0.75rem" }}>Orçamento gratuito pelo WhatsApp</p>
+                  <a href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "0.75rem 2rem", borderRadius: "6px", backgroundColor: "var(--color-secondary)", color: "rgb(255, 255, 255)", fontSize: "1rem", fontWeight: "700", textDecoration: "none" }}>Quero solicitar meu orçamento</a>
                 </div>
               </div>
               <div className="atuacao-mapa">
-                <div style={{ width: "100%", maxWidth: "380px", margin: "0px auto" }}>
+                <iframe title="Localização da Energisa Solar em Florianópolis" src="https://www.google.com/maps?q=Av.%20Herc%C3%ADlio%20Luz%2C%20639%2C%20sala%201104%2C%20Centro%2C%20Florian%C3%B3polis%2C%20SC%2C%2088010-145&output=embed" width="100%" height="400" loading="lazy" referrerPolicy="no-referrer-when-downgrade" style={{ border: "0px", borderRadius: "6px", minHeight: "300px" }} />
+                <div className="mapa-brasil-antigo" style={{ width: "100%", maxWidth: "380px", margin: "0px auto" }}>
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 520" width="100%" role="img">
                     <title>Mapa do Brasil</title>
                     <path className="mapa-estado [cursor:pointer] [stroke:rgb(255,255,255)] [stroke-width:0.8]" d="M14.4,169.8L22.9,174.0L25.3,175.2L30.8,176.5L32.9,177.2L38.6,178.6L41.7,179.4L45.2,180.3L49.4,181.3L51.8,181.8L58.8,186.0L61.2,187.4L62.6,188.3L65.5,189.9L67.7,191.1L70.1,192.5L72.0,193.5L76.9,195.8L79.8,197.2L84.9,199.6L86.9,200.5L89.1,201.5L92.9,203.3L94.2,203.9L94.9,204.6L94.2,205.3L93.3,205.8L92.6,206.5L91.9,207.1L91.2,207.9L90.6,208.7L89.9,209.3L89.0,209.8L88.1,209.7L87.2,209.8L86.6,210.7L85.7,211.2L85.0,211.7L84.0,212.1L83.5,212.9L82.7,214.0L81.8,214.5L81.0,214.0L80.0,214.0L79.1,214.0L78.2,214.5L77.9,215.5L77.3,216.3L76.7,217.2L76.2,218.1L75.3,218.6L74.5,219.1L73.5,219.1L72.9,219.9L70.9,220.3L70.4,219.4L69.9,218.5L68.9,218.6L67.9,218.3L67.0,218.2L66.0,218.1L65.1,217.9L64.2,217.8L63.2,217.9L62.3,217.8L61.3,217.7L60.4,217.8L59.5,218.1L58.6,217.7L57.7,217.5L56.8,217.5L56.0,218.0L55.0,218.3L54.2,218.9L53.3,219.1L52.3,219.3L51.4,219.1L50.7,218.3L49.9,217.6L48.9,218.5L48.9,216.9L48.8,214.8L48.8,211.5L48.8,210.3L48.8,206.6L48.9,205.2L48.9,203.4L49.7,202.9L49.8,201.6L49.2,200.7L49.5,199.8L50.0,198.9L49.1,198.5L48.5,199.4L47.7,200.0L47.0,200.7L46.3,201.3L45.5,202.1L44.6,202.9L43.8,203.4L42.9,203.9L42.3,204.7L41.5,205.3L40.6,205.3L35.0,205.7L33.0,205.7L30.9,205.7L31.0,204.6L31.1,203.5L30.5,202.8L29.9,201.9L30.0,200.7L29.7,199.8L28.9,199.2L28.0,199.0L27.0,199.0L26.1,198.7L25.2,198.5L24.3,198.1L20.6,198.1L19.0,198.1L19.6,197.3L20.2,196.4L21.1,195.8L21.7,194.8L22.1,193.8L22.2,192.7L21.5,191.8L20.8,191.1L20.4,190.1L20.0,189.2L19.0,188.8L18.4,188.0L18.1,186.9L17.6,186.1L16.7,185.6L15.8,185.0L15.3,184.1L15.0,183.1L14.6,181.9L14.1,180.8L13.6,179.9L12.8,179.3L12.6,178.3L13.5,178.0L13.4,177.0L12.5,176.5L11.7,176.1L11.1,175.3L10.3,174.6L10.7,173.6L10.6,172.5L11.4,172.1L12.3,171.6L13.2,171.4L13.2,170.2L12.6,169.3L14.4,169.8Z">
@@ -286,11 +272,12 @@ function Index() {
         </div>
         <div style={{ opacity: "1", transform: "translateY(0px)", transition: "opacity 500ms ease-out, transform 500ms ease-out", backgroundColor: "rgb(255, 255, 255)", borderTop: "1px solid rgb(229, 231, 235)" } as CSSProperties}>
           <div className={"\x63ontainer section-pad"}>
-            <h2 className="titulo-secao" style={{ marginBottom: "0.5rem" }}>Localização</h2>
-            <p style={{ fontSize: "0.9rem", color: "var(--color-primary)", marginBottom: "1.5rem" }}>
-              <span>Visite-nos e conheça nossa estrutura</span>
+            <h2 className="titulo-secao" style={{ marginBottom: "0.5rem" }}>Visite a Energisa Solar</h2>
+            <p style={{ fontSize: "0.9rem", color: "var(--color-primary)", marginBottom: "0.5rem" }}>
+              Av. Hercílio Luz, 639, sala 1104, Centro, Florianópolis, SC, CEP 88010-145.
             </p>
-            <iframe sandbox="allow-scripts allow-same-origin allow-forms allow-presentation allow-popups" style={{ border: "0px", borderRadius: "6px" } as CSSProperties} src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.3740217439913!2d-53.278112411499!3d-26.828053649970848!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94fafbd5e3dd18c3%3A0x2bbaf661b3275f52!2sViener!5e0!3m2!1spt-BR!2sbr!4v1778702010805!5m2!1spt-BR!2sbr" title="Localização da Viener no Google Maps" width="100%" height="400" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+            <a href="https://www.google.com/maps/search/?api=1&query=Av.%20Herc%C3%ADlio%20Luz%2C%20639%2C%20sala%201104%2C%20Centro%2C%20Florian%C3%B3polis%2C%20SC%2C%2088010-145" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", marginBottom: "1.5rem", color: "var(--color-primary)", fontWeight: "700" }}>Abrir endereço no Google Maps</a>
+            <iframe sandbox="allow-scripts allow-same-origin allow-forms allow-presentation allow-popups" style={{ border: "0px", borderRadius: "6px" } as CSSProperties} src="https://www.google.com/maps?q=Av.%20Herc%C3%ADlio%20Luz%2C%20639%2C%20sala%201104%2C%20Centro%2C%20Florian%C3%B3polis%2C%20SC%2C%2088010-145&output=embed" title="Localização da Energisa Solar no Google Maps" width="100%" height="400" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
           </div>
         </div>
       </div>
@@ -299,18 +286,18 @@ function Index() {
       {whatsAppOpen && <div style={{ position: "fixed", bottom: "calc(90px + 5rem)", right: "1.5rem", zIndex: "49", animation: "0.3s ease-out 0s 1 normal none running wppFadeUp", transition: "bottom 0.3s" } as CSSProperties}>
         <div style={{ backgroundColor: "rgb(255, 255, 255)", borderRadius: "12px 12px 0px", padding: "0.75rem 1rem", boxShadow: "rgba(0, 0, 0, 0.12) 0px 4px 20px", maxWidth: "220px", position: "relative" }}>
           <button style={{ position: "absolute", top: "-8px", left: "-8px", width: "20px", height: "20px", borderRadius: "50%", backgroundColor: "var(--color-gray)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", color: "rgb(255, 255, 255)", fontSize: "10px", lineHeight: "1", padding: "0px" } as CSSProperties} onClick={() => setWhatsAppOpen(false)} aria-label="Fechar mensagem do WhatsApp">✕</button>
-          <p style={{ fontSize: "0.7rem", fontWeight: "700", color: "rgb(37, 211, 102)", marginBottom: "0.25rem" }}>Viener Solar</p>
-          <p style={{ fontSize: "0.875rem", color: "var(--color-dark)", margin: "0px", lineHeight: "1.4" }}>Olá! Como posso ajudar? 👋</p>
+          <p style={{ fontSize: "0.7rem", fontWeight: "700", color: "rgb(37, 211, 102)", marginBottom: "0.25rem" }}>Energisa Solar</p>
+          <p style={{ fontSize: "0.875rem", color: "var(--color-dark)", margin: "0px", lineHeight: "1.4" }}>Olá! Como podemos ajudar com seu orçamento? 👋</p>
           <div style={{ position: "absolute", bottom: "-8px", right: "12px", width: "0px", height: "0px", borderLeft: "8px solid transparent", borderRight: "0px solid transparent", borderTop: "8px solid rgb(255, 255, 255)" } as CSSProperties} />
         </div>
       </div>}
-      <button onClick={() => setWhatsAppOpen((open) => !open)} aria-expanded={whatsAppOpen} style={{ position: "fixed", bottom: "calc(90px + 1.5rem)", right: "1.5rem", zIndex: "50", width: "56px", height: "56px", borderRadius: "50%", backgroundColor: "rgb(37, 211, 102)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", boxShadow: "rgba(37, 211, 102, 0.4) 0px 4px 12px", transition: "transform 0.2s, bottom 0.3s" } as CSSProperties} aria-label="Fale conosco pelo WhatsApp">
+      <button onClick={() => window.open(CHECKOUT_URL, "_blank", "noopener,noreferrer")} aria-expanded={whatsAppOpen} style={{ position: "fixed", bottom: "calc(90px + 1.5rem)", right: "1.5rem", zIndex: "50", width: "56px", height: "56px", borderRadius: "50%", backgroundColor: "rgb(37, 211, 102)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", boxShadow: "rgba(37, 211, 102, 0.4) 0px 4px 12px", transition: "transform 0.2s, bottom 0.3s" } as CSSProperties} aria-label="Solicitar orçamento pelo WhatsApp">
         <svg width="28" height="28" fill="white" viewBox="0 0 24 24">
           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
         </svg>
       </button>
       {!cookieAccepted && <div className="cookie-banner [bottom:0px]" role="alert" aria-live="polite">
-        <p className="cookie-texto">Este site utiliza cookies e coleta dados de navegação para melhorar sua experiência. Nenhum dado pessoal sensível é coletado. <a className="underline" href="/politica-de-privacidade">Saiba mais</a>.</p>
+        <p className="cookie-texto">Este site utiliza cookies para melhorar sua experiência. <a className="underline" href="#endereco">Entre em contato</a>.</p>
         <button className="cookie-btn [cursor:pointer]" onClick={() => setCookieAccepted(true)}>Entendi</button>
       </div>}
     </>
@@ -355,14 +342,14 @@ function ImportedHeader() {
   const [solutionsOpen, setSolutionsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const home = true;
-  const active = "/";
+  const active = "#inicio";
   const light = home && !scrolled && !mobileOpen;
   const navColor = light ? "rgb(255, 255, 255)" : "var(--color-primary)";
   const links = [
-    ["/", "Home"], ["/equipamentos", "Equipamentos"], ["/blog", "Blog"],
-    ["/fale-conosco", "Fale Conosco"], ["/trabalhe-conosco", "Trabalhe Conosco"],
+    ["#inicio", "Início"], ["#sobre", "Sobre"], ["#projetos", "Projetos"],
+    ["#localizacao", "Localização"],
   ];
-  const solutions = [["/solucoes/finame", "Finame"], ["/solucoes/on-grid", "On-grid"], ["/solucoes/off-grid", "Off-grid"], ["/solucoes/hibrido", "Híbrido"], ["/solucoes/bess", "BESS"]];
+  const solutions = [["#solucoes", "Conheça as soluções"]];
   useEffect(() => {
     if (!home) return;
     const update = () => setScrolled(window.scrollY > 30);
@@ -377,14 +364,14 @@ function ImportedHeader() {
     <header style={{ backgroundColor: light ? "transparent" : "rgb(255, 255, 255)", borderBottom: light ? "1px solid transparent" : "1px solid rgba(0, 0, 0, 0.07)", position: home ? "fixed" : "sticky", top: "0px", left: "0px", right: "0px", zIndex: "100", transition: "background-color 0.5s ease-in-out, border-color 0.5s ease-in-out" } as CSSProperties}>
       <div className={"\x63ontainer"}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "64px" }}>
-          <a style={{ display: "flex", alignItems: "center", flexShrink: "0" }} aria-label="Viener Solar — página inicial" href="/">
-            <svg style={{ height: "36px", width: "auto", flexShrink: "0" }} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171.09 119.94"><path fill="#fd7210" d="M55.99,118.08h64.47c16.87-32.72,33.75-65.45,50.62-98.17h-64.47c-16.87,32.72-33.75,65.45-50.62,98.17" /><path fill="#fbba15" d="M115.09,101.21H50.62C33.75,68.48,16.87,35.76,0,3.03h64.47c16.87,32.73,33.75,65.45,50.62,98.18" /></svg>
+          <a style={{ display: "flex", alignItems: "center", flexShrink: "0", textDecoration: "none" }} aria-label="Energisa Solar — início" href="#inicio">
+            <span style={{ color: "var(--color-primary)", fontSize: "1.05rem", fontWeight: "800", letterSpacing: "0.02em", whiteSpace: "nowrap" }}>ENERGISA SOLAR</span>
           </a>
           <nav className="nav-desktop" style={{ alignItems: "center", gap: "1.5rem" }}>
             {links.slice(0, 2).map(([href, label]) => navLink(href as string, label as string))}
             <button className="nav-link-hover" onClick={() => setSolutionsOpen((open) => !open)} aria-expanded={solutionsOpen} style={{ display: "flex", alignItems: "center", gap: "0.25rem", fontSize: "0.875rem", fontWeight: "600", color: solutionsOpen ? "var(--color-accent)" : navColor, background: "none", border: "0", cursor: "pointer", padding: "0px" } as CSSProperties}>Soluções<svg style={{ width: "16px", height: "16px", transform: solutionsOpen ? "rotate(180deg)" : "rotate(0deg)", transition: "transform 0.2s" }} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" /></svg></button>
             {links.slice(2).map(([href, label]) => navLink(href as string, label as string))}
-            <a style={{ padding: "0.5rem 1rem", borderRadius: "0.375rem", fontSize: "0.875rem", fontWeight: "700", color: "rgb(255, 255, 255)", backgroundColor: "var(--color-primary)", textDecoration: "none", whiteSpace: "nowrap" }} href="https://plataforma.viener.com.br" rel="noopener noreferrer" target="_blank">Plataforma</a>
+            <a style={{ padding: "0.5rem 1rem", borderRadius: "0.375rem", fontSize: "0.875rem", fontWeight: "700", color: "rgb(255, 255, 255)", backgroundColor: "var(--color-primary)", textDecoration: "none", whiteSpace: "nowrap" }} href={CHECKOUT_URL} rel="noopener noreferrer" target="_blank">Solicitar orçamento</a>
           </nav>
           <button className="nav-hamburguer" onClick={() => setMobileOpen((open) => !open)} style={{ padding: "0.5rem", background: "none", border: "0", cursor: "pointer", alignItems: "center", justifyContent: "center" }} aria-label={mobileOpen ? "Fechar menu" : "Abrir menu"} aria-expanded={mobileOpen}>
             <svg style={{ width: "24px", height: "24px", color: navColor }} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d={mobileOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"} /></svg>
@@ -395,7 +382,7 @@ function ImportedHeader() {
       {mobileOpen && <div className="nav-mobile-menu" style={{ borderTop: "1px solid rgb(240,240,240)", padding: "1rem 1rem 1.5rem", flexDirection: "column", backgroundColor: "rgb(255,255,255)" }}>
         {links.map(([href,label]) => <a key={href} href={href} onClick={() => setMobileOpen(false)} style={{ display: "block", fontSize: "0.9375rem", fontWeight: "600", color: active === href ? "var(--color-accent)" : "var(--color-primary)", textDecoration: "none", padding: "0.75rem 0.5rem", borderBottom: "1px solid var(--color-gray-light)" }}>{label}</a>)}
         <div style={{ borderBottom: "1px solid var(--color-gray-light)" }}><p style={{ fontSize: "0.9375rem", fontWeight: "600", color: "var(--color-primary)", padding: "0.75rem 0.5rem 0.5rem" }}>Soluções</p><div style={{ paddingLeft: "1rem", paddingBottom: "0.75rem", display: "flex", flexDirection: "column", gap: "0.25rem" }}>{solutions.map(([href,label]) => <a key={href} href={href} style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-gray)", textDecoration: "none", padding: "0.35rem 0" }}>{label}</a>)}</div></div>
-        <a href="https://plataforma.viener.com.br" rel="noopener noreferrer" target="_blank" style={{ marginTop: "1rem", display: "block", textAlign: "center", padding: "0.625rem 1rem", borderRadius: "6px", fontSize: "0.9rem", fontWeight: "700", color: "rgb(255,255,255)", backgroundColor: "var(--color-secondary)", textDecoration: "none" }}>Plataforma</a>
+        <a href={CHECKOUT_URL} rel="noopener noreferrer" target="_blank" style={{ marginTop: "1rem", display: "block", textAlign: "center", padding: "0.625rem 1rem", borderRadius: "6px", fontSize: "0.9rem", fontWeight: "700", color: "rgb(255,255,255)", backgroundColor: "var(--color-secondary)", textDecoration: "none" }}>Solicitar orçamento pelo WhatsApp</a>
       </div>}
     </header>
   );
@@ -408,21 +395,21 @@ function ImportedSection() {
     return () => window.clearInterval(timer);
   }, []);
   return (
-    <section style={{ position: "relative", height: "100svh", minHeight: "500px", display: "flex", alignItems: "center", overflow: "hidden", backgroundColor: "rgb(26, 26, 26)" }}>
+    <section id="inicio" style={{ position: "relative", height: "100svh", minHeight: "500px", display: "flex", alignItems: "center", overflow: "hidden", backgroundColor: "rgb(26, 26, 26)" }}>
       <img className="hero-img" style={{ position: "absolute", height: "100%", width: "100%", inset: "0px", objectFit: "cover", objectPosition: "center center", color: "transparent", opacity: slide === 0 ? "1" : "0", transition: "opacity 0.8s" } as CSSProperties} alt="Viener Solar" decoding="async" sizes="100vw" srcSet="/site-assets/d2daf6e33f6be754.webp 640w, /site-assets/066be5b51ba3d368.webp 750w, /site-assets/b325efd89805ca4c.webp 828w, /site-assets/fb94f67c90fdfb61.webp 1080w, /site-assets/4152c966ae243d98.webp 1200w, /site-assets/151aca3282c67dc3.webp 1920w, /site-assets/151aca3282c67dc3.webp 2048w, /site-assets/151aca3282c67dc3.webp 3840w" src="/site-assets/151aca3282c67dc3.webp" />
       <img className="hero-img" style={{ position: "absolute", height: "100%", width: "100%", inset: "0px", objectFit: "cover", objectPosition: "center center", color: "transparent", opacity: slide === 1 ? "1" : "0", transition: "opacity 0.8s" } as CSSProperties} alt="Viener Solar" loading="lazy" decoding="async" sizes="100vw" srcSet="/site-assets/c04f54534ec2ebfc.webp 640w, /site-assets/4f82afacf23f5962.webp 750w, /site-assets/c276c600528149d5.webp 828w, /site-assets/c3b007e10c5f2d2c.webp 1080w, /site-assets/966cc6f35ff00b3a.webp 1200w, /site-assets/d24edaf51844222c.webp 1920w, /site-assets/d24edaf51844222c.webp 2048w, /site-assets/d24edaf51844222c.webp 3840w" src="/site-assets/d24edaf51844222c.webp" />
       <div className="hero-overlay-mobile" style={{ position: "absolute", inset: "0px", backgroundColor: "rgba(0, 0, 0, 0.35)", zIndex: "1" }} />
       <div className="hero-section-wrap" style={{ position: "relative", zIndex: "2", width: "100%", height: "100%", display: "flex", alignItems: "center" }}>
         <div className="hero-content" style={{ width: "100%", maxWidth: "680px", margin: "0px auto", textAlign: "center", padding: "0px 1.25rem" }}>
           <p style={{ fontSize: "clamp(1.75rem, 4vw, 3rem)", fontWeight: "400", color: "rgb(255, 255, 255)", lineHeight: "1.2", marginBottom: "1.25rem" }}>
-            <span>Distribuindo </span>
-            <strong>energia</strong>
-            <span>,</span>
+            <span>Energia solar para </span>
+            <strong>transformar</strong>
+            <span> sua forma de</span>
             <br />
-            <span>gerando </span>
-            <strong>conexões</strong>
+            <strong>consumir energia.</strong>
           </p>
-          <p style={{ fontSize: "clamp(0.9rem, 2vw, 1.1rem)", color: "rgba(255, 255, 255, 0.85)", lineHeight: "1.7", margin: "0px" }}>Soluções solares completas e confiáveis para o presente e futuro sustentável. Transforme energia em oportunidades.</p>
+          <p style={{ fontSize: "clamp(0.9rem, 2vw, 1.1rem)", color: "rgba(255, 255, 255, 0.85)", lineHeight: "1.7", margin: "0px" }}>Equipamentos e soluções em energia solar com atendimento em Florianópolis.</p>
+          <a className="energisa-cta" href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer">Quero solicitar meu orçamento gratuito</a>
         </div>
       </div>
       <div style={{ position: "absolute", bottom: "2rem", left: "50%", transform: "translateX(-50%)", display: "flex", gap: "0.5rem", zIndex: "2" }}>
@@ -439,34 +426,36 @@ function ImportedFooter() {
         <div className="footer-grid">
           <div className="footer-col">
             <p style={{ fontSize: "0.78rem", fontWeight: "800", color: "rgb(255, 255, 255)", textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "0.875rem" }}>Navegação</p>
-            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/">Home</a>
-            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/equipamentos">Equipamentos</a>
-            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/blog">Blog</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#inicio">Início</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#sobre">Sobre</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#solucoes">Soluções</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#projetos">Projetos</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#localizacao">Localização</a>
           </div>
           <div className="footer-col">
-            <p style={{ fontSize: "0.78rem", fontWeight: "800", color: "rgb(255, 255, 255)", textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "0.875rem" }}>Contatos</p>
-            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/contatos">Contatos</a>
-            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/fale-conosco">Fale conosco</a>
-            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/trabalhe-conosco">Trabalhe conosco</a>
+            <p style={{ fontSize: "0.78rem", fontWeight: "800", color: "rgb(255, 255, 255)", textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "0.875rem" }}>Contato</p>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer">WhatsApp: (48) 99108-8678</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#localizacao">Av. Hercílio Luz, 639, sala 1104</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram: @energisasolarsc</a>
+            <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer">Solicitar orçamento pelo WhatsApp</a>
           </div>
           <div className="footer-col">
             <p style={{ fontSize: "0.78rem", fontWeight: "800", color: "rgb(255, 255, 255)", textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "0.875rem" }}>Soluções</p>
             <div className="footer-solucoes">
               <div className="footer-solucoes-col">
-                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/solucoes/on-grid">On-grid</a>
-                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/solucoes/off-grid">Off-grid</a>
-                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/solucoes/hibrido">Híbrido</a>
+                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#solucoes">Equipamentos solares</a>
+                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#solucoes">Painéis e inversores</a>
+                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#solucoes">Componentes fotovoltaicos</a>
               </div>
               <div className="footer-solucoes-col">
-                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/solucoes/bess">BESS</a>
-                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="/solucoes/finame">Finame</a>
+                <a style={{ display: "block", fontSize: "0.875rem", color: "rgb(255, 255, 255)", textDecoration: "none", marginBottom: "0.5rem" }} href="#solucoes">Orçamento gratuito</a>
               </div>
             </div>
           </div>
           <div className="footer-col">
-            <p style={{ fontSize: "0.78rem", fontWeight: "800", color: "rgb(255, 255, 255)", textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "0.875rem" }}>Siga a Viener</p>
+            <p style={{ fontSize: "0.78rem", fontWeight: "800", color: "rgb(255, 255, 255)", textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: "0.875rem" }}>Siga a Energisa Solar</p>
             <div style={{ display: "flex", gap: "0.625rem", justifyContent: "center", flexWrap: "wrap" }}>
-              <a className="footer-social-icon [flex-shrink:0]" aria-label="Instagram" href="https://www.instagram.com/vienersolar/" rel="noopener noreferrer" target="_blank">
+              <a className="footer-social-icon [flex-shrink:0]" aria-label="Instagram da Energisa Solar" href={INSTAGRAM_URL} rel="noopener noreferrer" target="_blank">
                 <svg style={{ width: "20px", height: "20px", fill: "var(--color-primary)", display: "block" }} viewBox="0 0 24 24">
                   <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
                 </svg>
@@ -491,7 +480,7 @@ function ImportedFooter() {
         </div>
         <div className="footer-bottom">
           <p className="footer-bottom-lado" style={{ fontSize: "0.75rem", color: "rgba(255, 255, 255, 0.65)", margin: "0px" }}>© 2026 Viener. Todos os direitos reservados.</p>
-          <a style={{ display: "inline-flex" }} aria-label="Viener Solar — página inicial" href="/">
+          <a style={{ display: "inline-flex" }} aria-label="Energisa Solar — início" href="#inicio">
             <svg style={{ height: "28px", width: "auto" }} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704.42 119.94">
               <polygon fill="#ffffff" points="274.5 118.08 246.86 2.27 271.45 2.27 291.29 95.53 298.24 95.53 317.74 2.27 342.32 2.27 315.19 118.08 274.5 118.08" />
               <path fill="#ffffff" d="M354.02,2h22.72v19.33h-22.72V2ZM354.02,31.3h22.55v86.78h-22.55V31.3Z" />
