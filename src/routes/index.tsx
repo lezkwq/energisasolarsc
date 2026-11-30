@@ -321,6 +321,7 @@ function Index() {
 function SellerModal({ onClose }: { onClose: () => void }) {
   const [sector, setSector] = useState("");
   const field: CSSProperties = { width: "100%", padding: "0.625rem 0.875rem", borderRadius: "6px", border: "1.5px solid rgb(229,231,235)", fontSize: "0.875rem", fontFamily: "inherit", boxSizing: "border-box", background: "white" };
+  const label: CSSProperties = { display: "flex", flexDirection: "column", gap: "0.375rem", color: "var(--color-primary)", fontSize: "0.75rem", fontWeight: "600", flex: "1 1 0%" };
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
@@ -334,14 +335,16 @@ ${String(data.get("message") || "")}`;
       <h2 style={{ color: "var(--color-primary)", fontSize: "1.25rem", marginBottom: "0.75rem" }}>Entre em contato</h2>
       <p style={{ color: "var(--color-gray)", fontSize: "0.85rem", marginBottom: "1.25rem" }}>Preencha os dados e fale com nossa equipe pelo WhatsApp.</p>
       <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: "0.875rem" }}>
-        <input aria-label="Nome completo" name="name" required placeholder="Seu nome completo" style={field} />
-        <div className="lead-row-2"><input aria-label="Telefone" name="phone" required placeholder="(00) 00000-0000" style={field} /><input aria-label="E-mail" name="email" required type="email" placeholder="seu@email.com" style={field} /></div>
-        <select aria-label="Você é" name="profile" required defaultValue="" style={field}><option value="" disabled>Selecione...</option><option>Integrador</option><option>Fabricante</option><option>Distribuidor</option><option>Cliente Final</option></select>
+        <label style={label}>Nome completo *<input aria-label="Nome completo" name="name" required placeholder="Seu nome completo" style={field} /></label>
+        <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}><label style={label}>Telefone *<input aria-label="Telefone" name="phone" required placeholder="(00) 00000-0000" style={field} /></label><label style={label}>E-mail *<input aria-label="E-mail" name="email" required type="email" placeholder="seu@email.com" style={field} /></label></div>
+        <label style={label}>Você é *<select aria-label="Você é" name="profile" required defaultValue="" style={field}><option value="" disabled>Selecione...</option><option>Integrador</option><option>Fabricante</option><option>Distribuidor</option><option>Cliente Final</option></select></label>
         <input type="hidden" name="sector" value={sector} required />
-        <div style={{ display: "flex", gap: "0.75rem" }}>{["Comercial", "Suporte Técnico", "Recepção"].map((item) => <button key={item} className="setor-btn" type="button" aria-pressed={sector === item} onClick={() => setSector(item)}>{item}</button>)}</div>
-        <div className="lead-row-estado"><select aria-label="Estado" name="state" required defaultValue="" style={field}><option value="" disabled>UF</option>{"AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ").map((uf) => <option key={uf}>{uf}</option>)}</select><input aria-label="Cidade" name="city" required placeholder="Sua cidade" style={field} /></div>
-        <textarea aria-label="Mensagem" name="message" required placeholder="Como podemos ajudar?" style={{ ...field, minHeight: "100px", resize: "vertical" }} />
+        <label style={label}>Com qual setor deseja falar? *</label>
+        <div style={{ display: "flex", gap: "0.75rem" }}>{["Comercial", "Suporte Técnico", "Recepção"].map((item) => <button key={item} type="button" aria-pressed={sector === item} onClick={() => setSector(item)} style={{ flex: "1 1 0%", padding: "0.625rem 0.5rem", borderRadius: "6px", border: sector === item ? "1.5px solid var(--color-accent)" : "1.5px solid rgb(229,231,235)", color: sector === item ? "var(--color-accent)" : "var(--color-primary)", background: "white", fontSize: "0.8rem", fontFamily: "inherit", cursor: "pointer" }}>{item}</button>)}</div>
+        <div style={{ display: "flex", gap: "0.75rem" }}><label style={{ ...label, maxWidth: "110px" }}>Estado *<select aria-label="Estado" name="state" required defaultValue="" style={field}><option value="" disabled>UF</option>{"AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split(" ").map((uf) => <option key={uf}>{uf}</option>)}</select></label><label style={label}>Cidade *<input aria-label="Cidade" name="city" required placeholder="Sua cidade" style={field} /></label></div>
+        <label style={label}>Mensagem *<textarea aria-label="Mensagem" name="message" required placeholder="Como podemos ajudar?" style={{ ...field, minHeight: "100px", resize: "vertical" }} /></label>
         <button type="submit" style={{ ...field, background: "rgb(37,211,102)", color: "white", border: "0", fontWeight: "700", cursor: "pointer", padding: "0.875rem" }}>Enviar e continuar no WhatsApp</button>
+        <p style={{ textAlign: "center", color: "var(--color-gray)", fontSize: "0.65rem" }}>Horário de atendimento: Seg a Sex: 07:30 às 11:45 - 13:15 às 17:30</p>
       </form>
     </div>
   </div>;
