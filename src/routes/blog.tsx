@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/blog.css?raw";
@@ -9,6 +10,8 @@ export const Route = createFileRoute("/blog")({
 });
 
 function Index() {
+  const [cookieAccepted, setCookieAccepted] = useState(false);
+  const [whatsAppOpen, setWhatsAppOpen] = useState(true);
   return (
     <>
       <style>{capturedCSS}</style>
@@ -326,54 +329,74 @@ function Index() {
         </div>
       </div>
       <ImportedFooter />
-      <div style={{ position: "fixed", bottom: "calc(90px + 5rem)", right: "1.5rem", zIndex: "49", animation: "0.3s ease-out 0s 1 normal none running wppFadeUp", transition: "bottom 0.3s" } as CSSProperties}>
+      {whatsAppOpen && <div style={{ position: "fixed", bottom: "calc(90px + 5rem)", right: "1.5rem", zIndex: "49", animation: "0.3s ease-out 0s 1 normal none running wppFadeUp", transition: "bottom 0.3s" } as CSSProperties}>
         <div style={{ backgroundColor: "rgb(255, 255, 255)", borderRadius: "12px 12px 0px", padding: "0.75rem 1rem", boxShadow: "rgba(0, 0, 0, 0.12) 0px 4px 20px", maxWidth: "220px", position: "relative" }}>
-          <button style={{ position: "absolute", top: "-8px", left: "-8px", width: "20px", height: "20px", borderRadius: "50%", backgroundColor: "var(--color-gray)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", color: "rgb(255, 255, 255)", fontSize: "10px", lineHeight: "1", padding: "0px" } as CSSProperties}>✕</button>
+          <button style={{ position: "absolute", top: "-8px", left: "-8px", width: "20px", height: "20px", borderRadius: "50%", backgroundColor: "var(--color-gray)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", color: "rgb(255, 255, 255)", fontSize: "10px", lineHeight: "1", padding: "0px" } as CSSProperties} onClick={() => setWhatsAppOpen(false)} aria-label="Fechar mensagem do WhatsApp">✕</button>
           <p style={{ fontSize: "0.7rem", fontWeight: "700", color: "rgb(37, 211, 102)", marginBottom: "0.25rem" }}>Viener Solar</p>
           <p style={{ fontSize: "0.875rem", color: "var(--color-dark)", margin: "0px", lineHeight: "1.4" }}>Olá! Como posso ajudar? 👋</p>
           <div style={{ position: "absolute", bottom: "-8px", right: "12px", width: "0px", height: "0px", borderLeft: "8px solid transparent", borderRight: "0px solid transparent", borderTop: "8px solid rgb(255, 255, 255)" } as CSSProperties} />
         </div>
-      </div>
-      <button style={{ position: "fixed", bottom: "calc(90px + 1.5rem)", right: "1.5rem", zIndex: "50", width: "56px", height: "56px", borderRadius: "50%", backgroundColor: "rgb(37, 211, 102)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", boxShadow: "rgba(37, 211, 102, 0.4) 0px 4px 12px", transition: "transform 0.2s, bottom 0.3s" } as CSSProperties} aria-label="Fale conosco pelo WhatsApp">
+      </div>}
+      <button onClick={() => setWhatsAppOpen((open) => !open)} aria-expanded={whatsAppOpen} style={{ position: "fixed", bottom: "calc(90px + 1.5rem)", right: "1.5rem", zIndex: "50", width: "56px", height: "56px", borderRadius: "50%", backgroundColor: "rgb(37, 211, 102)", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", boxShadow: "rgba(37, 211, 102, 0.4) 0px 4px 12px", transition: "transform 0.2s, bottom 0.3s" } as CSSProperties} aria-label="Fale conosco pelo WhatsApp">
         <svg width="28" height="28" fill="white" viewBox="0 0 24 24">
           <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
         </svg>
       </button>
-      <div className="cookie-banner [bottom:0px]" role="alert" aria-live="polite">
+      {!cookieAccepted && <div className="cookie-banner [bottom:0px]" role="alert" aria-live="polite">
         <p className="cookie-texto">Este site utiliza cookies e coleta dados de navegação para melhorar sua experiência. Nenhum dado pessoal sensível é coletado. <a className="underline" href="/politica-de-privacidade">Saiba mais</a>.</p>
-        <button className="cookie-btn [cursor:pointer]">Entendi</button>
-      </div>
+        <button className="cookie-btn [cursor:pointer]" onClick={() => setCookieAccepted(true)}>Entendi</button>
+      </div>}
     </>
   );
 }
 
 function ImportedHeader() {
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [solutionsOpen, setSolutionsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const home = false;
+  const active = "/blog";
+  const light = home && !scrolled && !mobileOpen;
+  const navColor = light ? "rgb(255, 255, 255)" : "var(--color-primary)";
+  const links = [
+    ["/", "Home"], ["/equipamentos", "Equipamentos"], ["/blog", "Blog"],
+    ["/fale-conosco", "Fale Conosco"], ["/trabalhe-conosco", "Trabalhe Conosco"],
+  ];
+  const solutions = [["/solucoes/finame", "Finame"], ["/solucoes/on-grid", "On-grid"], ["/solucoes/off-grid", "Off-grid"], ["/solucoes/hibrido", "Híbrido"], ["/solucoes/bess", "BESS"]];
+  useEffect(() => {
+    if (!home) return;
+    const update = () => setScrolled(window.scrollY > 30);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [home]);
+  const navLink = (href: string, label: string) => (
+    <a key={href} className="nav-link-hover" onClick={() => setMobileOpen(false)} style={{ display: "block", fontSize: "0.875rem", fontWeight: active === href ? "700" : "600", color: active === href ? "var(--color-accent)" : navColor, textDecoration: "none", transition: "color 0.2s" } as CSSProperties} href={href}>{label}</a>
+  );
   return (
-    <header style={{ backgroundColor: "rgb(255, 255, 255)", borderBottom: "1px solid rgba(0, 0, 0, 0.07)", boxShadow: "none", position: "sticky", top: "0px", left: "0px", right: "0px", zIndex: "100", transition: "background-color 0.5s ease-in-out, border-color 0.5s ease-in-out" } as CSSProperties}>
+    <header style={{ backgroundColor: light ? "transparent" : "rgb(255, 255, 255)", borderBottom: light ? "1px solid transparent" : "1px solid rgba(0, 0, 0, 0.07)", position: home ? "fixed" : "sticky", top: "0px", left: "0px", right: "0px", zIndex: "100", transition: "background-color 0.5s ease-in-out, border-color 0.5s ease-in-out" } as CSSProperties}>
       <div className={"\x63ontainer"}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "64px" }}>
           <a style={{ display: "flex", alignItems: "center", flexShrink: "0" }} aria-label="Viener Solar — página inicial" href="/">
-            <svg style={{ height: "36px", width: "auto", flexShrink: "0" }} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171.09 119.94">
-              <path fill="#fd7210" d="M55.99,118.08h64.47c16.87-32.72,33.75-65.45,50.62-98.17h-64.47c-16.87,32.72-33.75,65.45-50.62,98.17" />
-              <path fill="#fbba15" d="M115.09,101.21H50.62C33.75,68.48,16.87,35.76,0,3.03h64.47c16.87,32.73,33.75,65.45,50.62,98.18" />
-            </svg>
+            <svg style={{ height: "36px", width: "auto", flexShrink: "0" }} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171.09 119.94"><path fill="#fd7210" d="M55.99,118.08h64.47c16.87-32.72,33.75-65.45,50.62-98.17h-64.47c-16.87,32.72-33.75,65.45-50.62,98.17" /><path fill="#fbba15" d="M115.09,101.21H50.62C33.75,68.48,16.87,35.76,0,3.03h64.47c16.87,32.73,33.75,65.45,50.62,98.18" /></svg>
           </a>
           <nav className="nav-desktop" style={{ alignItems: "center", gap: "1.5rem" }}>
-            <a className="nav-link-hover" style={{ fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", textDecoration: "none", transition: "color 0.2s" } as CSSProperties} href="/">Home</a>
-            <a className="nav-link-hover" style={{ fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", textDecoration: "none", transition: "color 0.2s" } as CSSProperties} href="/equipamentos">Equipamentos</a>
-            <button className="nav-link-hover" style={{ display: "flex", alignItems: "center", gap: "0.25rem", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", background: "none", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", cursor: "pointer", padding: "0px", transition: "color 0.2s" } as CSSProperties}>Soluções<svg style={{ width: "16px", height: "16px", flexShrink: "0", transform: "rotate(0deg)", transition: "transform 0.2s" }} fill="none" stroke="currentColor" viewBox="0 0 24 24" data-site-import-responsive="13"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" /></svg></button>
-            <a className="nav-link-hover" style={{ fontSize: "0.875rem", fontWeight: "700", color: "var(--color-accent)", textDecoration: "none", transition: "color 0.2s" } as CSSProperties} href="#">Blog</a>
-            <a className="nav-link-hover" style={{ fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", textDecoration: "none", transition: "color 0.2s" } as CSSProperties} href="/fale-conosco">Fale Conosco</a>
-            <a className="nav-link-hover" style={{ fontSize: "0.875rem", fontWeight: "600", color: "var(--color-primary)", textDecoration: "none", transition: "color 0.2s" } as CSSProperties} href="/trabalhe-conosco">Trabalhe Conosco</a>
+            {links.slice(0, 2).map(([href, label]) => navLink(href as string, label as string))}
+            <button className="nav-link-hover" onClick={() => setSolutionsOpen((open) => !open)} aria-expanded={solutionsOpen} style={{ display: "flex", alignItems: "center", gap: "0.25rem", fontSize: "0.875rem", fontWeight: "600", color: solutionsOpen ? "var(--color-accent)" : navColor, background: "none", border: "0", cursor: "pointer", padding: "0px" } as CSSProperties}>Soluções<svg style={{ width: "16px", height: "16px", transform: solutionsOpen ? "rotate(180deg)" : "rotate(0deg)", transition: "transform 0.2s" }} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" /></svg></button>
+            {links.slice(2).map(([href, label]) => navLink(href as string, label as string))}
             <a style={{ padding: "0.5rem 1rem", borderRadius: "0.375rem", fontSize: "0.875rem", fontWeight: "700", color: "rgb(255, 255, 255)", backgroundColor: "var(--color-primary)", textDecoration: "none", whiteSpace: "nowrap" }} href="https://plataforma.viener.com.br" rel="noopener noreferrer" target="_blank">Plataforma</a>
           </nav>
-          <button className="nav-hamburguer" style={{ padding: "0.5rem", background: "none", borderWidth: "medium", borderStyle: "none", borderColor: "currentcolor", borderImage: "none", cursor: "pointer", alignItems: "center", justifyContent: "center" } as CSSProperties} aria-label="Abrir menu" aria-expanded="false">
-            <svg style={{ width: "24px", height: "24px", color: "var(--color-primary)", transition: "color 0.5s ease-in-out" } as CSSProperties} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
+          <button className="nav-hamburguer" onClick={() => setMobileOpen((open) => !open)} style={{ padding: "0.5rem", background: "none", border: "0", cursor: "pointer", alignItems: "center", justifyContent: "center" }} aria-label={mobileOpen ? "Fechar menu" : "Abrir menu"} aria-expanded={mobileOpen}>
+            <svg style={{ width: "24px", height: "24px", color: navColor }} fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d={mobileOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"} /></svg>
           </button>
         </div>
       </div>
+      {solutionsOpen && <div className="solutions-bar" style={{ position: "absolute", top: "64px", left: "0", right: "0", padding: "0.75rem 3rem", backgroundColor: light ? "rgba(255,255,255,0.12)" : "rgb(255,255,255)", borderTop: "1px solid rgba(128,128,128,0.2)", justifyContent: "space-between", gap: "1rem", boxShadow: light ? "none" : "0 4px 12px rgba(0,0,0,0.06)" } as CSSProperties}>{solutions.map(([href,label]) => <a key={href} href={href} onClick={() => setSolutionsOpen(false)} style={{ color: light ? "white" : "var(--color-primary)", fontSize: "0.875rem", textDecoration: "none" }}>{label}</a>)}</div>}
+      {mobileOpen && <div className="nav-mobile-menu" style={{ borderTop: "1px solid rgb(240,240,240)", padding: "1rem 1rem 1.5rem", flexDirection: "column", backgroundColor: "rgb(255,255,255)" }}>
+        {links.map(([href,label]) => <a key={href} href={href} onClick={() => setMobileOpen(false)} style={{ display: "block", fontSize: "0.9375rem", fontWeight: "600", color: active === href ? "var(--color-accent)" : "var(--color-primary)", textDecoration: "none", padding: "0.75rem 0.5rem", borderBottom: "1px solid var(--color-gray-light)" }}>{label}</a>)}
+        <div style={{ borderBottom: "1px solid var(--color-gray-light)" }}><p style={{ fontSize: "0.9375rem", fontWeight: "600", color: "var(--color-primary)", padding: "0.75rem 0.5rem 0.5rem" }}>Soluções</p><div style={{ paddingLeft: "1rem", paddingBottom: "0.75rem", display: "flex", flexDirection: "column", gap: "0.25rem" }}>{solutions.map(([href,label]) => <a key={href} href={href} style={{ display: "block", fontSize: "0.875rem", fontWeight: "600", color: "var(--color-gray)", textDecoration: "none", padding: "0.35rem 0" }}>{label}</a>)}</div></div>
+        <a href="https://plataforma.viener.com.br" rel="noopener noreferrer" target="_blank" style={{ marginTop: "1rem", display: "block", textAlign: "center", padding: "0.625rem 1rem", borderRadius: "6px", fontSize: "0.9rem", fontWeight: "700", color: "rgb(255,255,255)", backgroundColor: "var(--color-secondary)", textDecoration: "none" }}>Plataforma</a>
+      </div>}
     </header>
   );
 }

@@ -590,3 +590,9 @@ table.vk-table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
   }
 }
 
+
+.nav-mobile-menu { display: none; }
+.solutions-bar { display: none; }
+@media (max-width: 767px) { .nav-mobile-menu { display: flex; } }
+@media (min-width: 768px) { .solutions-bar { display: flex; } }
+.setor-btn[aria-pressed="true"] { border-color: var(--color-accent); color: var(--color-accent); background: rgba(253,114,16,0.06); }
