@@ -1,0 +1,2091 @@
+[
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 0,
+      "scrollHeight": 5442,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:transparent;border-bottom:1px solid transparent;box-shadow:none;position:fixed;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "fixed"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.546875,
+            "y": 11,
+            "w": 656.453125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_desktop_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Hover Soluções",
+    "expected": "Show solution links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/_desktop_solutions_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/_desktop_solutions_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 750,
+      "scrollHeight": 5507,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color: rgb(255, 255, 255); border-bottom: 1px solid rgba(0, 0, 0, 0.07); box-shadow: none; position: sticky; top: 0px; left: 0px; right: 0px; z-index: 100; transition: background-color 0.5s ease-in-out, border-color 0.5s ease-in-out;",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.546875,
+            "y": 11,
+            "w": 656.453125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_desktop_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 4507,
+      "scrollHeight": 5507,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color: rgb(255, 255, 255); border-bottom: 1px solid rgba(0, 0, 0, 0.07); box-shadow: none; position: sticky; top: 0px; left: 0px; right: 0px; z-index: 100; transition: background-color 0.5s ease-in-out, border-color 0.5s ease-in-out;",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.546875,
+            "y": 11,
+            "w": 656.453125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_desktop_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "desktop",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 0,
+      "scrollHeight": 5442,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color: transparent; border-bottom: 1px solid transparent; box-shadow: none; position: fixed; top: 0px; left: 0px; right: 0px; z-index: 100; transition: background-color 0.5s ease-in-out, border-color 0.5s ease-in-out;",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "fixed"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.546875,
+            "y": 11,
+            "w": 656.453125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_desktop_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 0,
+      "scrollHeight": 6085,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:transparent;border-bottom:1px solid transparent;box-shadow:none;position:fixed;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 65
+          },
+          "position": "fixed"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_phone_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap header menu",
+    "expected": "Open navigation with main links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/_phone_menu_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/_phone_menu_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 633,
+      "scrollHeight": 6808,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color: rgb(255, 255, 255); border-bottom: 1px solid rgba(0, 0, 0, 0.07); box-shadow: none; position: sticky; top: 0px; left: 0px; right: 0px; z-index: 100; transition: background-color 0.5s ease-in-out, border-color 0.5s ease-in-out;",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_phone_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 5964,
+      "scrollHeight": 6808,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color: rgb(255, 255, 255); border-bottom: 1px solid rgba(0, 0, 0, 0.07); box-shadow: none; position: sticky; top: 0px; left: 0px; right: 0px; z-index: 100; transition: background-color 0.5s ease-in-out, border-color 0.5s ease-in-out;",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_phone_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/",
+    "viewport": "phone",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/",
+      "title": "Viener - Distribuindo Energia, Gerando Conexões",
+      "scrollY": 0,
+      "scrollHeight": 6808,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color: rgb(255, 255, 255); border-bottom: 1px solid rgba(0, 0, 0, 0.07); box-shadow: none; position: sticky; top: 0px; left: 0px; right: 0px; z-index: 100; transition: background-color 0.5s ease-in-out, border-color 0.5s ease-in-out;",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_home_phone_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 0,
+      "scrollHeight": 8249,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.1875,
+            "y": 11,
+            "w": 657.8125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_desktop_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Hover Soluções",
+    "expected": "Show solution links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/equipamentos_desktop_solutions_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/equipamentos_desktop_solutions_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 750,
+      "scrollHeight": 8293,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.1875,
+            "y": 11,
+            "w": 657.8125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_desktop_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 7293,
+      "scrollHeight": 8293,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.1875,
+            "y": 11,
+            "w": 657.8125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_desktop_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "desktop",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 0,
+      "scrollHeight": 8343,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.1875,
+            "y": 11,
+            "w": 657.8125,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_desktop_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 0,
+      "scrollHeight": 17420,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_phone_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap header menu",
+    "expected": "Open navigation with main links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/equipamentos_phone_menu_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/equipamentos_phone_menu_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 633,
+      "scrollHeight": 18078,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_phone_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 17234,
+      "scrollHeight": 18078,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_phone_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/equipamentos",
+    "viewport": "phone",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/equipamentos",
+      "title": "Equipamentos | Viener",
+      "scrollY": 0,
+      "scrollHeight": 18078,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_equipamentos_phone_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 0,
+      "scrollHeight": 2749,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.40625,
+            "y": 11,
+            "w": 656.59375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_desktop_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "cookie notice",
+    "trigger": "Click Entendi",
+    "expected": "Cookie notice closes",
+    "observed": "visible after click: False",
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_/blog_desktop_cookie.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Hover Soluções",
+    "expected": "Show solution links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/blog_desktop_solutions_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/blog_desktop_solutions_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 750,
+      "scrollHeight": 2749,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.40625,
+            "y": 11,
+            "w": 656.59375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_desktop_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 1749,
+      "scrollHeight": 2749,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.40625,
+            "y": 11,
+            "w": 656.59375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_desktop_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "desktop",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 0,
+      "scrollHeight": 2749,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 735.40625,
+            "y": 11,
+            "w": 656.59375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_desktop_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 0,
+      "scrollHeight": 6827,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_phone_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap header menu",
+    "expected": "Open navigation with main links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/blog_phone_menu_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/blog_phone_menu_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 633,
+      "scrollHeight": 7719,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_phone_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 6875,
+      "scrollHeight": 7719,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_phone_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/blog",
+    "viewport": "phone",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/blog",
+      "title": "Blog | Viener",
+      "scrollY": 0,
+      "scrollHeight": 7719,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_blog_phone_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 1372,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.625,
+            "y": 11,
+            "w": 657.375,
+            "h": 42
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 48,
+            "y": 272.984375,
+            "w": 656,
+            "h": 731
+          },
+          "position": "sticky"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_desktop_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Hover Soluções",
+    "expected": "Show solution links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/fale-conosco_desktop_solutions_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/fale-conosco_desktop_solutions_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 372,
+      "scrollHeight": 1372,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.625,
+            "y": 11,
+            "w": 657.375,
+            "h": 42
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 48,
+            "y": -123.015625,
+            "w": 656,
+            "h": 731
+          },
+          "position": "sticky"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_desktop_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 372,
+      "scrollHeight": 1372,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.625,
+            "y": 11,
+            "w": 657.375,
+            "h": 42
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 48,
+            "y": -123.015625,
+            "w": 656,
+            "h": 731
+          },
+          "position": "sticky"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_desktop_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "desktop",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 1372,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 734.625,
+            "y": 11,
+            "w": 657.375,
+            "h": 42
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 48,
+            "y": 248.984375,
+            "w": 656,
+            "h": 731
+          },
+          "position": "sticky"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_desktop_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 2817,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 16,
+            "y": 248.765625,
+            "w": 358,
+            "h": 875
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_phone_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap header menu",
+    "expected": "Open navigation with main links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/fale-conosco_phone_menu_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/fale-conosco_phone_menu_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 633,
+      "scrollHeight": 3455,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 16,
+            "y": 237.27291870117188,
+            "w": 358,
+            "h": 875
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_phone_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 2631,
+      "scrollHeight": 3475,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 16,
+            "y": -1767.8878173828125,
+            "w": 358,
+            "h": 874.9999389648438
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_phone_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/fale-conosco",
+    "viewport": "phone",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/fale-conosco",
+      "title": "Fale Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 3475,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fale-form-sticky",
+          "style": null,
+          "rect": {
+            "x": 16,
+            "y": 862.703125,
+            "w": 358,
+            "h": 875
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_fale-conosco_phone_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 1980,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 733.90625,
+            "y": 11,
+            "w": 658.09375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_desktop_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "desktop solutions menu",
+    "trigger": "Hover Soluções",
+    "expected": "Show solution links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/trabalhe-conosco_desktop_solutions_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/trabalhe-conosco_desktop_solutions_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 750,
+      "scrollHeight": 1980,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 733.90625,
+            "y": 11,
+            "w": 658.09375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_desktop_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 980,
+      "scrollHeight": 1980,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 733.90625,
+            "y": 11,
+            "w": 658.09375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_desktop_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "desktop",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 1980,
+      "clientHeight": 1000,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 733.90625,
+            "y": 11,
+            "w": 658.09375,
+            "h": 42
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_desktop_returned_top.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "main content",
+    "trigger": "Load page",
+    "expected": "Render main content and media",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 3062,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 65
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_phone_top_initial.png"
+    ],
+    "pageErrors": []
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "phone navigation",
+    "trigger": "Tap header menu",
+    "expected": "Open navigation with main links",
+    "observed": "[Errno 2] No such file or directory: '/dev-server/.site-import/observations/dom/source_/trabalhe-conosco_phone_menu_open.html'",
+    "status": "failed",
+    "screenshots": [
+      "screenshots/source_/trabalhe-conosco_phone_menu_before.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "scroll and header",
+    "trigger": "Wheel down",
+    "expected": "Reveal content and record header state",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 633,
+      "scrollHeight": 3719,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_phone_after_wheel.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "bottom content",
+    "trigger": "Wheel to bottom",
+    "expected": "Show final section and footer",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 2875,
+      "scrollHeight": 3719,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_phone_bottom.png"
+    ]
+  },
+  {
+    "environment": "source",
+    "route": "/trabalhe-conosco",
+    "viewport": "phone",
+    "control": "return to top",
+    "trigger": "Scroll to top",
+    "expected": "Restore top content and header",
+    "observed": {
+      "url": "https://viener.com.br/trabalhe-conosco",
+      "title": "Trabalhe Conosco | Viener",
+      "scrollY": 0,
+      "scrollHeight": 3719,
+      "clientHeight": 844,
+      "bodyClass": "",
+      "headers": [
+        {
+          "tag": "HEADER",
+          "cls": "",
+          "style": "background-color:#ffffff;border-bottom:1px solid rgba(0,0,0,0.07);box-shadow:none;position:sticky;top:0;left:0;right:0;z-index:100;transition:background-color 0.5s ease-in-out, border-color 0.5s ease-in-out",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 702.9375
+          },
+          "position": "sticky"
+        },
+        {
+          "tag": "NAV",
+          "cls": "nav-desktop",
+          "style": "align-items:center;gap:1.5rem",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "position": "static"
+        }
+      ]
+    },
+    "status": "passed",
+    "screenshots": [
+      "screenshots/source_trabalhe-conosco_phone_returned_top.png"
+    ]
+  }
+]
